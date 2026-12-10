@@ -68,10 +68,10 @@
     return ' target="_blank" rel="sponsored noopener noreferrer"';
   }
 
-  /* ---------------- 图片：外链优先，失败切本地兜底 ---------------- */
+  /* ---------------- 图片：专属图优先（本地/外链均可），失败切分类兜底图 ---------------- */
   function imgTag(p, cls) {
-    var src = (p.image && /^https?:\/\//i.test(p.image)) ? p.image : (p.fallback || '');
     var fb = p.fallback || '';
+    var src = (p.image && p.image.replace(/\s/g, '')) ? p.image : fb;
     return '<img' + (cls ? ' class="' + cls + '"' : '') +
       ' src="' + esc(src) + '" data-fb="' + esc(fb) + '"' +
       ' alt="' + esc(p.name) + '" loading="lazy"' +

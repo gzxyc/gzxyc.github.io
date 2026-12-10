@@ -5,7 +5,7 @@
     "name": "QCY T13 ANC 2 Wireless Earbuds, Bluetooth 5.3",
     "category": "tws-earbuds",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-01.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with deep hybrid ANC.",
     "pros": [
@@ -39,7 +39,7 @@
     "name": "Haylou GT7 Pro TWS, 4-Mic Call Noise Cancel",
     "category": "tws-earbuds",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-02.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with 4-mic clear calls.",
     "pros": [
@@ -73,7 +73,7 @@
     "name": "SoundPEATS Air4 Lite, Hi-Res Audio",
     "category": "tws-earbuds",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-03.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with Hi-Res LDAC sound.",
     "pros": [
@@ -107,7 +107,7 @@
     "name": "Baseus Bowie WM02 TWS Earbuds",
     "category": "tws-earbuds",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-04.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with LED power display.",
     "pros": [
@@ -141,7 +141,7 @@
     "name": "TWS Earbuds with LCD Digital Display, ENC",
     "category": "tws-earbuds",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-05.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with digital battery display.",
     "pros": [
@@ -175,7 +175,7 @@
     "name": "Wireless Earbuds Bluetooth 5.3, 48H Playtime",
     "category": "tws-earbuds",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-06.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with 48-hour playtime.",
     "pros": [
@@ -209,7 +209,7 @@
     "name": "Gaming Earbuds Low Latency 45ms, TWS",
     "category": "tws-earbuds",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-07.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with 45ms game latency.",
     "pros": [
@@ -243,7 +243,7 @@
     "name": "Open-Ear Clip Earbuds, Bone Conductive",
     "category": "tws-earbuds",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-08.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with open-ear comfort.",
     "pros": [
@@ -277,7 +277,7 @@
     "name": "ANC Earbuds with Transparency Mode, IPX7",
     "category": "tws-earbuds",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-09.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with transparency mode.",
     "pros": [
@@ -311,7 +311,7 @@
     "name": "Mini Invisible TWS Earbuds, Ultra Small",
     "category": "tws-earbuds",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/tws-earbuds-10.webp",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with ultra-small invisible fit.",
     "pros": [
@@ -345,7 +345,7 @@
     "name": "Smart Watch AMOLED 1.85\", Bluetooth Call",
     "category": "smart-watches",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/smart-watches-01.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with AMOLED always-on display.",
     "pros": [
@@ -379,7 +379,7 @@
     "name": "Haylou RS4 Plus Smartwatch, GPS",
     "category": "smart-watches",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/smart-watches-02.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with built-in GPS.",
     "pros": [
@@ -413,7 +413,7 @@
     "name": "rugged Military Smart Watch, 400mAh",
     "category": "smart-watches",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/smart-watches-03.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with military rugged build.",
     "pros": [
@@ -447,7 +447,7 @@
     "name": "Smart Watch for Women, Slim Metal Band",
     "category": "smart-watches",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/smart-watches-04.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with slim fashion design.",
     "pros": [
@@ -481,7 +481,7 @@
     "name": "Kids GPS Smart Watch, 4G Video Call",
     "category": "smart-watches",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/smart-watches-05.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with 4G video calling for kids.",
     "pros": [
@@ -515,7 +515,7 @@
     "name": "Amazfit-style Fitness Watch, 120 Sport Modes",
     "category": "smart-watches",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/smart-watches-06.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with 120 sport modes.",
     "pros": [
@@ -549,7 +549,7 @@
     "name": "Smart Watch with NFC, Contactless Payment",
     "category": "smart-watches",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/smart-watches-07.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with NFC contactless.",
     "pros": [
@@ -583,7 +583,7 @@
     "name": "Round Face Smart Watch, Leather Strap",
     "category": "smart-watches",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/smart-watches-08.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with classic round face.",
     "pros": [
@@ -617,7 +617,7 @@
     "name": "Smart Bracelet Watch, 1.47\" Full Screen",
     "category": "smart-watches",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/smart-watches-09.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with a full-screen display.",
     "pros": [
@@ -651,7 +651,7 @@
     "name": "Luxury Diamond Smart Watch, Custom Dial",
     "category": "smart-watches",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/smart-watches-10.webp",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with luxury custom design.",
     "pros": [
@@ -685,7 +685,7 @@
     "name": "20000mAh Power Bank, 65W PD Fast Charge",
     "category": "power-banks",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/power-banks-01.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with 65W laptop charging.",
     "pros": [
@@ -719,7 +719,7 @@
     "name": "Baseus 10000mAh Magnetic Power Bank, MagSafe",
     "category": "power-banks",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/power-banks-02.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with magnetic MagSafe snap-on.",
     "pros": [
@@ -753,7 +753,7 @@
     "name": "30000mAh Power Bank, 22.5W, LED Display",
     "category": "power-banks",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/power-banks-03.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with massive 30000mAh capacity.",
     "pros": [
@@ -787,7 +787,7 @@
     "name": "Mini 10000mAh Power Bank, Pocket Size",
     "category": "power-banks",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/power-banks-04.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with pocket-sized 10000mAh.",
     "pros": [
@@ -821,7 +821,7 @@
     "name": "Solar Power Bank 20000mAh, Waterproof",
     "category": "power-banks",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/power-banks-05.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with solar charging for outdoors.",
     "pros": [
@@ -855,7 +855,7 @@
     "name": "Power Bank with Built-in Cables, 20000mAh",
     "category": "power-banks",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/power-banks-06.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with built-in cables, no extras.",
     "pros": [
@@ -889,7 +889,7 @@
     "name": "65W GaN Charger Power Bank 2-in-1",
     "category": "power-banks",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/power-banks-07.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with GaN charger + power bank.",
     "pros": [
@@ -923,7 +923,7 @@
     "name": "Wireless Power Bank 10000mAh, 15W Qi",
     "category": "power-banks",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/power-banks-08.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with 15W wireless charging.",
     "pros": [
@@ -957,7 +957,7 @@
     "name": "20000mAh Power Bank for Laptop, 100W",
     "category": "power-banks",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/power-banks-09.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with 100W laptop-grade output.",
     "pros": [
@@ -991,7 +991,7 @@
     "name": "Cute Cartoon Power Bank 10000mAh, LED",
     "category": "power-banks",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/power-banks-10.webp",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with fun cartoon design.",
     "pros": [
@@ -1025,7 +1025,7 @@
     "name": "Magnetic Case for iPhone 15/16, MagSafe",
     "category": "phone-cases",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/phone-cases-01.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with MagSafe magnetic lock.",
     "pros": [
@@ -1059,7 +1059,7 @@
     "name": "Rugged Shockproof Case, Military Grade",
     "category": "phone-cases",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/phone-cases-02.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with military shockproof.",
     "pros": [
@@ -1093,7 +1093,7 @@
     "name": "Clear Silicone Case, Anti-Yellowing",
     "category": "phone-cases",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/phone-cases-03.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with anti-yellowing clear.",
     "pros": [
@@ -1127,7 +1127,7 @@
     "name": "Wallet Case with Card Holder & Stand",
     "category": "phone-cases",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/phone-cases-04.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with built-in wallet & stand.",
     "pros": [
@@ -1161,7 +1161,7 @@
     "name": "Camera Lens Protector + Case Combo",
     "category": "phone-cases",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/phone-cases-05.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with full camera protection.",
     "pros": [
@@ -1195,7 +1195,7 @@
     "name": "Tempered Glass Screen Protector 3-Pack",
     "category": "phone-cases",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/phone-cases-06.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with 9H tempered glass 3-pack.",
     "pros": [
@@ -1229,7 +1229,7 @@
     "name": "Carbon Fiber Texture Case, Slim Fit",
     "category": "phone-cases",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/phone-cases-07.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with carbon fiber slim fit.",
     "pros": [
@@ -1263,7 +1263,7 @@
     "name": "Leather Flip Case with Magnetic Closure",
     "category": "phone-cases",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/phone-cases-08.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with premium leather flip.",
     "pros": [
@@ -1297,7 +1297,7 @@
     "name": "Transparent Glitter Case, Bling Cover",
     "category": "phone-cases",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/phone-cases-09.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with glitter bling style.",
     "pros": [
@@ -1331,7 +1331,7 @@
     "name": "Phone Case with Ring Holder & Kickstand",
     "category": "phone-cases",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/phone-cases-10.webp",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with ring holder kickstand.",
     "pros": [
@@ -1365,7 +1365,7 @@
     "name": "65W GaN USB-C Charger, 3-Port PD",
     "category": "chargers",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/chargers-01.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with compact 65W GaN.",
     "pros": [
@@ -1399,7 +1399,7 @@
     "name": "100W GaN Charger, 4-Port Fast Charger",
     "category": "chargers",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/chargers-02.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 100W multi-port GaN.",
     "pros": [
@@ -1433,7 +1433,7 @@
     "name": "USB-C Cable 100W, Braided 2m 3-Pack",
     "category": "chargers",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/chargers-03.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 100W braided cable 3-pack.",
     "pros": [
@@ -1467,7 +1467,7 @@
     "name": "3-in-1 Charging Cable, Type-C/Micro/Lightning",
     "category": "chargers",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/chargers-04.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with one cable, three connectors.",
     "pros": [
@@ -1501,7 +1501,7 @@
     "name": "Wireless Charging Pad 15W, Slim",
     "category": "chargers",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/chargers-05.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 15W wireless charging pad.",
     "pros": [
@@ -1535,7 +1535,7 @@
     "name": "20W PD Fast Charger USB-C, Mini",
     "category": "chargers",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/chargers-06.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with mini 20W PD charger.",
     "pros": [
@@ -1569,7 +1569,7 @@
     "name": "Magnetic Wireless Charger for iPhone, 15W",
     "category": "chargers",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/chargers-07.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with MagSafe magnetic wireless.",
     "pros": [
@@ -1603,7 +1603,7 @@
     "name": "Multi-Device Charging Station 6-in-1",
     "category": "chargers",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/chargers-08.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 6-in-1 desk charging station.",
     "pros": [
@@ -1637,7 +1637,7 @@
     "name": "Retractable USB-C Cable, 3A Fast Charge",
     "category": "chargers",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/chargers-09.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with tangle-free retractable.",
     "pros": [
@@ -1671,7 +1671,7 @@
     "name": "Car USB Charger Dual Port QC 3.0",
     "category": "chargers",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/chargers-10.webp",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with fast dual-port car charger.",
     "pros": [
@@ -1705,7 +1705,7 @@
     "name": "75% Mechanical Keyboard, Hot-Swap RGB",
     "category": "keyboards",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/keyboards-01.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with hot-swap tri-mode RGB.",
     "pros": [
@@ -1739,7 +1739,7 @@
     "name": "60% Mechanical Gaming Keyboard, RGB",
     "category": "keyboards",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/keyboards-02.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with compact 60% gaming.",
     "pros": [
@@ -1773,7 +1773,7 @@
     "name": "Kumara-style 96% Mechanical Keyboard",
     "category": "keyboards",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/keyboards-03.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with 96% wireless hot-swap.",
     "pros": [
@@ -1807,7 +1807,7 @@
     "name": "Low Profile Mechanical Keyboard, Slim",
     "category": "keyboards",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/keyboards-04.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with low-profile slim design.",
     "pros": [
@@ -1841,7 +1841,7 @@
     "name": "Wireless Mechanical Keyboard with Number Pad",
     "category": "keyboards",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/keyboards-05.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with full-size with numpad.",
     "pros": [
@@ -1875,7 +1875,7 @@
     "name": "Retro Typewriter Mechanical Keyboard",
     "category": "keyboards",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/keyboards-06.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with retro typewriter style.",
     "pros": [
@@ -1909,7 +1909,7 @@
     "name": "Split Ergonomic Mechanical Keyboard",
     "category": "keyboards",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/keyboards-07.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with ergonomic split design.",
     "pros": [
@@ -1943,7 +1943,7 @@
     "name": "Mini 40% Mechanical Keyboard, Portable",
     "category": "keyboards",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/keyboards-08.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with ultra-portable 40%.",
     "pros": [
@@ -1977,7 +1977,7 @@
     "name": "Mechanical Keypad, Numpad 21-Key",
     "category": "keyboards",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/keyboards-09.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with dedicated mechanical numpad.",
     "pros": [
@@ -2011,7 +2011,7 @@
     "name": "Custom Keycap Set, PBT Dye-Sub",
     "category": "keyboards",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/keyboards-10.webp",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with premium PBT keycap set.",
     "pros": [
@@ -2045,7 +2045,7 @@
     "name": "JBL-style Portable Bluetooth Speaker, IPX7",
     "category": "speakers",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/speakers-01.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with 40W waterproof sound.",
     "pros": [
@@ -2079,7 +2079,7 @@
     "name": "Mini Bluetooth Speaker, Pocket Size",
     "category": "speakers",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/speakers-02.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with pocket mini speaker.",
     "pros": [
@@ -2113,7 +2113,7 @@
     "name": "Bluetooth Speaker with RGB Light, 360° Sound",
     "category": "speakers",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/speakers-03.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with 360° RGB light show.",
     "pros": [
@@ -2147,7 +2147,7 @@
     "name": "Waterproof Shower Speaker with Suction",
     "category": "speakers",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/speakers-04.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with shower-ready waterproof.",
     "pros": [
@@ -2181,7 +2181,7 @@
     "name": "Retro Bluetooth Speaker, Classic Design",
     "category": "speakers",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/speakers-05.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with classic retro look.",
     "pros": [
@@ -2215,7 +2215,7 @@
     "name": "Party Bluetooth Speaker, Big Bass 100W",
     "category": "speakers",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/speakers-06.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with 100W party bass.",
     "pros": [
@@ -2249,7 +2249,7 @@
     "name": "Solar Bluetooth Speaker, Outdoor",
     "category": "speakers",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/speakers-07.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with solar-powered outdoor.",
     "pros": [
@@ -2283,7 +2283,7 @@
     "name": "Bone Conduction Speaker, Clip-on",
     "category": "speakers",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/speakers-08.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with clip-on bone conduction.",
     "pros": [
@@ -2317,7 +2317,7 @@
     "name": "Smart Speaker with Voice Assistant",
     "category": "speakers",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/speakers-09.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with voice smart speaker.",
     "pros": [
@@ -2351,7 +2351,7 @@
     "name": "Bluetooth Speaker with FM Radio & Display",
     "category": "speakers",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/speakers-10.webp",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with FM radio + LED display.",
     "pros": [
@@ -2385,7 +2385,7 @@
     "name": "RGB LED Strip Light 5m, App Control",
     "category": "smart-home",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/smart-home-01.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with app-controlled RGB strip.",
     "pros": [
@@ -2419,7 +2419,7 @@
     "name": "Smart WiFi Bulb E27, Dimmable 2-Pack",
     "category": "smart-home",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/smart-home-02.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with WiFi smart bulb 2-pack.",
     "pros": [
@@ -2453,7 +2453,7 @@
     "name": "Smart Plug WiFi with Energy Monitor",
     "category": "smart-home",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/smart-home-03.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with energy-monitoring smart plug.",
     "pros": [
@@ -2487,7 +2487,7 @@
     "name": "LED Desk Light Bar, Monitor Backlight",
     "category": "smart-home",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/smart-home-04.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with monitor backlight bar.",
     "pros": [
@@ -2521,7 +2521,7 @@
     "name": "Sunset Projection Lamp, 16 Colors",
     "category": "smart-home",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/smart-home-05.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with sunset projector lamp.",
     "pros": [
@@ -2555,7 +2555,7 @@
     "name": "Smart Doorbell Camera, WiFi 1080P",
     "category": "smart-home",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/smart-home-06.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with WiFi video doorbell.",
     "pros": [
@@ -2589,7 +2589,7 @@
     "name": "Tuya Smart Light Panel, Hexagon DIY",
     "category": "smart-home",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/smart-home-07.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with hexagon light panels.",
     "pros": [
@@ -2623,7 +2623,7 @@
     "name": "Mini Security Camera 4MP, Night Vision",
     "category": "smart-home",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/smart-home-08.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with 4MP security camera.",
     "pros": [
@@ -2657,7 +2657,7 @@
     "name": "Smart Curtain Motor, App Control",
     "category": "smart-home",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/smart-home-09.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with automated smart curtains.",
     "pros": [
@@ -2691,7 +2691,7 @@
     "name": "Wireless Motion Sensor Night Light",
     "category": "smart-home",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/smart-home-10.webp",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with motion-sensor night light.",
     "pros": [
@@ -2725,7 +2725,7 @@
     "name": "Car Phone Holder, Dashboard & Windshield",
     "category": "car-accessories",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/car-accessories-01.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with auto-lock phone mount.",
     "pros": [
@@ -2759,7 +2759,7 @@
     "name": "Magnetic Car Phone Mount, MagSafe",
     "category": "car-accessories",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/car-accessories-02.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with MagSafe magnetic car mount.",
     "pros": [
@@ -2793,7 +2793,7 @@
     "name": "Car Dash Camera 4K, Dual Lens",
     "category": "car-accessories",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/car-accessories-03.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with 4K dual-lens dashcam.",
     "pros": [
@@ -2827,7 +2827,7 @@
     "name": "Car Vacuum Cleaner, Cordless Mini",
     "category": "car-accessories",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/car-accessories-04.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with cordless mini car vacuum.",
     "pros": [
@@ -2861,7 +2861,7 @@
     "name": "Car Air Purifier, Ionizer",
     "category": "car-accessories",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/car-accessories-05.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with car air ionizer purifier.",
     "pros": [
@@ -2895,7 +2895,7 @@
     "name": "Car Charger Dual USB QC 3.0",
     "category": "car-accessories",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/car-accessories-06.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with dual-port fast car charger.",
     "pros": [
@@ -2929,7 +2929,7 @@
     "name": "Car Seat Gap Filler Organizer 2-Pack",
     "category": "car-accessories",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/car-accessories-07.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with seat gap organizer 2-pack.",
     "pros": [
@@ -2963,7 +2963,7 @@
     "name": "Car LED Ambient Light Strip, App Control",
     "category": "car-accessories",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/car-accessories-08.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with RGB car ambient lighting.",
     "pros": [
@@ -2997,7 +2997,7 @@
     "name": "Car Tire Pressure Monitor, Digital",
     "category": "car-accessories",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/car-accessories-09.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with digital tire pressure monitor.",
     "pros": [
@@ -3031,7 +3031,7 @@
     "name": "Car Trunk Organizer, Foldable",
     "category": "car-accessories",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/car-accessories-10.webp",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with foldable trunk organizer.",
     "pros": [
@@ -3065,7 +3065,7 @@
     "name": "Wireless Gaming Mouse, 26K DPI RGB",
     "category": "gaming",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/gaming-01.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with 26K DPI wireless.",
     "pros": [
@@ -3099,7 +3099,7 @@
     "name": "Gaming Headset with Mic, 7.1 Surround",
     "category": "gaming",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/gaming-02.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with 7.1 surround gaming headset.",
     "pros": [
@@ -3133,7 +3133,7 @@
     "name": "RGB Gaming Mouse Pad, Large XXL",
     "category": "gaming",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/gaming-03.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with XXL RGB mouse pad.",
     "pros": [
@@ -3167,7 +3167,7 @@
     "name": "Game Controller for PC/Android, Wireless",
     "category": "gaming",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/gaming-04.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with wireless game controller.",
     "pros": [
@@ -3201,7 +3201,7 @@
     "name": "Mechanical Gaming Keypad, One-Handed",
     "category": "gaming",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/gaming-05.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with one-handed game keypad.",
     "pros": [
@@ -3235,7 +3235,7 @@
     "name": "Gaming Chair Cushion, Ergonomic",
     "category": "gaming",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/gaming-06.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with ergonomic chair cushion.",
     "pros": [
@@ -3269,7 +3269,7 @@
     "name": "RGB PC Cooling Fan Kit, 3-Pack",
     "category": "gaming",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/gaming-07.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with addressable RGB fan 3-pack.",
     "pros": [
@@ -3303,7 +3303,7 @@
     "name": "Gaming Desk Mat, Waterproof Extended",
     "category": "gaming",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/gaming-08.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with extended waterproof mat.",
     "pros": [
@@ -3337,7 +3337,7 @@
     "name": "Wireless Gamepad with Hall Joystick",
     "category": "gaming",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/gaming-09.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with Hall-effect no-drift joystick.",
     "pros": [
@@ -3371,7 +3371,7 @@
     "name": "Streaming Microphone, USB Condenser",
     "category": "gaming",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/gaming-10.webp",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with USB streaming microphone.",
     "pros": [
@@ -3405,7 +3405,7 @@
     "name": "Fitness Tracker Band, HR & SpO2",
     "category": "wearables",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/wearables-01.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with AMOLED fitness band.",
     "pros": [
@@ -3439,7 +3439,7 @@
     "name": "Smart Ring, Health & Sleep Tracking",
     "category": "wearables",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/wearables-02.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with discreet smart health ring.",
     "pros": [
@@ -3473,7 +3473,7 @@
     "name": "Heart Rate Monitor Chest Strap",
     "category": "wearables",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/wearables-03.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with accurate chest HR strap.",
     "pros": [
@@ -3507,7 +3507,7 @@
     "name": "Digital Jump Rope with Counter",
     "category": "wearables",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/wearables-04.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with digital counter jump rope.",
     "pros": [
@@ -3541,7 +3541,7 @@
     "name": "Smart Body Fat Scale, Bluetooth",
     "category": "wearables",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/wearables-05.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with 13-metric body scale.",
     "pros": [
@@ -3575,7 +3575,7 @@
     "name": "Pedometer Clip, 3D Counter",
     "category": "wearables",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/wearables-06.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with simple 3D pedometer.",
     "pros": [
@@ -3609,7 +3609,7 @@
     "name": "Posture Corrector Smart Brace",
     "category": "wearables",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/wearables-07.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with smart posture corrector.",
     "pros": [
@@ -3643,7 +3643,7 @@
     "name": "Smart Water Bottle, Hydration Reminder",
     "category": "wearables",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/wearables-08.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with hydration reminder bottle.",
     "pros": [
@@ -3677,7 +3677,7 @@
     "name": "EMS Muscle Stimulator Ab Belt",
     "category": "wearables",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/wearables-09.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with EMS muscle stimulator.",
     "pros": [
@@ -3711,7 +3711,7 @@
     "name": "Sleep Eye Mask with Bluetooth Music",
     "category": "wearables",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/wearables-10.webp",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with Bluetooth music sleep mask.",
     "pros": [
@@ -3745,7 +3745,7 @@
     "name": "Mini Projector 1080P, Android WiFi",
     "category": "gadgets",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/gadgets-01.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with portable 1080p projector.",
     "pros": [
@@ -3779,7 +3779,7 @@
     "name": "3-Axis Handheld Gimbal Stabilizer",
     "category": "gadgets",
     "badge": "Notable pick",
-    "image": "",
+    "image": "assets/images/products/gadgets-02.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 3-axis phone gimbal.",
     "pros": [
@@ -3813,7 +3813,7 @@
     "name": "Instant Print Camera for Kids, Thermal",
     "category": "gadgets",
     "badge": "Top Pick",
-    "image": "",
+    "image": "assets/images/products/gadgets-03.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with kids instant print camera.",
     "pros": [
@@ -3847,7 +3847,7 @@
     "name": "AI Translation Earbuds, 144 Languages",
     "category": "gadgets",
     "badge": "New",
-    "image": "",
+    "image": "assets/images/products/gadgets-04.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 144-language translation.",
     "pros": [
@@ -3881,7 +3881,7 @@
     "name": "Mini Drone with Camera, Pocket",
     "category": "gadgets",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/gadgets-05.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with pocket camera drone.",
     "pros": [
@@ -3915,7 +3915,7 @@
     "name": "Electronic Dog Training Collar, Rechargeable",
     "category": "gadgets",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/gadgets-06.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with rechargeable dog trainer.",
     "pros": [
@@ -3949,7 +3949,7 @@
     "name": "Digital Microscope, 1000x, WiFi",
     "category": "gadgets",
     "badge": "Worth a look",
-    "image": "",
+    "image": "assets/images/products/gadgets-07.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 1000x WiFi microscope.",
     "pros": [
@@ -3983,7 +3983,7 @@
     "name": "Portable Neck Fan, Bladeless 4000mAh",
     "category": "gadgets",
     "badge": "",
-    "image": "",
+    "image": "assets/images/products/gadgets-08.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with bladeless hands-free neck fan.",
     "pros": [
@@ -4017,7 +4017,7 @@
     "name": "Smart Laser Measure, 50m Digital",
     "category": "gadgets",
     "badge": "Editor's Pick",
-    "image": "",
+    "image": "assets/images/products/gadgets-09.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 50m digital laser measure.",
     "pros": [
@@ -4051,7 +4051,7 @@
     "name": "Mini Thermal Printer, Bluetooth Receipt",
     "category": "gadgets",
     "badge": "Popular pick",
-    "image": "",
+    "image": "assets/images/products/gadgets-10.webp",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with Bluetooth mini printer.",
     "pros": [
