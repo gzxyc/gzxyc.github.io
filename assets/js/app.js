@@ -1,16 +1,27 @@
 /* ==========================================================================
    China Shenzhen Huaqiangbei Electronics — 全站脚本
-   纯原生 JavaScript，无框架、无构建步骤。内容全部来自 content/ 目录 JSON。
-   站点名称、追踪链接模板一律读 site.json，不在代码里写死。
+   纯原生 JavaScript，无框架。内容全部来自 content/ 目录 JSON。
+
+   ★ 两种运行模式（SEO 关键）
+   1) 构建期（Node + jsdom，见 tools/prerender.mjs）：把每个 URL 渲染成完整
+      HTML 静态文件，爬虫无需执行 JS 就能拿到全部正文。
+   2) 运行期（body[data-prerendered="1"]）：DOM 里已有完整内容，脚本只负责
+      交互增强（明暗主题、移动菜单、前端排序），绝不再重绘，避免冲掉预渲染内容。
+
+   链接一律用目录式干净 URL（/p/{id}/、/category/{id}/、/guides/{id}/），
+   由 url*() 函数基于 data-root 计算相对前缀，站点放根目录或子目录都能跑。
    ========================================================================== */
 (function () {
   'use strict';
 
+  var ROOT = document.body.getAttribute('data-root') || '';
+  var PRERENDERED = document.body.getAttribute('data-prerendered') === '1';
+
   var DATA = {
-    site: 'content/site.json',
-    categories: 'content/categories.json',
-    products: 'content/products.json',
-    guides: 'content/guides.json'
+    site: ROOT + 'content/site.json',
+    categories: ROOT + 'content/categories.json',
+    products: ROOT + 'content/products.json',
+    guides: ROOT + 'content/guides.json'
   };
   var state = { site: null, categories: [], products: [], guides: [] };
   var THEME_KEY = 'hqb-electronics-theme';
@@ -24,6 +35,21 @@
   }
   /* 本站为 Amazon Associates 推广站：遵守亚马逊联盟政策，站内不展示任何
      手写的商品价格、折扣、销量、评分或评论数。价格与评价一律由亚马逊页面呈现。 */
+
+  /* ---------------- 干净 URL ---------------- */
+  function uHome() { return ROOT; }
+  function uAll() { return ROOT + 'category/'; }
+  function uCat(id) { return ROOT + 'category/' + encodeURIComponent(id) + '/'; }
+  function uGuides() { return ROOT + 'guides/'; }
+  function uGuide(id) { return ROOT + 'guides/' + encodeURIComponent(id) + '/'; }
+  function uProduct(id) { return ROOT + 'p/' + encodeURIComponent(id) + '/'; }
+  function uAbout() { return ROOT + 'about/'; }
+  function uSearch() { return ROOT + 'search/'; }
+  function rooted(u) {
+    if (!u) return '';
+    if (/^(https?:)?\/\//.test(u) || u.charAt(0) === '/') return u;
+    return ROOT + u;
+  }
 
   /* ---------------- 明暗主题 ---------------- */
   function applyTheme(theme) {
@@ -51,8 +77,7 @@
   /* ---------------- 追踪链接（双层：商品专属链接 > 站点模板） ----------------
      亚马逊联盟按 tag 归因（全站 24 小时 cookie）。
      第一层：商品 affLink（后台用 SiteStripe 生成的带 tag 链接）。
-     第二层：有 ASIN 用 /dp/{asin}?tag=；没有 ASIN 用亚马逊搜索页按商品名搜索 + tag，
-             保证在数据未填全时链接依然有效且能归因。 */
+     第二层：有 ASIN 用 /dp/{asin}?tag=；没有 ASIN 用亚马逊搜索页按商品名搜索 + tag。 */
   function affiliateUrl(p) {
     var aff = state.site.affiliate || {};
     var tid = encodeURIComponent(aff.trackingId || '');
@@ -68,44 +93,53 @@
     return ' target="_blank" rel="sponsored noopener noreferrer"';
   }
 
-  /* ---------------- 图片：专属图优先（本地/外链均可），失败切分类兜底图 ---------------- */
-  function imgTag(p, cls) {
-    var fb = p.fallback || '';
-    var src = (p.image && p.image.replace(/\s/g, '')) ? p.image : fb;
+  /* ---------------- 图片 ----------------
+     Amazon 官方图支持按尺寸后缀取图：卡片 500px、详情页 1000px，
+     不要一律拉 1500px 原图，否则列表页流量和 LCP 会很难看。
+     加载顺序：目标尺寸 → 原图 → 本地品类示意图。 */
+  function imgSrc(url, size) {
+    if (!url) return '';
+    var m = String(url).match(/^(https?:\/\/m\.media-amazon\.com\/images\/I\/)([A-Za-z0-9+%_-]+)/);
+    if (m) return m[1] + m[2] + '._AC_' + size + '_.jpg';
+    return url;
+  }
+  function imgTag(p, cls, size, eager) {
+    var fb = rooted(p.fallback || '');
+    var hi = (p.image && p.image.replace(/\s/g, '')) ? p.image : fb;
+    var src = hi ? imgSrc(hi, size || 'SL500') : fb;
     return '<img' + (cls ? ' class="' + cls + '"' : '') +
-      ' src="' + esc(src) + '" data-fb="' + esc(fb) + '"' +
-      ' alt="' + esc(p.name) + '" loading="lazy"' +
-      ' onerror="this.onerror=null;if(this.dataset.fb&&this.src.indexOf(this.dataset.fb)<0){this.src=this.dataset.fb}">';
+      ' src="' + esc(src) + '" data-hi="' + esc(hi) + '" data-fb="' + esc(fb) + '"' +
+      ' alt="' + esc(p.name) + '"' +
+      (eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') + ' decoding="async"' +
+      ' onerror="var h=this.dataset.hi;if(h&amp;&amp;this.src!==h){this.onerror=null;this.src=h}else{var f=this.dataset.fb;if(f&amp;&amp;this.src!==f){this.src=f;this.onerror=null}}">';
   }
 
   /* ---------------- 通用组件 ---------------- */
   function brandHTML() {
     var s = state.site;
-    /* 品牌完整英文名为 China Shenzhen Huaqiangbei Electronics：
-       页头用「CHINA · SHENZHEN」小字压在 Huaqiangbei Electronics 上方，
-       既完整保留地名层级，又不让导航被超长站名挤爆。 */
     var eyebrow = s.brandEyebrow ? '<span class="brand-eyebrow">' + esc(s.brandEyebrow) + '</span>' : '';
-    return '<a class="brand" href="index.html"><span class="brand-mark">' + esc(s.brandMark || 'H') + '</span>' +
+    return '<a class="brand" href="' + uHome() + '"><span class="brand-mark">' + esc(s.brandMark || 'H') + '</span>' +
       '<span class="brand-wordmark">' + eyebrow +
         esc(s.brandMain || s.name) + ' <span class="brand-accent">' + esc(s.brandAccent || '') + '</span>' +
       '</span></a>';
   }
   function searchForm(value, big) {
-    return '<form class="search-form' + (big ? ' search-big' : '') + '" action="search.html" method="get">' +
+    return '<form class="search-form' + (big ? ' search-big' : '') + '" action="' + uSearch() + '" method="get" role="search">' +
       '<input type="search" name="q" value="' + esc(value || '') + '" placeholder="Search 120 products — earbuds, watches, power banks..." aria-label="Search products">' +
       '<button type="submit" aria-label="Search">\u26B2</button></form>';
   }
   function renderHeader() {
     var s = state.site;
+    var active = document.body.getAttribute('data-nav') || 'home';
     var nav = (s.nav || []).map(function (n) {
-      var active = n.url !== 'index.html' && n.url.indexOf('#') < 0 && location.pathname.indexOf(n.url) > -1;
-      return '<a href="' + esc(n.url) + '"' + (active ? ' class="active"' : '') + '>' + esc(n.label) + '</a>';
+      var on = (n.key || '') === active;
+      return '<a href="' + esc(ROOT + (n.url || '')) + '"' + (on ? ' class="active" aria-current="page"' : '') + '>' + esc(n.label) + '</a>';
     }).join('');
     var host = $('#site-header');
     if (!host) return;
     host.innerHTML =
       '<div class="wrap header-inner">' + brandHTML() +
-        '<nav class="nav" id="nav">' + nav + '</nav>' +
+        '<nav class="nav" id="nav" aria-label="Main">' + nav + '</nav>' +
         '<div class="header-search">' + searchForm('', false) + '</div>' +
         '<button class="menu-btn theme-toggle" id="menu-btn" aria-label="Menu">\u2261</button>' +
         '<button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">\u263D</button>' +
@@ -118,7 +152,11 @@
   function renderFooter() {
     var s = state.site;
     var links = (s.footerLinks || []).map(function (l) {
-      return '<a href="' + esc(l.url) + '">' + esc(l.label) + '</a>';
+      return '<a href="' + esc(ROOT + l.url) + '">' + esc(l.label) + '</a>';
+    }).join('');
+    /* 站内全站导流：页脚固定列出 12 个分类（每个分类页都是可排名的落地页） */
+    var cats = state.categories.map(function (c) {
+      return '<a href="' + uCat(c.id) + '">' + esc(c.name) + '</a>';
     }).join('');
     var host = $('#site-footer');
     if (!host) return;
@@ -128,6 +166,7 @@
           '<div class="footer-brand">' + brandHTML() +
             '<p>' + esc(s.tagline || '') + '</p>' +
             (s.nameZh ? '<p class="footer-zh">' + esc(s.nameZh) + '</p>' : '') + '</div>' +
+          '<div class="footer-cats"><h5>Categories</h5><div class="footer-cat-grid">' + cats + '</div></div>' +
           '<div class="footer-links">' + links + '</div>' +
         '</div>' +
         '<p class="footer-disclosure">' + esc((s.affiliate || {}).disclosure || '') + '</p>' +
@@ -137,14 +176,12 @@
         '</div>' +
       '</div>';
   }
-  function setMeta() {
-    var s = state.site;
-    var d = $('meta[name="description"]');
-    if (d && s.description) d.setAttribute('content', s.description);
-  }
   function catName(id) {
     var c = state.categories.filter(function (x) { return x.id === id; })[0];
     return c ? c.name : id;
+  }
+  function catById(id) {
+    return state.categories.filter(function (x) { return x.id === id; })[0] || null;
   }
   function catIcon(kind, color) {
     var paths = {
@@ -162,19 +199,29 @@
       gadget: '<rect x="4" y="6" width="16" height="12" rx="2" fill="' + color + '"/><circle cx="12" cy="12" r="3" fill="#fff" opacity=".85"/>'
     };
     return '<span class="cat-icon" style="background:' + color + '1f">' +
-      '<svg viewBox="0 0 24 24">' + (paths[kind] || paths.gadget) + '</svg></span>';
+      '<svg viewBox="0 0 24 24" aria-hidden="true">' + (paths[kind] || paths.gadget) + '</svg></span>';
+  }
+  function crumbs(items) {
+    var parts = items.map(function (it, i) {
+      var sep = i ? '<span class="sep" aria-hidden="true">/</span>' : '';
+      if (it.url) return sep + '<a href="' + esc(it.url) + '">' + esc(it.label) + '</a>';
+      return sep + '<span aria-current="page">' + esc(it.label) + '</span>';
+    }).join('');
+    return '<div class="wrap crumb"><nav aria-label="Breadcrumb">' + parts + '</nav></div>';
   }
 
   /* ---------------- 商品卡片（合规：不展示价格/折扣/销量/评分） ---------------- */
-  function productCard(p) {
-    return '<article class="product-card">' +
+  function productCard(p, idx) {
+    var href = uProduct(p.id);
+    return '<article class="product-card" data-name="' + esc(p.name) + '" data-updated="' + esc(p.updated || '') + '"' +
+      (typeof idx === 'number' ? ' data-idx="' + idx + '"' : '') + '>' +
       '<div class="product-media">' +
-        '<a href="product.html?p=' + encodeURIComponent(p.id) + '" aria-label="' + esc(p.name) + '">' + imgTag(p) + '</a>' +
+        '<a href="' + href + '" tabindex="-1" aria-hidden="true">' + imgTag(p, '', 'SL500') + '</a>' +
         (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') +
       '</div>' +
       '<div class="product-body">' +
         '<span class="product-cat">' + esc(catName(p.category)) + '</span>' +
-        '<h3 class="product-name"><a href="product.html?p=' + encodeURIComponent(p.id) + '">' + esc(p.name) + '</a></h3>' +
+        '<h3 class="product-name"><a href="' + href + '">' + esc(p.name) + '</a></h3>' +
         '<p class="product-tagline">' + esc(p.tagline || '') + '</p>' +
         '<div class="product-foot">' +
           '<span class="shop-on">Available on Amazon</span>' +
@@ -185,11 +232,12 @@
   }
 
   function guideCard(g) {
+    var href = uGuide(g.id);
     return '<article class="guide-card">' +
-      '<a href="guide.html?g=' + encodeURIComponent(g.id) + '"><img src="' + esc(g.image) + '" alt="' + esc(g.title) + '" loading="lazy"></a>' +
+      '<a href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + esc(rooted(g.image)) + '" alt="' + esc(g.title) + '" loading="lazy" decoding="async"></a>' +
       '<div class="guide-card-body">' +
         '<div class="guide-meta">' + esc(catName(g.category)) + ' \u00b7 ' + esc(g.readTime) + ' read</div>' +
-        '<h3><a href="guide.html?g=' + encodeURIComponent(g.id) + '">' + esc(g.title) + '</a></h3>' +
+        '<h3><a href="' + href + '">' + esc(g.title) + '</a></h3>' +
         '<p>' + esc(g.excerpt) + '</p>' +
       '</div></article>';
   }
@@ -213,22 +261,30 @@
       return words.every(function (w) { return hay.indexOf(w) > -1; });
     });
   }
-  function sortSelect(current, extra) {
+  function sortSelect(current) {
     var opts = [
       ['', 'Featured'], ['name-asc', 'Name: A to Z'], ['name-desc', 'Name: Z to A'], ['newest', 'Recently added']
     ];
     return '<label class="sort-wrap">Sort by <select id="sort-select">' + opts.map(function (o) {
       return '<option value="' + o[0] + '"' + (current === o[0] ? ' selected' : '') + '>' + o[1] + '</option>';
-    }).join('') + '</select></label>' + (extra || '');
+    }).join('') + '</select></label>';
   }
-  function bindSort(baseParams) {
+  /* 静态页排序：只重排已有 DOM，不重新请求数据、不重绘 */
+  function bindSortDOM() {
     var sel = $('#sort-select');
     if (!sel) return;
     sel.addEventListener('change', function () {
-      var p = new URLSearchParams(baseParams);
-      if (sel.value) p.set('sort', sel.value); else p.delete('sort');
-      var q = p.toString();
-      location.href = location.pathname + (q ? '?' + q : '');
+      var grid = $('.product-grid');
+      if (!grid) return;
+      var cards = $$('.product-card', grid);
+      var key = sel.value;
+      cards.sort(function (a, b) {
+        if (key === 'name-asc') return (a.dataset.name || '').localeCompare(b.dataset.name || '');
+        if (key === 'name-desc') return (b.dataset.name || '').localeCompare(a.dataset.name || '');
+        if (key === 'newest') return (b.dataset.updated || '').localeCompare(a.dataset.updated || '');
+        return (parseInt(a.dataset.idx, 10) || 0) - (parseInt(b.dataset.idx, 10) || 0);
+      });
+      cards.forEach(function (c) { grid.appendChild(c); });
     });
   }
 
@@ -237,7 +293,7 @@
     var s = state.site;
     document.title = s.name + ' — ' + s.tagline;
     var cats = state.categories.map(function (c) {
-      return '<a class="cat-card" href="category.html?c=' + encodeURIComponent(c.id) + '">' +
+      return '<a class="cat-card" href="' + uCat(c.id) + '">' +
         catIcon(c.icon, c.color) + '<h3>' + esc(c.short) + '</h3><p>' + esc(c.description) + '</p></a>';
     }).join('');
     var points = (s.sellingPoints || []).map(function (sp) {
@@ -255,19 +311,19 @@
         '<section class="hero"><div class="wrap hero-inner">' +
           '<div class="hero-copy">' +
             '<span class="hero-flag">HUAQIANGBEI \u00b7 SHENZHEN \u00b7 CURATED TECH</span>' +
-            '<h1>Shenzhen tech.<br><em>Curated for you.</em></h1>' +
+            '<h1>Shenzhen tech.<br><em>Curated from Huaqiangbei.</em></h1>' +
             '<p>' + esc(s.description) + '</p>' +
             '<div class="hero-actions">' +
-              '<a class="btn btn-primary" href="category.html">Explore all products \u2192</a>' +
-              '<a class="btn btn-ghost" href="guides.html">Buying guides</a>' +
+              '<a class="btn btn-primary" href="' + uAll() + '">Explore all products \u2192</a>' +
+              '<a class="btn btn-ghost" href="' + uGuides() + '">Buying guides</a>' +
             '</div>' +
-            '<div class="hero-stats"><div><strong>120+</strong><span>hand-picked products</span></div>' +
-              '<div><strong>12</strong><span>popular categories</span></div>' +
-              '<div><strong>8</strong><span>practical buying guides</span></div></div>' +
+            '<div class="hero-stats"><div><strong>' + state.products.length + '</strong><span>hand-picked products</span></div>' +
+              '<div><strong>' + state.categories.length + '</strong><span>popular categories</span></div>' +
+              '<div><strong>' + state.guides.length + '</strong><span>practical buying guides</span></div></div>' +
           '</div>' +
           '<div class="hero-side">' + searchForm('', true) +
             '<div class="hero-cats">' + state.categories.slice(0, 6).map(function (c) {
-              return '<a href="category.html?c=' + encodeURIComponent(c.id) + '">' +
+              return '<a href="' + uCat(c.id) + '">' +
                 catIcon(c.icon, c.color) + '<span>' + esc(c.short) + '</span></a>';
             }).join('') + '</div>' +
           '</div>' +
@@ -278,27 +334,27 @@
         '<section class="section"><div class="wrap">' +
           '<div class="section-head"><div><h2>Shop by category</h2><p>' + state.products.length +
             ' products across ' + state.categories.length + ' categories — hand-picked from Shenzhen.</p></div>' +
-            '<a class="link-more" href="category.html">View all \u2192</a></div>' +
+            '<a class="link-more" href="' + uAll() + '">View all \u2192</a></div>' +
           '<div class="cat-grid">' + cats + '</div></div></section>' +
 
         '<section class="section band"><div class="wrap">' +
           '<div class="section-head"><div><h2>Featured picks</h2><p>A starting point for your browsing — explore the full range for more.</p></div>' +
-            '<a class="link-more" href="category.html">See all \u2192</a></div>' +
-          '<div class="product-grid">' + featured.map(productCard).join('') + '</div></div></section>' +
+            '<a class="link-more" href="' + uAll() + '">See all \u2192</a></div>' +
+          '<div class="product-grid">' + featured.map(function (p, i) { return productCard(p, i); }).join('') + '</div></div></section>' +
 
         '<section class="section"><div class="wrap">' +
           '<div class="section-head"><div><h2>Recently added</h2><p>The latest products we have shortlisted.</p></div>' +
-            '<a class="link-more" href="category.html?sort=newest">See all \u2192</a></div>' +
-          '<div class="product-grid">' + newest.map(productCard).join('') + '</div></div></section>' +
+            '<a class="link-more" href="' + uAll() + '">See all \u2192</a></div>' +
+          '<div class="product-grid">' + newest.map(function (p, i) { return productCard(p, i); }).join('') + '</div></div></section>' +
 
         '<section class="section band"><div class="wrap">' +
           '<div class="section-head"><div><h2>Buying guides</h2><p>Know what to look for before you buy.</p></div>' +
-            '<a class="link-more" href="guides.html">All guides \u2192</a></div>' +
+            '<a class="link-more" href="' + uGuides() + '">All guides \u2192</a></div>' +
           '<div class="guide-grid">' + guides.map(guideCard).join('') + '</div></div></section>' +
 
         '<section class="section"><div class="wrap"><div class="cta-strip">' +
           '<div><h3>Buy with confidence</h3><p>Every product links to Amazon, where you can check the live price, shipping and returns policy before you decide. We earn a small commission at no extra cost to you.</p></div>' +
-          '<a class="btn btn-primary" href="category.html">Start exploring \u2192</a>' +
+          '<a class="btn btn-primary" href="' + uAll() + '">Start exploring \u2192</a>' +
         '</div></div></section>' +
       '</main><footer class="site-footer" id="site-footer"></footer>';
     renderHeader(); renderFooter();
@@ -308,7 +364,7 @@
   function renderListing(mode) {
     var params = new URLSearchParams(location.search);
     var sort = params.get('sort') || '';
-    var cat = params.get('c') || 'all';
+    var cat = document.body.getAttribute('data-cat') || params.get('c') || 'all';
     var q = params.get('q') || '';
     var isSearch = mode === 'search';
 
@@ -319,54 +375,53 @@
     document.title = (isSearch ? ('Search: ' + (q || 'all products')) :
       (cat === 'all' ? 'All products' : catName(cat))) + ' — ' + state.site.name;
 
+    var info = catById(cat);
     var chips = '';
     if (!isSearch) {
-      chips = '<button class="filter-chip' + (cat === 'all' ? ' active' : '') + '" data-c="all">All (' + state.products.length + ')</button>' +
+      chips = '<a class="filter-chip' + (cat === 'all' ? ' active' : '') + '" href="' + uAll() + '">All (' + state.products.length + ')</a>' +
         state.categories.map(function (c) {
           var n = state.products.filter(function (p) { return p.category === c.id; }).length;
-          return '<button class="filter-chip' + (cat === c.id ? ' active' : '') + '" data-c="' + esc(c.id) + '">' +
-            esc(c.short) + ' (' + n + ')</button>';
+          return '<a class="filter-chip' + (cat === c.id ? ' active' : '') + '" href="' + uCat(c.id) + '">' +
+            esc(c.short) + ' (' + n + ')</a>';
         }).join('');
     }
 
-    var baseParams = isSearch ? (q ? 'q=' + encodeURIComponent(q) : '') : (cat === 'all' ? '' : 'c=' + encodeURIComponent(cat));
+    var head = isSearch
+      ? '<h1>Search products</h1>' + searchForm(q, true) +
+        '<p class="result-line">' + list.length + ' result' + (list.length === 1 ? '' : 's') +
+        (q ? ' for <strong>' + esc(q) + '</strong>' : '') + '</p>'
+      : '<h1>' + (cat === 'all' ? 'All Products — Curated Shenzhen Tech' : esc(catName(cat))) + '</h1>' +
+        '<p>' + list.length + ' hand-picked products. Compare specs and read our notes, then check the live price on Amazon.</p>' +
+        (info && info.intro ? '<p class="page-intro">' + esc(info.intro) + '</p>' : '');
+
     $('#app').innerHTML =
       '<header class="site-header" id="site-header"></header><main>' +
-        '<div class="page-head"><div class="wrap">' +
-          (isSearch
-            ? '<h1>Search products</h1>' + searchForm(q, true) +
-              '<p class="result-line">' + list.length + ' result' + (list.length === 1 ? '' : 's') +
-              (q ? ' for <strong>' + esc(q) + '</strong>' : '') + '</p>'
-            : '<h1>' + (cat === 'all' ? 'All products' : esc(catName(cat))) + '</h1>' +
-              '<p>' + list.length + ' hand-picked products. Compare specs and read our notes, then check the live price on Amazon.</p>') +
-        '</div></div>' +
+        (isSearch ? '' : crumbs(cat === 'all'
+          ? [{ label: 'Home', url: uHome() }, { label: 'All Products' }]
+          : [{ label: 'Home', url: uHome() }, { label: 'All Products', url: uAll() }, { label: catName(cat) }])) +
+        '<div class="page-head"><div class="wrap">' + head + '</div></div>' +
         '<section class="section"><div class="wrap">' +
           (chips ? '<div class="filter-bar" id="filters">' + chips + '</div>' : '') +
-          '<div class="list-toolbar">' + sortSelect(sort, '<span class="list-count">' + list.length + ' products</span>') + '</div>' +
+          '<div class="list-toolbar">' + sortSelect(sort) + '<span class="list-count">' + list.length + ' products</span></div>' +
           (list.length
-            ? '<div class="product-grid">' + list.map(productCard).join('') + '</div>'
+            ? '<div class="product-grid">' + list.map(function (p, i) { return productCard(p, i); }).join('') + '</div>'
             : '<div class="empty-state"><span class="big">0</span>No products found. Try a different search term.</div>') +
         '</div></section>' +
       '</main><footer class="site-footer" id="site-footer"></footer>';
     renderHeader(); renderFooter();
-    bindSort(baseParams);
-    $$('#filters .filter-chip').forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        var c = chip.getAttribute('data-c');
-        var p = new URLSearchParams();
-        if (c !== 'all') p.set('c', c);
-        if (sort) p.set('sort', sort);
-        var s = p.toString();
-        location.href = 'category.html' + (s ? '?' + s : '');
-      });
-    });
+    bindSortDOM();
   }
   function renderCategory() { renderListing('category'); }
   function renderSearch() { renderListing('search'); }
 
+  /* 分类页：与本品类相关的选购指南（站内交叉内链） */
+  function categoryGuides(catId) {
+    return state.guides.filter(function (g) { return g.category === catId; });
+  }
+
   /* ---------------- 商品详情（成交重点页） ---------------- */
   function renderProduct() {
-    var id = new URLSearchParams(location.search).get('p');
+    var id = document.body.getAttribute('data-pid') || new URLSearchParams(location.search).get('p');
     var p = state.products.filter(function (x) { return x.id === id; })[0];
     if (!p) {
       $('#app').innerHTML = '<header class="site-header" id="site-header"></header><main><div class="empty-state"><span class="big">404</span>Product not found.</div></main><footer class="site-footer" id="site-footer"></footer>';
@@ -376,23 +431,26 @@
     var pros = (p.pros || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     var cons = (p.cons || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     var specs = Object.keys(p.specs || {}).map(function (k) {
-      return '<tr><td>' + esc(k) + '</td><td>' + esc(p.specs[k]) + '</td></tr>';
+      return '<tr><th scope="row">' + esc(k) + '</th><td>' + esc(p.specs[k]) + '</td></tr>';
     }).join('');
     var related = state.products.filter(function (x) {
       return x.category === p.category && x.id !== p.id;
     }).slice(0, 4);
+    var relGuides = categoryGuides(p.category).slice(0, 2);
     var url = esc(affiliateUrl(p));
 
     $('#app').innerHTML =
       '<header class="site-header" id="site-header"></header><main>' +
-        '<div class="wrap crumb"><a href="category.html?c=' + encodeURIComponent(p.category) + '">\u2190 ' + esc(catName(p.category)) + '</a>' +
-          '<span> / </span><span>' + esc(p.name) + '</span></div>' +
+        crumbs([{ label: 'Home', url: uHome() },
+          { label: 'All Products', url: uAll() },
+          { label: catName(p.category), url: uCat(p.category) },
+          { label: p.name }]) +
         '<div class="wrap detail-grid">' +
-          '<div class="detail-media">' + imgTag(p, 'detail-img') +
+          '<div class="detail-media">' + imgTag(p, 'detail-img', 'SL1000', true) +
             '<div class="media-tags">' +
             (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div></div>' +
           '<div class="detail-info">' +
-            '<span class="product-cat">' + esc(catName(p.category)) + ' \u00b7 SHENZHEN CURATED</span>' +
+            '<span class="product-cat"><a href="' + uCat(p.category) + '">' + esc(catName(p.category)) + '</a> \u00b7 SHENZHEN CURATED</span>' +
             '<h1>' + esc(p.name) + '</h1>' +
             '<p class="detail-tagline">' + esc(p.tagline) + '</p>' +
             '<div class="detail-meta"><span class="shop-on">Available on Amazon \u00b7 check live price, shipping and reviews there</span></div>' +
@@ -406,11 +464,17 @@
             '<table class="spec-table"><tbody>' + specs + '</tbody></table>' +
             '<p class="price-note">Prices and availability change frequently. Check the live price on Amazon before buying.</p>' +
             '<a class="btn btn-outline btn-lg" href="' + url + '"' + dealAttrs() + '>View on Amazon \u2192</a>' +
+            (relGuides.length ? '<div class="related-guides"><h4>Read before you buy</h4><ul>' +
+              relGuides.map(function (g) {
+                return '<li><a href="' + uGuide(g.id) + '">' + esc(g.title) + '</a></li>';
+              }).join('') + '</ul></div>' : '') +
           '</div>' +
         '</div>' +
         (related.length ? '<section class="section band"><div class="wrap">' +
-          '<div class="section-head"><h2>More in ' + esc(catName(p.category)) + '</h2></div>' +
-          '<div class="product-grid">' + related.map(productCard).join('') + '</div></div></section>' : '') +
+          '<div class="section-head"><div><h2>More in ' + esc(catName(p.category)) + '</h2>' +
+          '<p>Compare with the rest of our ' + esc(catName(p.category).toLowerCase()) + ' picks.</p></div>' +
+          '<a class="link-more" href="' + uCat(p.category) + '">See all \u2192</a></div>' +
+          '<div class="product-grid">' + related.map(function (x, i) { return productCard(x, i); }).join('') + '</div></div></section>' : '') +
       '</main><footer class="site-footer" id="site-footer"></footer>';
     renderHeader(); renderFooter();
   }
@@ -420,6 +484,7 @@
     document.title = 'Buying guides — ' + state.site.name;
     $('#app').innerHTML =
       '<header class="site-header" id="site-header"></header><main>' +
+        crumbs([{ label: 'Home', url: uHome() }, { label: 'Buying guides' }]) +
         '<div class="page-head"><div class="wrap"><h1>Buying guides</h1>' +
           '<p>Practical, no-fluff advice so you know exactly what to look for — and what not to pay for.</p></div></div>' +
         '<section class="section"><div class="wrap"><div class="guide-grid">' +
@@ -428,7 +493,7 @@
     renderHeader(); renderFooter();
   }
   function renderGuide() {
-    var id = new URLSearchParams(location.search).get('g');
+    var id = document.body.getAttribute('data-gid') || new URLSearchParams(location.search).get('g');
     var g = state.guides.filter(function (x) { return x.id === id; })[0];
     if (!g) {
       $('#app').innerHTML = '<header class="site-header" id="site-header"></header><main><div class="empty-state"><span class="big">404</span>Guide not found.</div></main><footer class="site-footer" id="site-footer"></footer>';
@@ -442,14 +507,19 @@
     }).join('');
     var picks = state.products.filter(function (p) { return p.category === g.category; }).slice(0, 3);
     $('#app').innerHTML =
-      '<header class="site-header" id="site-header"></header><main><article class="article">' +
-        '<a class="link-more" href="guides.html">\u2190 All guides</a>' +
-        '<h1 style="margin-top:20px">' + esc(g.title) + '</h1>' +
-        '<div class="article-meta">' + esc(g.date) + ' \u00b7 ' + esc(g.readTime) + ' read \u00b7 ' + esc(catName(g.category)) + '</div>' +
-        '<img class="cover" src="' + esc(g.image) + '" alt="' + esc(g.title) + '">' +
+      '<header class="site-header" id="site-header"></header><main>' +
+        crumbs([{ label: 'Home', url: uHome() },
+          { label: 'Buying guides', url: uGuides() },
+          { label: g.title }]) +
+      '<article class="article">' +
+        '<h1>' + esc(g.title) + '</h1>' +
+        '<div class="article-meta">' + esc(g.date) + ' \u00b7 ' + esc(g.readTime) + ' read \u00b7 ' +
+          '<a href="' + uCat(g.category) + '">' + esc(catName(g.category)) + '</a></div>' +
+        '<img class="cover" src="' + esc(rooted(g.image)) + '" alt="' + esc(g.title) + '">' +
         '<div class="article-body">' + body + '</div>' +
-        (picks.length ? '<section class="guide-picks"><h2>Our picks in ' + esc(catName(g.category)) + '</h2>' +
-          '<div class="product-grid">' + picks.map(productCard).join('') + '</div></section>' : '') +
+        (picks.length ? '<section class="guide-picks"><h2>Our picks in ' +
+          '<a href="' + uCat(g.category) + '">' + esc(catName(g.category)) + '</a></h2>' +
+          '<div class="product-grid">' + picks.map(function (p, i) { return productCard(p, i); }).join('') + '</div></section>' : '') +
       '</article></main><footer class="site-footer" id="site-footer"></footer>';
     renderHeader(); renderFooter();
   }
@@ -459,7 +529,9 @@
     document.title = 'About — ' + state.site.name;
     var s = state.site;
     $('#app').innerHTML =
-      '<header class="site-header" id="site-header"></header><main><div class="about">' +
+      '<header class="site-header" id="site-header"></header><main>' +
+        crumbs([{ label: 'Home', url: uHome() }, { label: 'About' }]) +
+        '<div class="about">' +
         '<h1>About ' + esc(s.name) + '</h1>' +
         '<p>We are an independent site inspired by Huaqiangbei — the sprawling market in Shenzhen where much of the world\'s consumer tech is made and traded. Our job is simple: find interesting products, compare verifiable specs and write honest notes, then point you to Amazon to check the live price and buy with confidence.</p>' +
         '<h2>How we make money</h2>' +
@@ -483,13 +555,20 @@
       return r.json();
     });
   }
+  function bindStatic() {
+    var menuBtn = $('#menu-btn');
+    if (menuBtn) menuBtn.addEventListener('click', function () { $('#nav').classList.toggle('open'); });
+    bindThemeToggle();
+    bindSortDOM();
+  }
   function boot() {
     initTheme();
+    /* 预渲染页面：正文与页头页脚已在 HTML 里，只需挂交互 */
+    if (PRERENDERED) { bindStatic(); return; }
     Promise.all([loadJSON(DATA.site), loadJSON(DATA.categories),
       loadJSON(DATA.products), loadJSON(DATA.guides)]).then(function (res) {
       state.site = res[0]; state.categories = res[1];
       state.products = res[2]; state.guides = res[3];
-      setMeta();
       var page = document.body.dataset.page || 'home';
       var routes = {
         home: renderHome, category: renderCategory, search: renderSearch,

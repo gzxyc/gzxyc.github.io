@@ -34,47 +34,54 @@
     "searchTemplate": "https://www.amazon.com/s?k={q}&tag={tid}",
     "disclosure": "As an Amazon Associate I earn from qualifying purchases. Prices and availability on Amazon change frequently; always check the live price on the product page. All picks and opinions are our own."
   },
+  "url": "https://gzxyc.github.io",
   "nav": [
     {
       "label": "Home",
-      "url": "index.html"
+      "url": "",
+      "key": "home"
     },
     {
       "label": "All Products",
-      "url": "category.html"
+      "url": "category/",
+      "key": "products"
     },
     {
       "label": "Buying Guides",
-      "url": "guides.html"
-    },
-    {
-      "label": "Why Us",
-      "url": "about.html"
+      "url": "guides/",
+      "key": "guides"
     },
     {
       "label": "About",
-      "url": "about.html"
+      "url": "about/",
+      "key": "about"
     }
   ],
   "footerLinks": [
     {
       "label": "All Products",
-      "url": "category.html"
+      "url": "category/"
     },
     {
       "label": "Buying Guides",
-      "url": "guides.html"
+      "url": "guides/"
     },
     {
-      "label": "Affiliate Disclosure",
-      "url": "about.html#disclosure"
+      "label": "About & Disclosure",
+      "url": "about/"
     },
     {
       "label": "Contact",
-      "url": "about.html#contact"
+      "url": "about/#contact"
     }
   ],
   "copyright": "China Shenzhen Huaqiangbei Electronics. All rights reserved.",
   "nameZh": "中国深圳华强北电子产品",
-  "brandEyebrow": "CHINA · SHENZHEN"
+  "brandEyebrow": "CHINA · SHENZHEN",
+  "verification": {
+    "google": "",
+    "bing": "",
+    "pinterest": "",
+    "_note": "把 Search Console / Bing 提供的验证码填到对应字段，运行 node tools/prerender.mjs 会注入全站 meta 标签"
+  }
 }

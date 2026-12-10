@@ -5,7 +5,9 @@
     "short": "Earbuds",
     "icon": "earbuds",
     "color": "#c1362e",
-    "description": "Hand-picked earbuds inspired by Shenzhen — tested specs and honest notes."
+    "description": "Hand-picked budget TWS earbuds with real specs: ANC depth, Bluetooth version, driver size and battery life. Compare 10 picks, then check the live price on Amazon.",
+    "seoTitle": "Best Budget TWS Earbuds — 10 Shenzhen Picks",
+    "intro": "True wireless earbuds are the category Shenzhen does best: the same chipsets and drivers that show up in expensive flagship models appear here at a fraction of the price. What separates a good pair from a bad one is rarely the brand — it is the details. Look for Bluetooth 5.3 or newer to avoid dropouts, a claimed ANC depth you can actually verify, and a battery figure quoted per earbud rather than for the case alone. Our picks below are the ones whose listings state their specs plainly, from ANC models for commuting to low-latency pairs for mobile gaming."
   },
   {
     "id": "smart-watches",
@@ -13,7 +15,9 @@
     "short": "Watches",
     "icon": "watch",
     "color": "#b5342c",
-    "description": "Hand-picked watches inspired by Shenzhen — tested specs and honest notes."
+    "description": "Ten budget smartwatches compared on display, battery life, GPS and health sensors. Honest specs, no inflated marketing claims — check live prices on Amazon.",
+    "seoTitle": "Budget Smartwatches Worth Buying — 10 Picks",
+    "intro": "A budget smartwatch is a compromise, and the trick is knowing which compromises are acceptable. The display, the battery claim and the sensor array are where cheap watches cut corners first. A 1.8-inch AMOLED with an always-on option is a genuine upgrade you can feel every day; a heart-rate sensor that only works when you sit perfectly still is not. We list battery life as the manufacturer states it and note where a claim is likely measured with features disabled, so you can judge the trade-off yourself before you buy."
   },
   {
     "id": "power-banks",
@@ -21,7 +25,9 @@
     "short": "Power",
     "icon": "battery",
     "color": "#a8452f",
-    "description": "Hand-picked power inspired by Shenzhen — tested specs and honest notes."
+    "description": "20000mAh power banks, slim 10000mAh packs and magnetic wireless models compared on real output wattage, port count and airline-safe capacity.",
+    "seoTitle": "Best Portable Chargers & Power Banks — 10 Picks",
+    "intro": "Power bank capacity is the most misleading number in consumer electronics. A 20000mAh pack rarely delivers 20000mAh to your phone — conversion losses and voltage step-up eat a chunk of it, and the honest listings tell you the rated output in watt-hours. What matters more is output wattage: 65W USB-C PD will fast-charge a laptop, 20W will not, and a magnetic pack that snaps to the back of a phone is a different product entirely from a brick in your bag. We sort these picks by what they can actually charge, so you can pick by device rather than by mAh."
   },
   {
     "id": "phone-cases",
@@ -29,7 +35,9 @@
     "short": "Cases",
     "icon": "case",
     "color": "#9c3f6b",
-    "description": "Hand-picked cases inspired by Shenzhen — tested specs and honest notes."
+    "description": "Rugged, clear and MagSafe-compatible phone cases compared on drop rating, magnet strength and button feel. Ten picks with the details listed plainly.",
+    "seoTitle": "Phone Cases & MagSafe Accessories — 10 Picks",
+    "intro": "A phone case is the cheapest insurance you will ever buy, and the differences between a good one and a generic one show up in the details: a raised lip around the camera, a magnet ring strong enough to hold through a bumpy car ride, buttons that still click. Clear cases yellow with UV exposure; rugged cases add bulk you may not want. Our picks cover both ends, plus the MagSafe-compatible models that work with the magnetic chargers and mounts in our charging section."
   },
   {
     "id": "chargers",
@@ -37,7 +45,9 @@
     "short": "Charging",
     "icon": "charger",
     "color": "#3f6b9c",
-    "description": "Hand-picked charging inspired by Shenzhen — tested specs and honest notes."
+    "description": "65W GaN chargers, multi-port USB-C bricks and magnetic wireless charging pads compared on real output, port sharing and heat under load.",
+    "seoTitle": "GaN Chargers, Cables & Wireless Pads — 10 Picks",
+    "intro": "Gallium nitride was the quiet revolution in charging: a 65W GaN brick is now small enough to disappear in a jacket pocket, and it runs cooler than the laptop charger it replaces. The catch is that multi-port chargers rarely deliver full wattage to every port at once — plug a laptop and a phone into a 65W brick and the split is usually 45W plus 20W. Every pick below states its port configuration and its maximum single-port output, so you can size the charger to the devices you actually carry."
   },
   {
     "id": "keyboards",
@@ -45,7 +55,9 @@
     "short": "Keyboards",
     "icon": "keyboard",
     "color": "#4a5a8c",
-    "description": "Hand-picked keyboards inspired by Shenzhen — tested specs and honest notes."
+    "description": "75% and 65% mechanical keyboards compared on switch type, hot-swap support, connectivity and build. Ten boards worth the desk space.",
+    "seoTitle": "Budget Mechanical Keyboards — 10 Picks",
+    "intro": "Mechanical keyboards have quietly become one of the best value categories coming out of Shenzhen. The features that used to cost real money — hot-swap sockets, gasket mounting, tri-mode wireless, a decent keycap set — now appear on boards at hobbyist prices. What still separates them is tuning: a cheap board can sound hollow and ping, while a well-damped one sounds solid out of the box. We favour boards you can open up and modify, and we note the layout (full-size, 75%, 65%) because that choice matters more day to day than any spec sheet."
   },
   {
     "id": "speakers",
@@ -53,7 +65,9 @@
     "short": "Speakers",
     "icon": "speaker",
     "color": "#2f7a68",
-    "description": "Hand-picked speakers inspired by Shenzhen — tested specs and honest notes."
+    "description": "Waterproof portable Bluetooth speakers compared on driver size, real output wattage, battery hours and whether they float. Ten picks for outdoors.",
+    "seoTitle": "Portable Bluetooth Speakers — 10 Picks",
+    "intro": "Portable speaker wattage numbers are written for the marketing department, not the physics department. A 40W claim on a speaker the size of a coffee cup is peak, not RMS, and it tells you almost nothing about how loud the thing actually gets. What you can compare honestly is driver size, the IP rating, whether it floats, and battery hours at a stated volume. If you are taking it to a beach or a pool, the IP rating and the strap matter more than any wattage claim — and a speaker that survives one summer is worth more than one that sounds better for a week."
   },
   {
     "id": "smart-home",
@@ -61,7 +75,9 @@
     "short": "Smart Home",
     "icon": "home",
     "color": "#c1682e",
-    "description": "hand-picked smart home from Shenzhen — tested picks with clear specs."
+    "description": "Wi-Fi smart plugs, addressable LED strips and smart bulbs compared on app support, local control and whether they need a hub. Ten picks to start with.",
+    "seoTitle": "Smart Plugs, LED Strips & Smart Home — 10 Picks",
+    "intro": "The smart home is where cheap hardware and bad software collide. A smart plug that needs a proprietary hub, or a bulb that stops responding when your internet drops, is worse than the switch on the wall. The questions worth asking are simple: does it work over plain Wi-Fi, does it keep working offline, and does it integrate with the voice assistant you already use. Our picks start with the two cheapest ways in — a smart plug and a strip of addressable LEDs — because those teach you what you actually want before you spend more."
   },
   {
     "id": "car-accessories",
@@ -69,7 +85,9 @@
     "short": "Car Gear",
     "icon": "car",
     "color": "#37566e",
-    "description": "hand-picked car gear from Shenzhen — tested picks with clear specs."
+    "description": "Dash cams, magnetic phone mounts and car chargers compared on sensor quality, mount grip and heat tolerance. Ten practical picks for the daily drive.",
+    "seoTitle": "Car Accessories That Actually Help — 10 Picks",
+    "intro": "Car accessories are bought in a hurry and regretted slowly. A dash cam whose footage is unreadable at night, a mount that drops your phone at the first speed bump, a charger that overheats in a sun-baked cabin — all of these are common, and all of them are avoidable if you check the right detail first. For dash cams that means the sensor and the resolution at night, not the daytime marketing shots; for mounts it means the magnet grade and the vent or dash attachment. These picks are the ones whose listings answer those questions."
   },
   {
     "id": "gaming",
@@ -77,7 +95,9 @@
     "short": "Gaming",
     "icon": "gaming",
     "color": "#6b3fa0",
-    "description": "Hand-picked gaming inspired by Shenzhen — tested specs and honest notes."
+    "description": "Gaming mice, headsets and desk mats compared on sensor, polling rate, connection latency and comfort. Ten picks that hold up in real play.",
+    "seoTitle": "Budget Gaming Gear — Mice, Headsets & Pads",
+    "intro": "Gaming gear is sold on numbers that stop mattering fast: DPI past 8000 is unusable for most players, and a 26K sensor means nothing if the shape hurts your hand after an hour. What actually changes how you play is weight, shape, click feel and whether the wireless link is stable — plus a polling rate that matches your monitor. We list the sensor and the connection honestly rather than the headline number, and we include the cheap desk mats and pads that make a bigger difference to your setup than another mouse would."
   },
   {
     "id": "wearables",
@@ -85,7 +105,9 @@
     "short": "Wearables",
     "icon": "fitness",
     "color": "#2f7a4a",
-    "description": "Hand-picked wearables inspired by Shenzhen — tested specs and honest notes."
+    "description": "Fitness bands, smart rings and body-composition scales compared on sensor accuracy, battery and app quality. Ten picks for tracking without a subscription.",
+    "seoTitle": "Fitness Trackers & Smart Scales — 10 Picks",
+    "intro": "Wearables are only as useful as the data they give you back. A band that counts steps generously and sleep poorly is a toy; one with a decent optical sensor and a readable app is genuinely useful. The same goes for smart scales — body composition estimates vary wildly between models, so consistency day to day matters more than absolute accuracy. None of our picks require a subscription to see your own data, which is increasingly rare and worth checking before you buy."
   },
   {
     "id": "gadgets",
@@ -93,6 +115,8 @@
     "short": "Gadgets",
     "icon": "gadget",
     "color": "#b5662e",
-    "description": "Hand-picked gadgets inspired by Shenzhen — tested specs and honest notes."
+    "description": "Portable mini projectors, handheld gimbals and instant cameras compared on brightness, stabilisation and print quality. Ten fun picks that work.",
+    "seoTitle": "Creative Gadgets & Mini Projectors — 10 Picks",
+    "intro": "This is the corner of the site for things you buy because they are interesting rather than necessary — a projector that turns a blank wall into a cinema, a gimbal that makes phone video look like it was shot on something much bigger, a printer that produces a physical photo in seconds. The specs still matter: projector brightness in ANSI lumens (not the inflated lamp figure), gimbal axis count and payload, print quality per sheet. We keep the honest numbers and skip the hype, because a gadget that disappoints is worse than no gadget at all."
   }
 ]

@@ -7,3 +7,6 @@ content/*.before-official.json
 content/*.before-real.json
 tools/*.py
 tools/*.json
+
+# 构建依赖（jsdom 仅用于预渲染）
+node_modules/

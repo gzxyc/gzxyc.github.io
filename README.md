@@ -31,24 +31,33 @@
 | 商品 | 120 件，12 大品类（耳机/手表/充电/手机壳/充电器/键盘/音箱/智能家居/车载/游戏/穿戴/创意数码） |
 | 内容 | 8 篇选购指南（SEO 引流 + 建立信任） |
 | 功能 | 全站搜索、分类筛选、4 种排序、深浅主题、响应式 |
+| SEO | **144 个页面全部服务端预渲染成静态 HTML**（爬虫不执行 JS 也能读到全文）；干净目录式 URL；逐页唯一 title/description/canonical；Product / Article / BreadcrumbList / ItemList / Organization / WebSite 结构化数据；sitemap 含 lastmod |
 | 成交设计 | 原创规格比对、优缺点、评语、多处购买入口、联盟披露；价格/评价交给亚马逊呈现 |
 | 图片 | 亚马逊官方商品图直链（每件商品对应真实 ASIN，名/图/链接三者一致），失败时回退本地品类示意图 |
 | 佣金 | 双层追踪（商品专属 affLink + 全站 Tracking ID / tag），当前为**占位符，未配置前无佣金** |
-| 托管 | 纯静态、零构建、无外部依赖，任何静态托管平台都能直接放 |
+| 托管 | 纯静态产物，任何静态托管平台都能直接放（`node_modules` 只是构建期依赖，不上线） |
 
 **⚠️ 最重要的一件事**：现在所有购买链接里是占位符 `YOUR_TRACKING_ID`，
 **不配置就拿不到佣金**。请先读 **[佣金配置指南.md](佣金配置指南.md)**，注册亚马逊联盟并配好。
 
 ---
 
-## 页面结构
+## 页面结构（全部是预渲染出的静态目录式 URL）
 
-- `index.html` 首页：Hero + 搜索 + 3 卖点 + 12 品类 + 精选 + 最近上架 + 指南 + CTA
-- `category.html` 商品列表：120 件，可筛选、排序（`?c=品类ID&sort=排序`）
-- `search.html` 搜索页：关键词全文搜索（`?q=关键词`）
-- `product.html` 商品详情：规格、优缺点、评语、双购买按钮（`?p=商品ID`）
-- `guides.html` / `guide.html` 指南列表与正文（正文内嵌对应商品推荐）
-- `about.html` 关于 + 联盟披露 + 联系方式
+| URL | 页面 |
+| --- | --- |
+| `/` | 首页：Hero + 搜索 + 3 卖点 + 12 品类 + 精选 + 最近上架 + 指南 + CTA |
+| `/category/` | 全部 120 件商品 |
+| `/category/{品类ID}/` | 12 个分类落地页（含独立导语正文，每页一个主关键词） |
+| `/p/{商品ID}/` | 120 个商品详情页（规格、优缺点、评语、双购买按钮、相关指南） |
+| `/guides/` | 指南列表 |
+| `/guides/{指南ID}/` | 8 篇选购指南正文 |
+| `/about/` | 关于 + 联盟披露 + 联系方式 |
+| `/search/?q=` | 站内搜索（`noindex`，不进 sitemap） |
+| `/404.html` | 自定义 404 |
+
+**旧地址全部保留跳转**：`product.html?p=`、`guide.html?g=`、`category.html?c=`、`guides.html`、`about.html`、`search.html`
+都会用 JS 跳到对应的新目录式地址，并标 `noindex`，不会产生死链或重复内容。
 
 ---
 
@@ -60,20 +69,31 @@
 | `content/products.json` | 120 件真实在售商品（真实 ASIN + 官方图直链 + 规格 + 优缺点 + 评语），**无价格/销量/评分字段** |
 | `content/categories.json` | 12 个品类 |
 | `content/guides.json` | 8 篇选购指南 |
-| `assets/js/app.js` | 全站渲染、搜索、排序、追踪链接生成、图片兜底 |
+| `assets/js/app.js` | 全站渲染、搜索、排序、追踪链接生成、图片兜底。**构建期被 jsdom 调用生成静态 HTML，运行期只挂交互**（`body[data-prerendered="1"]`） |
 | `assets/css/style.css` | 全站样式（中国红主色、深浅主题） |
 | `assets/images/` | 12 张品类示意图（兜底用）+ favicon |
-| `tools/gen_seed.py` | 旧的速卖通种子脚本（**勿运行**，会写回违规价格字段） |
-| `tools/gen_guides.py` | 重新生成指南（旧版，注意复核合规） |
-| `tools/gen_sitemap.py` | 从 content/ 自动生成 sitemap + robots |
+| `tools/prerender.mjs` | **构建脚本**：预渲染 144 个页面 + 注入 SEO 标签与 JSON-LD + 生成 sitemap/robots/404/跳转桩 |
+| `tools/check_seo.mjs` | **SEO 体检**：标题唯一性、canonical 自指、JSON-LD 合法性、死链、h1 唯一、sitemap 一致性 |
+| `tools/check_data.cjs` | 数据合规校验（ASIN 格式、官方图直链、`tag=` 归因） |
+| `tools/gen_seed.py` / `gen_guides.py` | 早期一次性脚本（**勿再运行**，会写回违规价格字段或覆盖现有文案） |
+| `SEO优化说明.md` | **关键词策略、页面关键词映射、Search Console 提交步骤** |
 | `佣金配置指南.md` | **如何注册亚马逊联盟、拿 Tracking ID、配置佣金** |
 
 ---
 
 ## 数据维护
 
-所有内容都在 `content/` 的 JSON 里，改完刷新即可，无需构建。
-商品增减后跑一次 `python tools/gen_sitemap.py https://你的域名/` 更新站点地图。
+所有内容都在 `content/` 的 JSON 里。**改完内容必须重新构建**，否则线上还是旧的静态 HTML：
+
+```bash
+npm install          # 首次：装构建依赖 jsdom
+npm run build        # 预渲染全部页面 + 重写 sitemap/robots
+npm run check        # SEO 体检，必须全绿再推送
+```
+
+商品/分页/指南增删后，`sitemap.xml` 的 URL 列表会跟着自动重算，不用手改。
+**站点地址只写在 `content/site.json` 的 `url` 字段**，换域名改它再 `npm run build` 即可
+（canonical、OG、sitemap、robots 会全部同步）。
 
 **填入真实商品**（三步）：
 1. 在亚马逊找到对应商品，复制它的 **ASIN**（商品页 URL 里 `/dp/` 后面那 10 位字符），填进该商品的 `asin` 字段；
@@ -91,17 +111,19 @@
 3. [ ] 逐步把种子商品的 `asin` 换成真实 ASIN（未填时会自动用商品名在亚马逊搜索并带 tag，链接仍有效）
 4. [ ] 确认亚马逊联盟后台已报备本站域名并通过审核（一般 1–3 个工作日）
 5. [ ] 淘宝/社媒引流时只分享本站链接，不要在邮件里直接发亚马逊联盟链接（违反亚马逊规则）
-6. [ ] `tools/gen_sitemap.py 你的域名` 更新 sitemap/robots 地址
-7. [ ] 把整个目录原样上传到任意静态托管平台（当前托管在 GitHub Pages：`https://gzxyc.github.io/`）
+6. [ ] 换域名时改 `content/site.json` 的 `url`，再 `npm run build` 重新生成 canonical/sitemap/robots
+7. [ ] 推送到任意静态托管平台（当前托管在 GitHub Pages：`https://gzxyc.github.io/`）
 8. [ ] 确认 `site.json` 的 `email` 是真实可用邮箱
+9. [ ] **按 [SEO优化说明.md](SEO优化说明.md) 把站点提交到 Google Search Console 与 Bing，提交 `sitemap.xml`**
 
 ---
 
 ## 技术约束
 
-- 纯静态、零构建、无框架、无外部依赖；所有路径相对，换域名/子目录不用改代码
-- 页面由 `assets/js/app.js` 读取 JSON 渲染；`file://` 下 `fetch()` 被浏览器拦截，本地预览需起 HTTP 服务
-- 图片用本站自绘示意图：不存储、不外链第三方商品图
+- 产物是纯静态 HTML/CSS/JS，无框架、无运行时依赖；页面内的资源路径按层级用相对前缀（`data-root`）计算，站点放根目录或子目录都能跑
+- **构建期渲染、运行期不重绘**：`app.js` 检测到 `data-prerendered="1"` 时只挂交互（主题、菜单、排序），不会冲掉预渲染内容
+- 链接一律用目录式干净 URL，`url*()` 函数统一生成，不要在页面里手写 `.html` 链接
+- 图片直接引用亚马逊官方图直链，卡片取 `_AC_SL500_`、详情取 `_AC_SL1000_`，加载失败依次回退原图 → 本地品类示意图
 - 联盟披露与 `sponsored` 标记是亚马逊联盟合规要求，**不要删**
 - 归因机制：亚马逊按 `tag` 记录全站 cookie（24 小时），访客点击任一链接后 24 小时内在亚马逊的下单都可能计佣
 
@@ -111,3 +133,4 @@
 python -m http.server 8123
 # 打开 http://127.0.0.1:8123/
 ```
+预渲染后每个 URL 都是真实文件，直接访问 `http://127.0.0.1:8123/p/tws-earbuds-01/` 也能看到完整页面（不依赖 JS 渲染）。

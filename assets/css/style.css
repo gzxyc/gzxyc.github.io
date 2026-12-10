@@ -459,3 +459,30 @@ button { font-family: inherit; cursor: pointer; }
 }
 .brand .brand-eyebrow { color: var(--text-soft); }
 .footer-zh { margin-top: 4px !important; font-size: 13px; letter-spacing: 1px; color: var(--text-soft); }
+
+/* ==========================================================================
+   SEO 结构组件（面包屑、分类导语、页脚分类导航、相关指南）
+   ========================================================================== */
+.crumb nav { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.crumb .sep { opacity: .4; margin: 0 2px; }
+.crumb span[aria-current] { color: var(--text-soft); }
+.page-intro { color: var(--text-soft); font-size: 15px; line-height: 1.85; max-width: 820px; margin: 14px 0 0; }
+.filter-chip { display: inline-block; text-decoration: none; cursor: pointer; }
+.product-cat a { color: var(--muted); }
+.product-cat a:hover { color: var(--accent); }
+.spec-table th { text-align: left; font-weight: 600; color: var(--text-soft); }
+.related-guides { margin-top: 26px; border-top: 1px solid var(--border); padding-top: 18px; }
+.related-guides h4 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; margin: 0 0 10px; }
+.related-guides ul { margin: 0; padding-left: 18px; }
+.related-guides li { margin-bottom: 7px; font-size: 14.5px; }
+.related-guides a { color: var(--accent); }
+.article-meta a { color: var(--accent); }
+.footer-cats { flex: 1 1 300px; min-width: 260px; }
+.footer-cats h5 { margin: 0 0 12px; font-size: 11.5px; letter-spacing: 1.1px; text-transform: uppercase; color: var(--muted); }
+.footer-cat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px 18px; }
+.footer-cat-grid a { color: var(--text-soft); font-size: 13.5px; }
+.footer-cat-grid a:hover { color: var(--accent); }
+@media (max-width: 720px) {
+  .footer-cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-intro { font-size: 14.5px; }
+}

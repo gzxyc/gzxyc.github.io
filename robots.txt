@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# 站内搜索结果页是动态模板，不参与收录
+Disallow: /search/
+# 旧的查询参数地址已全部改为目录式 URL，避免重复内容
+Disallow: /*?*
+
 Sitemap: https://gzxyc.github.io/sitemap.xml
