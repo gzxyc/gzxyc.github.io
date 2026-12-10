@@ -5,7 +5,7 @@
     "short": "Earbuds",
     "icon": "earbuds",
     "color": "#c1362e",
-    "description": "Factory-direct earbuds from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked earbuds inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "smart-watches",
@@ -13,7 +13,7 @@
     "short": "Watches",
     "icon": "watch",
     "color": "#b5342c",
-    "description": "Factory-direct watches from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked watches inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "power-banks",
@@ -21,7 +21,7 @@
     "short": "Power",
     "icon": "battery",
     "color": "#a8452f",
-    "description": "Factory-direct power from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked power inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "phone-cases",
@@ -29,7 +29,7 @@
     "short": "Cases",
     "icon": "case",
     "color": "#9c3f6b",
-    "description": "Factory-direct cases from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked cases inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "chargers",
@@ -37,7 +37,7 @@
     "short": "Charging",
     "icon": "charger",
     "color": "#3f6b9c",
-    "description": "Factory-direct charging from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked charging inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "keyboards",
@@ -45,7 +45,7 @@
     "short": "Keyboards",
     "icon": "keyboard",
     "color": "#4a5a8c",
-    "description": "Factory-direct keyboards from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked keyboards inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "speakers",
@@ -53,7 +53,7 @@
     "short": "Speakers",
     "icon": "speaker",
     "color": "#2f7a68",
-    "description": "Factory-direct speakers from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked speakers inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "smart-home",
@@ -61,7 +61,7 @@
     "short": "Smart Home",
     "icon": "home",
     "color": "#c1682e",
-    "description": "Factory-direct smart home from Shenzhen — tested picks at source prices."
+    "description": "hand-picked smart home from Shenzhen — tested picks with clear specs."
   },
   {
     "id": "car-accessories",
@@ -69,7 +69,7 @@
     "short": "Car Gear",
     "icon": "car",
     "color": "#37566e",
-    "description": "Factory-direct car gear from Shenzhen — tested picks at source prices."
+    "description": "hand-picked car gear from Shenzhen — tested picks with clear specs."
   },
   {
     "id": "gaming",
@@ -77,7 +77,7 @@
     "short": "Gaming",
     "icon": "gaming",
     "color": "#6b3fa0",
-    "description": "Factory-direct gaming from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked gaming inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "wearables",
@@ -85,7 +85,7 @@
     "short": "Wearables",
     "icon": "fitness",
     "color": "#2f7a4a",
-    "description": "Factory-direct wearables from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked wearables inspired by Shenzhen — tested specs and honest notes."
   },
   {
     "id": "gadgets",
@@ -93,6 +93,6 @@
     "short": "Gadgets",
     "icon": "gadget",
     "color": "#b5662e",
-    "description": "Factory-direct gadgets from Shenzhen — tested picks at source prices."
+    "description": "Hand-picked gadgets inspired by Shenzhen — tested specs and honest notes."
   }
 ]

@@ -22,18 +22,8 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
-  function money(n) { return '$' + Number(n).toFixed(2); }
-  function fmtCount(n) {
-    n = Number(n) || 0;
-    return n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : String(n);
-  }
-  function discount(p) {
-    return p.compareAt > p.price ? Math.round((1 - p.price / p.compareAt) * 100) : 0;
-  }
-  function stars(r) {
-    var full = Math.round(r);
-    return '★'.repeat(full) + '☆'.repeat(5 - full);
-  }
+  /* 本站为 Amazon Associates 推广站：遵守亚马逊联盟政策，站内不展示任何
+     手写的商品价格、折扣、销量、评分或评论数。价格与评价一律由亚马逊页面呈现。 */
 
   /* ---------------- 明暗主题 ---------------- */
   function applyTheme(theme) {
@@ -58,14 +48,21 @@
     });
   }
 
-  /* ---------------- 追踪链接（双层：商品专属短链 > 站点模板） ---------------- */
+  /* ---------------- 追踪链接（双层：商品专属链接 > 站点模板） ----------------
+     亚马逊联盟按 tag 归因（全站 24 小时 cookie）。
+     第一层：商品 affLink（后台用 SiteStripe 生成的带 tag 链接）。
+     第二层：有 ASIN 用 /dp/{asin}?tag=；没有 ASIN 用亚马逊搜索页按商品名搜索 + tag，
+             保证在数据未填全时链接依然有效且能归因。 */
   function affiliateUrl(p) {
     var aff = state.site.affiliate || {};
+    var tid = encodeURIComponent(aff.trackingId || '');
     if (p.affLink && /^https?:\/\//i.test(p.affLink)) return p.affLink;
-    var tpl = aff.linkTemplate || 'https://www.aliexpress.com/item/{id}.html?tracking_id={tid}';
-    return tpl
-      .replace(/\{id\}/g, encodeURIComponent(p.aliId || p.id))
-      .replace(/\{tid\}/g, encodeURIComponent(aff.trackingId || ''));
+    if (p.asin && /^[A-Z0-9]{10}$/i.test(p.asin)) {
+      var tpl = aff.linkTemplate || 'https://www.amazon.com/dp/{id}?tag={tid}';
+      return tpl.replace(/\{id\}/g, encodeURIComponent(p.asin)).replace(/\{tid\}/g, tid);
+    }
+    var st = aff.searchTemplate || 'https://www.amazon.com/s?k={q}&tag={tid}';
+    return st.replace(/\{q\}/g, encodeURIComponent(p.name || p.id)).replace(/\{tid\}/g, tid);
   }
   function dealAttrs() {
     return ' target="_blank" rel="sponsored noopener noreferrer"';
@@ -136,7 +133,7 @@
         '<p class="footer-disclosure">' + esc((s.affiliate || {}).disclosure || '') + '</p>' +
         '<div class="footer-bottom">' +
           '<span>&copy; ' + new Date().getFullYear() + ' ' + esc(s.copyright || s.name || '') + '</span>' +
-          '<span>Factory-direct from Huaqiangbei, Shenzhen</span>' +
+          '<span>Curated from Huaqiangbei, Shenzhen \u00b7 Shop on Amazon</span>' +
         '</div>' +
       '</div>';
   }
@@ -168,25 +165,20 @@
       '<svg viewBox="0 0 24 24">' + (paths[kind] || paths.gadget) + '</svg></span>';
   }
 
-  /* ---------------- 商品卡片（成交强化：折扣/销量/评分/划线价） ---------------- */
+  /* ---------------- 商品卡片（合规：不展示价格/折扣/销量/评分） ---------------- */
   function productCard(p) {
-    var off = discount(p);
     return '<article class="product-card">' +
       '<div class="product-media">' +
         '<a href="product.html?p=' + encodeURIComponent(p.id) + '" aria-label="' + esc(p.name) + '">' + imgTag(p) + '</a>' +
-        (off ? '<span class="discount-tag">-' + off + '%</span>' : '') +
         (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') +
       '</div>' +
       '<div class="product-body">' +
         '<span class="product-cat">' + esc(catName(p.category)) + '</span>' +
         '<h3 class="product-name"><a href="product.html?p=' + encodeURIComponent(p.id) + '">' + esc(p.name) + '</a></h3>' +
-        '<div class="product-rating"><span class="stars">' + stars(p.rating) + '</span> ' + p.rating.toFixed(1) +
-          ' <span class="rev">(' + fmtCount(p.reviews) + ')</span></div>' +
-        '<div class="sold-line">\u25cf ' + fmtCount(p.orders) + ' sold last month</div>' +
+        '<p class="product-tagline">' + esc(p.tagline || '') + '</p>' +
         '<div class="product-foot">' +
-          '<div class="price-wrap"><span class="price">' + money(p.price) + '</span>' +
-            (off ? ' <s>' + money(p.compareAt) + '</s>' : '') + '</div>' +
-          '<a class="btn-buy" href="' + esc(affiliateUrl(p)) + '"' + dealAttrs() + '>View deal \u2192</a>' +
+          '<span class="shop-on">Available on Amazon</span>' +
+          '<a class="btn-buy" href="' + esc(affiliateUrl(p)) + '"' + dealAttrs() + '>View on Amazon \u2192</a>' +
         '</div>' +
       '</div>' +
     '</article>';
@@ -205,11 +197,9 @@
   /* ---------------- 排序与搜索 ---------------- */
   function sortProducts(list, sort) {
     var a = list.slice();
-    if (sort === 'price-asc') a.sort(function (x, y) { return x.price - y.price; });
-    else if (sort === 'price-desc') a.sort(function (x, y) { return y.price - x.price; });
-    else if (sort === 'rating') a.sort(function (x, y) { return y.rating - x.rating || y.reviews - x.reviews; });
-    else if (sort === 'orders') a.sort(function (x, y) { return y.orders - x.orders; });
-    else if (sort === 'discount') a.sort(function (x, y) { return discount(y) - discount(x); });
+    if (sort === 'name-asc') a.sort(function (x, y) { return x.name.localeCompare(y.name); });
+    else if (sort === 'name-desc') a.sort(function (x, y) { return y.name.localeCompare(x.name); });
+    else if (sort === 'newest') a.sort(function (x, y) { return String(y.updated || '').localeCompare(String(x.updated || '')); });
     return a;
   }
   function searchProducts(q) {
@@ -225,8 +215,7 @@
   }
   function sortSelect(current, extra) {
     var opts = [
-      ['', 'Best match'], ['price-asc', 'Price: low to high'], ['price-desc', 'Price: high to low'],
-      ['discount', 'Biggest discount'], ['rating', 'Top rated'], ['orders', 'Best selling']
+      ['', 'Featured'], ['name-asc', 'Name: A to Z'], ['name-desc', 'Name: Z to A'], ['newest', 'Recently added']
     ];
     return '<label class="sort-wrap">Sort by <select id="sort-select">' + opts.map(function (o) {
       return '<option value="' + o[0] + '"' + (current === o[0] ? ' selected' : '') + '>' + o[1] + '</option>';
@@ -256,8 +245,8 @@
         (sp.icon === 'source' ? '\u2302' : sp.icon === 'value' ? '\u25C6' : '\u270E') +
         '</div><h4>' + esc(sp.title) + '</h4><p>' + esc(sp.text) + '</p></div>';
     }).join('');
-    var deals = sortProducts(state.products, 'discount').slice(0, 8);
-    var best = sortProducts(state.products, 'orders').slice(0, 8);
+    var featured = state.products.slice(0, 8);
+    var newest = sortProducts(state.products, 'newest').slice(0, 8);
     var guides = state.guides.slice(0, 3);
 
     $('#app').innerHTML =
@@ -265,16 +254,16 @@
       '<main>' +
         '<section class="hero"><div class="wrap hero-inner">' +
           '<div class="hero-copy">' +
-            '<span class="hero-flag">HUAQIANGBEI \u00b7 SHENZHEN \u00b7 FACTORY DIRECT</span>' +
-            '<h1>Shenzhen tech.<br><em>Straight from the source.</em></h1>' +
+            '<span class="hero-flag">HUAQIANGBEI \u00b7 SHENZHEN \u00b7 CURATED TECH</span>' +
+            '<h1>Shenzhen tech.<br><em>Curated for you.</em></h1>' +
             '<p>' + esc(s.description) + '</p>' +
             '<div class="hero-actions">' +
-              '<a class="btn btn-primary" href="category.html">Shop all products \u2192</a>' +
+              '<a class="btn btn-primary" href="category.html">Explore all products \u2192</a>' +
               '<a class="btn btn-ghost" href="guides.html">Buying guides</a>' +
             '</div>' +
             '<div class="hero-stats"><div><strong>120+</strong><span>hand-picked products</span></div>' +
               '<div><strong>12</strong><span>popular categories</span></div>' +
-              '<div><strong>Up to 80%</strong><span>below retail</span></div></div>' +
+              '<div><strong>8</strong><span>practical buying guides</span></div></div>' +
           '</div>' +
           '<div class="hero-side">' + searchForm('', true) +
             '<div class="hero-cats">' + state.categories.slice(0, 6).map(function (c) {
@@ -288,19 +277,19 @@
 
         '<section class="section"><div class="wrap">' +
           '<div class="section-head"><div><h2>Shop by category</h2><p>' + state.products.length +
-            ' products across ' + state.categories.length + ' categories — all factory-direct.</p></div>' +
+            ' products across ' + state.categories.length + ' categories — hand-picked from Shenzhen.</p></div>' +
             '<a class="link-more" href="category.html">View all \u2192</a></div>' +
           '<div class="cat-grid">' + cats + '</div></div></section>' +
 
         '<section class="section band"><div class="wrap">' +
-          '<div class="section-head"><div><h2>Biggest discounts right now</h2><p>The widest gaps between source price and retail.</p></div>' +
-            '<a class="link-more" href="category.html?sort=discount">See all deals \u2192</a></div>' +
-          '<div class="product-grid">' + deals.map(productCard).join('') + '</div></div></section>' +
+          '<div class="section-head"><div><h2>Featured picks</h2><p>A starting point for your browsing — explore the full range for more.</p></div>' +
+            '<a class="link-more" href="category.html">See all \u2192</a></div>' +
+          '<div class="product-grid">' + featured.map(productCard).join('') + '</div></div></section>' +
 
         '<section class="section"><div class="wrap">' +
-          '<div class="section-head"><div><h2>Best sellers this month</h2><p>What buyers are actually ordering right now.</p></div>' +
-            '<a class="link-more" href="category.html?sort=orders">See all \u2192</a></div>' +
-          '<div class="product-grid">' + best.map(productCard).join('') + '</div></div></section>' +
+          '<div class="section-head"><div><h2>Recently added</h2><p>The latest products we have shortlisted.</p></div>' +
+            '<a class="link-more" href="category.html?sort=newest">See all \u2192</a></div>' +
+          '<div class="product-grid">' + newest.map(productCard).join('') + '</div></div></section>' +
 
         '<section class="section band"><div class="wrap">' +
           '<div class="section-head"><div><h2>Buying guides</h2><p>Know what to look for before you buy.</p></div>' +
@@ -308,8 +297,8 @@
           '<div class="guide-grid">' + guides.map(guideCard).join('') + '</div></div></section>' +
 
         '<section class="section"><div class="wrap"><div class="cta-strip">' +
-          '<div><h3>Why pay retail?</h3><p>Every link on this site goes straight to the source. You get factory prices; we earn a small commission — at no extra cost to you.</p></div>' +
-          '<a class="btn btn-primary" href="category.html">Start shopping \u2192</a>' +
+          '<div><h3>Buy with confidence</h3><p>Every product links to Amazon, where you can check the live price, shipping and returns policy before you decide. We earn a small commission at no extra cost to you.</p></div>' +
+          '<a class="btn btn-primary" href="category.html">Start exploring \u2192</a>' +
         '</div></div></section>' +
       '</main><footer class="site-footer" id="site-footer"></footer>';
     renderHeader(); renderFooter();
@@ -349,7 +338,7 @@
               '<p class="result-line">' + list.length + ' result' + (list.length === 1 ? '' : 's') +
               (q ? ' for <strong>' + esc(q) + '</strong>' : '') + '</p>'
             : '<h1>' + (cat === 'all' ? 'All products' : esc(catName(cat))) + '</h1>' +
-              '<p>' + list.length + ' factory-direct products. Compare specs, ratings and monthly orders — then buy at the source price.</p>') +
+              '<p>' + list.length + ' hand-picked products. Compare specs and read our notes, then check the live price on Amazon.</p>') +
         '</div></div>' +
         '<section class="section"><div class="wrap">' +
           (chips ? '<div class="filter-bar" id="filters">' + chips + '</div>' : '') +
@@ -384,15 +373,14 @@
       renderHeader(); renderFooter(); return;
     }
     document.title = p.name + ' — ' + state.site.name;
-    var off = discount(p);
-    var pros = p.pros.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
-    var cons = p.cons.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    var pros = (p.pros || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    var cons = (p.cons || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     var specs = Object.keys(p.specs || {}).map(function (k) {
       return '<tr><td>' + esc(k) + '</td><td>' + esc(p.specs[k]) + '</td></tr>';
     }).join('');
-    var related = sortProducts(state.products.filter(function (x) {
+    var related = state.products.filter(function (x) {
       return x.category === p.category && x.id !== p.id;
-    }), 'orders').slice(0, 4);
+    }).slice(0, 4);
     var url = esc(affiliateUrl(p));
 
     $('#app').innerHTML =
@@ -401,29 +389,23 @@
           '<span> / </span><span>' + esc(p.name) + '</span></div>' +
         '<div class="wrap detail-grid">' +
           '<div class="detail-media">' + imgTag(p, 'detail-img') +
-            '<div class="media-tags">' + (off ? '<span class="discount-tag">-' + off + '% OFF</span>' : '') +
+            '<div class="media-tags">' +
             (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div></div>' +
           '<div class="detail-info">' +
-            '<span class="product-cat">' + esc(catName(p.category)) + ' \u00b7 HUAQIANGBEI DIRECT</span>' +
+            '<span class="product-cat">' + esc(catName(p.category)) + ' \u00b7 SHENZHEN CURATED</span>' +
             '<h1>' + esc(p.name) + '</h1>' +
             '<p class="detail-tagline">' + esc(p.tagline) + '</p>' +
-            '<div class="detail-meta"><span class="stars">' + stars(p.rating) + '</span>' +
-              '<strong>' + p.rating.toFixed(1) + '</strong><span>' + fmtCount(p.reviews) + ' ratings</span>' +
-              '<span class="dot">\u00b7</span><span class="sold-strong">' + fmtCount(p.orders) + ' sold last month</span></div>' +
-            '<div class="price-box">' +
-              '<div class="price-row"><span class="detail-price">' + money(p.price) + '</span>' +
-                (off ? '<s>' + money(p.compareAt) + '</s><span class="save-pill">Save ' + off + '%</span>' : '') + '</div>' +
-              '<div class="price-note">Factory-direct price \u00b7 Retail comparison ' + (off ? money(p.compareAt) : 'n/a') + '</div>' +
-            '</div>' +
-            '<a class="btn btn-primary btn-lg" href="' + url + '"' + dealAttrs() + '>Check price on AliExpress \u2192</a>' +
-            '<div class="trust-row"><span>\u2713 Secure checkout on AliExpress</span><span>\u2713 Ships worldwide</span><span>\u2713 No markup from us</span></div>' +
+            '<div class="detail-meta"><span class="shop-on">Available on Amazon \u00b7 check live price, shipping and reviews there</span></div>' +
+            '<a class="btn btn-primary btn-lg" href="' + url + '"' + dealAttrs() + '>Check price on Amazon \u2192</a>' +
+            '<div class="trust-row"><span>\u2713 Secure checkout on Amazon</span><span>\u2713 See live price &amp; availability</span><span>\u2713 Amazon returns policy</span></div>' +
             '<p class="disclosure-mini">' + esc((state.site.affiliate || {}).disclosure || '') + '</p>' +
             '<div class="pros-cons"><div class="pc-box pros"><h4>What we like</h4><ul>' + pros + '</ul></div>' +
               '<div class="pc-box cons"><h4>Watch out for</h4><ul>' + cons + '</ul></div></div>' +
             '<div class="verdict"><h4>Our verdict</h4><p>' + esc(p.verdict) + '</p></div>' +
             '<h4 class="spec-title">Specifications</h4>' +
             '<table class="spec-table"><tbody>' + specs + '</tbody></table>' +
-            '<a class="btn btn-outline btn-lg" href="' + url + '"' + dealAttrs() + '>Get this deal \u2192</a>' +
+            '<p class="price-note">Prices and availability change frequently. Check the live price on Amazon before buying.</p>' +
+            '<a class="btn btn-outline btn-lg" href="' + url + '"' + dealAttrs() + '>View on Amazon \u2192</a>' +
           '</div>' +
         '</div>' +
         (related.length ? '<section class="section band"><div class="wrap">' +
@@ -458,7 +440,7 @@
       if (b.type === 'callout') return '<div class="callout">' + esc(b.text) + '</div>';
       return '<p>' + esc(b.text) + '</p>';
     }).join('');
-    var picks = sortProducts(state.products.filter(function (p) { return p.category === g.category; }), 'orders').slice(0, 3);
+    var picks = state.products.filter(function (p) { return p.category === g.category; }).slice(0, 3);
     $('#app').innerHTML =
       '<header class="site-header" id="site-header"></header><main><article class="article">' +
         '<a class="link-more" href="guides.html">\u2190 All guides</a>' +
@@ -479,15 +461,15 @@
     $('#app').innerHTML =
       '<header class="site-header" id="site-header"></header><main><div class="about">' +
         '<h1>About ' + esc(s.name) + '</h1>' +
-        '<p>We are an independent site focused on electronics from Huaqiangbei — the sprawling market in Shenzhen where much of the world\'s consumer tech is made and traded. Our job is simple: find the products with the best feature-per-dollar, compare them honestly, and link you straight to the source.</p>' +
+        '<p>We are an independent site inspired by Huaqiangbei — the sprawling market in Shenzhen where much of the world\'s consumer tech is made and traded. Our job is simple: find interesting products, compare verifiable specs and write honest notes, then point you to Amazon to check the live price and buy with confidence.</p>' +
         '<h2>How we make money</h2>' +
-        '<p>Shopping links on this site are affiliate links. If you buy through them, we earn a small commission from AliExpress at no extra cost to you. This is what keeps the site running and the picks independent — we never charge a seller for a place on this site.</p>' +
+        '<p>Shopping links on this site are affiliate links. As an Amazon Associate, we earn from qualifying purchases at no extra cost to you. This is what keeps the site running and the picks independent — we never charge a seller for a place on this site.</p>' +
         '<div class="disclosure-box" id="disclosure"><h4 style="margin:0 0 8px;font-size:14px">Affiliate disclosure</h4>' +
           '<p style="font-size:14px;margin:0">' + esc((s.affiliate || {}).disclosure || '') + '</p></div>' +
         '<h2>How we pick products</h2>' +
-        '<p>We look at verifiable specs (chipsets, battery capacity, driver size), recent order volume, and real-world value — not just ratings. Listings that hide their specs get passed over. We list monthly orders next to ratings because a high score on a handful of reviews tells you very little.</p>' +
+        '<p>We look at verifiable specs — chipsets, battery capacity, driver size and build quality — rather than marketing claims. Listings that hide their specs get passed over. We focus on what a product actually does, so you can judge the value for yourself on Amazon, where current prices and customer reviews are always up to date.</p>' +
         '<h2>A note on prices</h2>' +
-        '<p>Prices and stock change constantly on marketplaces. The price shown is a reference captured at the time of writing; always check the live price on the product page before buying. Products vary by plug type and shipping destination — confirm those details at checkout.</p>' +
+        '<p>We do not list prices on this site. Prices and availability on Amazon change frequently, so we link you straight there to see the live price, shipping options and customer reviews before you decide. Products vary by plug type and shipping destination — confirm those details at checkout.</p>' +
         '<h2 id="contact">Contact</h2>' +
         '<p>Questions, corrections or suggestions? Email <a style="color:var(--accent)" href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a>.</p>' +
       '</div></main><footer class="site-footer" id="site-footer"></footer>';

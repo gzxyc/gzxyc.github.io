@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-生成华强北电子选品站的种子数据。
-可重复运行；每次输出结构一致、数值确定（用确定性伪随机，便于版本管理）。
+【注意】本脚本输出的是「速卖通旧结构」的种子数据（含 price/orders/rating/aliId）。
+本站已切换为亚马逊联盟，正式商品数据在 content/products.json（无价格/销量/评分字段，用 asin+affLink）。
+除 Demo 需要外请勿运行本脚本——它会覆盖 products.json 并写回违规的价格字段。
+如确需重生成，请先把输出结构改为亚马逊版（删除价格类字段、aliId 改 asin）。
 
 生成内容：
   content/categories.json  12 个热门品类

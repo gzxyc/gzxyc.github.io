@@ -179,11 +179,10 @@ button { font-family: inherit; cursor: pointer; }
 .product-cat { font-size: 11px; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: .7px; }
 .product-name { font-size: 14.5px; font-weight: 650; line-height: 1.4; margin: 0; }
 .product-name a:hover { color: var(--accent); }
-.product-rating { display: flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--muted); }
-.stars { color: var(--star); letter-spacing: 1px; }
-.product-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 6px; }
-.price { font-size: 18px; font-weight: 750; letter-spacing: -.4px; }
-.price small { font-size: 12px; color: var(--muted); font-weight: 500; }
+.product-tagline { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin: 0; flex: 1; }
+.product-foot { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: auto; padding-top: 6px; }
+.shop-on { font-size: 11px; color: var(--muted); letter-spacing: .2px; }
+.detail-meta .shop-on { font-size: 12.5px; }
 .btn-buy {
   font-size: 12px; font-weight: 600; padding: 7px 12px; border-radius: 8px;
   background: var(--accent-soft); color: var(--accent-strong);
@@ -370,22 +369,12 @@ button { font-family: inherit; cursor: pointer; }
 /* ---------- 交替底色带 ---------- */
 .band { background: var(--bg-alt); }
 
-/* ---------- 商品卡成交元素 ---------- */
-.discount-tag {
-  position: absolute; top: 10px; left: 10px; z-index: 2;
-  background: var(--accent); color: #fff; font-size: 11px; font-weight: 800;
-  padding: 4px 8px; border-radius: 6px; letter-spacing: .3px;
-}
+/* ---------- 商品卡标识 ---------- */
 .product-media .badge {
   top: auto; bottom: 10px; left: 10px; background: var(--text); color: var(--bg);
   font-size: 9.5px; opacity: .9;
 }
-.sold-line { font-size: 11.5px; color: #2f8a5b; font-weight: 600; }
-[data-theme="dark"] .sold-line { color: #6fd39a; }
-.price-wrap { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
-.price-wrap s { font-size: 12px; color: var(--muted); }
 .product-foot .btn-buy { white-space: nowrap; }
-.rev { color: var(--muted); }
 
 /* ---------- 列表工具栏 / 排序 ---------- */
 .list-toolbar {
@@ -408,21 +397,8 @@ button { font-family: inherit; cursor: pointer; }
 .detail-media { position: relative; }
 .detail-img { width: 100%; border-radius: var(--radius-lg); }
 .media-tags { position: absolute; top: 14px; left: 14px; display: flex; gap: 8px; z-index: 2; }
-.media-tags .discount-tag, .media-tags .badge { position: static; }
-.detail-meta .dot { color: var(--border-strong); }
-.sold-strong { color: #2f8a5b; font-weight: 600; }
-[data-theme="dark"] .sold-strong { color: #6fd39a; }
-.price-box {
-  background: var(--bg-alt); border: 1px solid var(--border);
-  border-radius: var(--radius); padding: 16px 18px; margin: 4px 0 18px;
-}
-.price-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.price-row s { color: var(--muted); font-size: 16px; }
-.save-pill {
-  background: var(--accent); color: #fff; font-size: 12px; font-weight: 700;
-  padding: 3px 9px; border-radius: 999px;
-}
-.price-note { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.media-tags .badge { position: static; }
+.price-note { font-size: 12px; color: var(--muted); margin-top: 12px; line-height: 1.6; }
 .btn-lg { padding: 14px 24px; font-size: 15px; width: 100%; justify-content: center; }
 .btn-outline {
   background: transparent; border-color: var(--accent); color: var(--accent);

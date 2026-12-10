@@ -2,8 +2,8 @@
   "name": "China Shenzhen Huaqiangbei Electronics",
   "brandMain": "Huaqiangbei",
   "brandAccent": "Electronics",
-  "tagline": "Factory-direct tech from Shenzhen, China",
-  "description": "China Shenzhen Huaqiangbei Electronics — factory-direct electronics from Huaqiangbei, Shenzhen. TWS earbuds, smart watches, power banks, keyboards and more, hand-picked, compared and priced at the source. No middlemen, no retail markup.",
+  "tagline": "Curated Shenzhen tech, available on Amazon",
+  "description": "China Shenzhen Huaqiangbei Electronics — hand-picked electronics inspired by Shenzhen's famous tech market. Explore TWS earbuds, smart watches, power banks and more with honest specs and guides, then check the live price on Amazon.",
   "language": "en",
   "locale": "en-US",
   "accent": "#c1362e",
@@ -11,27 +11,28 @@
   "sellingPoints": [
     {
       "icon": "source",
-      "title": "Straight from Huaqiangbei",
-      "text": "We source from the world's biggest electronics market — you pay factory prices, not retail."
+      "title": "Inspired by Huaqiangbei",
+      "text": "We track the gadgets coming out of the world's biggest electronics market and shortlist the ones worth a closer look."
     },
     {
       "icon": "value",
-      "title": "High quality, low price",
-      "text": "Every pick is checked for real-world quality. Feature-per-dollar is what we optimize for."
+      "title": "Honest, spec-first picks",
+      "text": "We compare verifiable specs and real-world value — not marketing claims or paid placements."
     },
     {
       "icon": "curated",
-      "title": "Hand-picked & compared",
-      "text": "We do the digging across thousands of listings so you don't have to."
+      "title": "Buy with confidence on Amazon",
+      "text": "Every pick links to Amazon, where you see the live price, shipping options and returns policy before you decide."
     }
   ],
   "affiliate": {
-    "program": "AliExpress Portals (official affiliate program)",
+    "program": "Amazon Associates (Amazon.com)",
     "status": "placeholder",
-    "note": "TWO-LAYER TRACKING. (1) Per-product affLink: paste the exact tracking short-link you generate in the AliExpress affiliate portal into each product's 'affLink' field — this is the most accurate. (2) Site-wide fallback: fill trackingId below; every product without an affLink will use linkTemplate with its AliExpress item ID + your tracking ID. Fill either or both.",
+    "note": "TWO-LAYER TRACKING. (1) Per-product affLink: paste an Amazon tracking link you build in Associates Central (e.g. via SiteStripe) into a product's 'affLink' — most accurate. (2) Site-wide fallback: fill trackingId (your Amazon Tracking ID / tag) below; every product without an affLink uses linkTemplate with its ASIN, or searchTemplate with the product name when ASIN is empty. Fill either or both.",
     "trackingId": "YOUR_TRACKING_ID",
-    "linkTemplate": "https://www.aliexpress.com/item/{id}.html?tracking_id={tid}",
-    "disclosure": "We are an AliExpress affiliate. Buying through our links may earn us a commission — it never changes the price you pay, but it keeps this site running. All picks and opinions are our own."
+    "linkTemplate": "https://www.amazon.com/dp/{id}?tag={tid}",
+    "searchTemplate": "https://www.amazon.com/s?k={q}&tag={tid}",
+    "disclosure": "As an Amazon Associate I earn from qualifying purchases. Prices and availability on Amazon change frequently; always check the live price on the product page. All picks and opinions are our own."
   },
   "nav": [
     {
