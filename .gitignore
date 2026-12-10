@@ -1,1 +1,9 @@
 .workbuddy/
+
+# 本地工作产物 / 抓取中间数据（不入公开仓库）
+.tmpimg/
+content/*.backup.json
+content/*.before-official.json
+content/*.before-real.json
+tools/*.py
+tools/*.json

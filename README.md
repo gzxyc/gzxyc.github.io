@@ -14,7 +14,7 @@
 
 - 站内**没有任何手写价格、划线价、折扣标签、月销量、星级评分、评论数**；
 - 所有购买按钮统一写 **"View on Amazon / Check price on Amazon"**，把访客送到亚马逊看实时价格与评价；
-- 商品图片用**本站自绘的品类示意图**，不外链、不盗用亚马逊或速卖通的商品图；
+- 商品图片直接引用**亚马逊官方商品图**（`m.media-amazon.com` 直链，符合联盟规则：联盟图应引用亚马逊图床而非下载到自己服务器），并以本站自绘的品类示意图作加载失败时的兜底；
 - 页脚与详情页保留亚马逊要求的披露语：**"As an Amazon Associate I earn from qualifying purchases."**；
 - 购买链接带 `rel="sponsored"` 标记。
 
@@ -32,7 +32,7 @@
 | 内容 | 8 篇选购指南（SEO 引流 + 建立信任） |
 | 功能 | 全站搜索、分类筛选、4 种排序、深浅主题、响应式 |
 | 成交设计 | 原创规格比对、优缺点、评语、多处购买入口、联盟披露；价格/评价交给亚马逊呈现 |
-| 图片 | 本站自绘品类示意图，不存储、不外链第三方商品图 |
+| 图片 | 亚马逊官方商品图直链（每件商品对应真实 ASIN，名/图/链接三者一致），失败时回退本地品类示意图 |
 | 佣金 | 双层追踪（商品专属 affLink + 全站 Tracking ID / tag），当前为**占位符，未配置前无佣金** |
 | 托管 | 纯静态、零构建、无外部依赖，任何静态托管平台都能直接放 |
 
@@ -57,12 +57,12 @@
 | 路径 | 作用 |
 | --- | --- |
 | `content/site.json` | 站名、卖点、导航、联盟配置（`trackingId` / `linkTemplate` / `searchTemplate`） |
-| `content/products.json` | 120 件商品（ASIN、规格、优缺点、评语、示意图、追踪链接），**无价格/销量/评分字段** |
+| `content/products.json` | 120 件真实在售商品（真实 ASIN + 官方图直链 + 规格 + 优缺点 + 评语），**无价格/销量/评分字段** |
 | `content/categories.json` | 12 个品类 |
 | `content/guides.json` | 8 篇选购指南 |
 | `assets/js/app.js` | 全站渲染、搜索、排序、追踪链接生成、图片兜底 |
 | `assets/css/style.css` | 全站样式（中国红主色、深浅主题） |
-| `assets/images/` | 12 张品类示意图 + favicon |
+| `assets/images/` | 12 张品类示意图（兜底用）+ favicon |
 | `tools/gen_seed.py` | 旧的速卖通种子脚本（**勿运行**，会写回违规价格字段） |
 | `tools/gen_guides.py` | 重新生成指南（旧版，注意复核合规） |
 | `tools/gen_sitemap.py` | 从 content/ 自动生成 sitemap + robots |

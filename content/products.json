@@ -2,10 +2,10 @@
   {
     "id": "tws-earbuds-01",
     "affLink": "",
-    "name": "QCY T13 ANC 2 Wireless Earbuds, Bluetooth 5.3",
+    "name": "QCY HT05 MeloBuds Black and T13 ANC Earbuds Black",
     "category": "tws-earbuds",
     "badge": "Popular pick",
-    "image": "assets/images/products/tws-earbuds-01.webp",
+    "image": "https://m.media-amazon.com/images/I/61sRJmzYW4L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with deep hybrid ANC.",
     "pros": [
@@ -19,11 +19,8 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the deep hybrid ANC.",
     "specs": {
-      "Bluetooth": "5.3",
-      "ANC": "Hybrid 42dB",
-      "Battery": "38h with case",
-      "Driver": "10mm",
-      "Waterproof": "IPX5"
+      "Brand": "QCY",
+      "Type": "TWS Earbuds"
     },
     "tags": [
       "Earbuds",
@@ -31,15 +28,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CRR7HHZY"
   },
   {
     "id": "tws-earbuds-02",
     "affLink": "",
-    "name": "Haylou GT7 Pro TWS, 4-Mic Call Noise Cancel",
+    "name": "Philips TAT3000BK True Wireless Earbuds with Adaptive Noise…",
     "category": "tws-earbuds",
     "badge": "Notable pick",
-    "image": "assets/images/products/tws-earbuds-02.webp",
+    "image": "https://m.media-amazon.com/images/I/61aPbLUzsCL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with 4-mic clear calls.",
     "pros": [
@@ -53,11 +50,11 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the 4-mic clear calls.",
     "specs": {
-      "Bluetooth": "5.3",
-      "Battery": "32h",
-      "Driver": "10mm",
-      "Latency": "65ms game mode",
-      "Charging": "USB-C"
+      "Brand": "Philips",
+      "Type": "TWS Earbuds",
+      "Bluetooth": "6.0",
+      "Water resistance": "IPX4",
+      "Play time": "48h"
     },
     "tags": [
       "Earbuds",
@@ -65,7 +62,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GY4SMG41"
   },
   {
     "id": "tws-earbuds-03",
@@ -73,7 +70,7 @@
     "name": "SoundPEATS Air4 Lite, Hi-Res Audio",
     "category": "tws-earbuds",
     "badge": "Top Pick",
-    "image": "assets/images/products/tws-earbuds-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61JEqpjT0lL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with Hi-Res LDAC sound.",
     "pros": [
@@ -87,11 +84,8 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the Hi-Res LDAC sound.",
     "specs": {
-      "Bluetooth": "5.3",
-      "Codec": "LDAC / AAC",
-      "Battery": "30h",
-      "Driver": "13mm",
-      "Weight": "4.1g each"
+      "Brand": "SoundPEATS",
+      "Type": "TWS Earbuds"
     },
     "tags": [
       "Earbuds",
@@ -99,7 +93,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0G386V5W6"
   },
   {
     "id": "tws-earbuds-04",
@@ -107,7 +101,7 @@
     "name": "Baseus Bowie WM02 TWS Earbuds",
     "category": "tws-earbuds",
     "badge": "New",
-    "image": "assets/images/products/tws-earbuds-04.webp",
+    "image": "https://m.media-amazon.com/images/I/519TAHyiYnL._AC_SL1200_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with LED power display.",
     "pros": [
@@ -121,11 +115,8 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the LED power display.",
     "specs": {
-      "Bluetooth": "5.3",
-      "Battery": "35h",
-      "Driver": "10mm",
-      "Case": "LED display",
-      "Waterproof": "IPX4"
+      "Type": "TWS Earbuds",
+      "Noise cancelling": "ANC (Black)"
     },
     "tags": [
       "Earbuds",
@@ -133,7 +124,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CN5K966J"
   },
   {
     "id": "tws-earbuds-05",
@@ -141,7 +132,7 @@
     "name": "TWS Earbuds with LCD Digital Display, ENC",
     "category": "tws-earbuds",
     "badge": "",
-    "image": "assets/images/products/tws-earbuds-05.webp",
+    "image": "https://m.media-amazon.com/images/I/61QkudiaI4L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with digital battery display.",
     "pros": [
@@ -155,11 +146,10 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the digital battery display.",
     "specs": {
-      "Bluetooth": "5.2",
-      "Battery": "25h",
-      "Display": "Digital LCD",
-      "Latency": "Low latency",
-      "Charging": "USB-C"
+      "Type": "TWS Earbuds",
+      "Bluetooth": "6.0",
+      "Feature 1": "Bluetooth 6.0 Headphones HiFi Stereo",
+      "Feature 2": "Crystal Clear"
     },
     "tags": [
       "Earbuds",
@@ -167,7 +157,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HDS9WSWF"
   },
   {
     "id": "tws-earbuds-06",
@@ -175,7 +165,7 @@
     "name": "Wireless Earbuds Bluetooth 5.3, 48H Playtime",
     "category": "tws-earbuds",
     "badge": "",
-    "image": "assets/images/products/tws-earbuds-06.webp",
+    "image": "https://m.media-amazon.com/images/I/61mQI2VEliL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with 48-hour playtime.",
     "pros": [
@@ -189,11 +179,10 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the 48-hour playtime.",
     "specs": {
+      "Type": "TWS Earbuds",
       "Bluetooth": "5.3",
       "Battery": "48h",
-      "Driver": "12mm",
-      "Waterproof": "IPX7",
-      "Touch": "Smart touch"
+      "Waterproof": "IPX7"
     },
     "tags": [
       "Earbuds",
@@ -201,15 +190,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0H14W18BC"
   },
   {
     "id": "tws-earbuds-07",
     "affLink": "",
-    "name": "Gaming Earbuds Low Latency 45ms, TWS",
+    "name": "Sony INZONE Buds Wireless Noise Cancelling Gaming Earbuds, White",
     "category": "tws-earbuds",
     "badge": "Worth a look",
-    "image": "assets/images/products/tws-earbuds-07.webp",
+    "image": "https://m.media-amazon.com/images/I/61OA4PH3qzL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with 45ms game latency.",
     "pros": [
@@ -223,11 +212,8 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the 45ms game latency.",
     "specs": {
-      "Bluetooth": "5.3",
-      "Latency": "45ms",
-      "Battery": "30h",
-      "Mic": "Dual mic",
-      "Mode": "Game/Music"
+      "Brand": "Sony",
+      "Type": "TWS Earbuds"
     },
     "tags": [
       "Earbuds",
@@ -235,7 +221,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CJH6NV38"
   },
   {
     "id": "tws-earbuds-08",
@@ -243,7 +229,7 @@
     "name": "Open-Ear Clip Earbuds, Bone Conductive",
     "category": "tws-earbuds",
     "badge": "",
-    "image": "assets/images/products/tws-earbuds-08.webp",
+    "image": "https://m.media-amazon.com/images/I/61PijFq-lqL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with open-ear comfort.",
     "pros": [
@@ -257,11 +243,8 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the open-ear comfort.",
     "specs": {
-      "Type": "Open-ear clip",
-      "Bluetooth": "5.3",
-      "Battery": "30h",
-      "Waterproof": "IPX5",
-      "Weight": "5g"
+      "Brand": "JBL",
+      "Type": "TWS Earbuds"
     },
     "tags": [
       "Earbuds",
@@ -269,7 +252,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GLLF675M"
   },
   {
     "id": "tws-earbuds-09",
@@ -277,7 +260,7 @@
     "name": "ANC Earbuds with Transparency Mode, IPX7",
     "category": "tws-earbuds",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/tws-earbuds-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61YeKJu7oML._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with transparency mode.",
     "pros": [
@@ -291,11 +274,12 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the transparency mode.",
     "specs": {
-      "Bluetooth": "5.3",
-      "ANC": "Hybrid 45dB",
-      "Battery": "40h",
-      "Waterproof": "IPX7",
-      "Codec": "AAC/SBC"
+      "Brand": "CMF",
+      "Type": "TWS Earbuds",
+      "Bluetooth": "5.4",
+      "Play time": "43H",
+      "Feature 1": "11mm Bass with LDAC",
+      "Feature 2": "6 Hi-Res Audio Mics"
     },
     "tags": [
       "Earbuds",
@@ -303,7 +287,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D836988S"
   },
   {
     "id": "tws-earbuds-10",
@@ -311,7 +295,7 @@
     "name": "Mini Invisible TWS Earbuds, Ultra Small",
     "category": "tws-earbuds",
     "badge": "Popular pick",
-    "image": "assets/images/products/tws-earbuds-10.webp",
+    "image": "https://m.media-amazon.com/images/I/61+n2Z8txhL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-tws-earbuds.svg",
     "tagline": "Well-chosen earbuds with ultra-small invisible fit.",
     "pros": [
@@ -325,11 +309,8 @@
     ],
     "verdict": "A solid pick in TWS Earbuds. It delivers on the ultra-small invisible fit.",
     "specs": {
-      "Bluetooth": "5.2",
-      "Battery": "22h",
-      "Size": "Ultra mini",
-      "Weight": "3.2g each",
-      "Charging": "USB-C"
+      "Brand": "Small",
+      "Type": "TWS Earbuds"
     },
     "tags": [
       "Earbuds",
@@ -337,15 +318,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CHM4MT4G"
   },
   {
     "id": "smart-watches-01",
     "affLink": "",
-    "name": "Smart Watch AMOLED 1.85\", Bluetooth Call",
+    "name": "T95 Smart Watch with Earbuds for iPhone Android Smartphones 1.52 Inch…",
     "category": "smart-watches",
     "badge": "Popular pick",
-    "image": "assets/images/products/smart-watches-01.webp",
+    "image": "https://m.media-amazon.com/images/I/71TjjC+ECOL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with AMOLED always-on display.",
     "pros": [
@@ -359,11 +340,9 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the AMOLED always-on display.",
     "specs": {
-      "Screen": "1.85\" AMOLED",
-      "Resolution": "390x450",
-      "Battery": "7 days",
-      "Health": "HR / SpO2 / Sleep",
-      "Waterproof": "IP68"
+      "Brand": "T95",
+      "Type": "Smart Watches",
+      "Screen": "1.52 Inch"
     },
     "tags": [
       "Watches",
@@ -371,15 +350,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D1Y7NSYL"
   },
   {
     "id": "smart-watches-02",
     "affLink": "",
-    "name": "Haylou RS4 Plus Smartwatch, GPS",
+    "name": "Smart Watches for Women Men, 1.85\" Smart Watch for Android…",
     "category": "smart-watches",
     "badge": "Notable pick",
-    "image": "assets/images/products/smart-watches-02.webp",
+    "image": "https://m.media-amazon.com/images/I/71Lf6bJ3u6L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with built-in GPS.",
     "pros": [
@@ -393,11 +372,10 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the built-in GPS.",
     "specs": {
-      "Screen": "1.78\" AMOLED",
-      "GPS": "Built-in GPS",
-      "Battery": "12 days",
-      "Health": "HR / SpO2",
-      "Waterproof": "5ATM"
+      "Type": "Smart Watches",
+      "Screen": "1.85\"",
+      "Feature 1": "1.85\" Smart Watch for Android Phones",
+      "Feature 2": "iPhones"
     },
     "tags": [
       "Watches",
@@ -405,15 +383,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HFSFK388"
   },
   {
     "id": "smart-watches-03",
     "affLink": "",
-    "name": "rugged Military Smart Watch, 400mAh",
+    "name": "Garmin Instinct® 3 Solar, Rugged GPS Smartwatch, 50mm, Charcoal",
     "category": "smart-watches",
     "badge": "Top Pick",
-    "image": "assets/images/products/smart-watches-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61U+wf0KlJL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with military rugged build.",
     "pros": [
@@ -427,11 +405,10 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the military rugged build.",
     "specs": {
-      "Screen": "1.7\" TFT",
-      "Battery": "15 days",
-      "Waterproof": "IP68 / Military",
-      "Sensor": "Compass / Barometer",
-      "Call": "Bluetooth call"
+      "Brand": "Garmin",
+      "Type": "Smart Watches",
+      "Feature 1": "Rugged GPS Smartwatch",
+      "Feature 2": "Charcoal"
     },
     "tags": [
       "Watches",
@@ -439,7 +416,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DSC47H9Z"
   },
   {
     "id": "smart-watches-04",
@@ -447,7 +424,7 @@
     "name": "Smart Watch for Women, Slim Metal Band",
     "category": "smart-watches",
     "badge": "New",
-    "image": "assets/images/products/smart-watches-04.webp",
+    "image": "https://m.media-amazon.com/images/I/71heP83VI8L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with slim fashion design.",
     "pros": [
@@ -461,11 +438,10 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the slim fashion design.",
     "specs": {
-      "Screen": "1.43\" AMOLED",
-      "Band": "Metal mesh",
-      "Battery": "5 days",
-      "Health": "HR / Sleep",
-      "Modes": "100+ sport"
+      "Brand": "Pedometer",
+      "Type": "Smart Watches",
+      "Feature 1": "Step Counter Watch",
+      "App control": "No App or Charging"
     },
     "tags": [
       "Watches",
@@ -473,7 +449,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D5CCWD33"
   },
   {
     "id": "smart-watches-05",
@@ -481,7 +457,7 @@
     "name": "Kids GPS Smart Watch, 4G Video Call",
     "category": "smart-watches",
     "badge": "",
-    "image": "assets/images/products/smart-watches-05.webp",
+    "image": "https://m.media-amazon.com/images/I/61JMeANpFiL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with 4G video calling for kids.",
     "pros": [
@@ -495,11 +471,8 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the 4G video calling for kids.",
     "specs": {
-      "Network": "4G LTE",
-      "GPS": "GPS+WiFi+LBS",
-      "Camera": "Front camera",
-      "Battery": "5 days",
-      "Waterproof": "IP67"
+      "Brand": "Two",
+      "Type": "Smart Watches"
     },
     "tags": [
       "Watches",
@@ -507,15 +480,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D7V8VVF6"
   },
   {
     "id": "smart-watches-06",
     "affLink": "",
-    "name": "Amazfit-style Fitness Watch, 120 Sport Modes",
+    "name": "Google Fitbit Inspire 3 - Midnight Zen/Black - Small and Large Bands",
     "category": "smart-watches",
     "badge": "",
-    "image": "assets/images/products/smart-watches-06.webp",
+    "image": "https://m.media-amazon.com/images/I/51bmPvRJ18L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with 120 sport modes.",
     "pros": [
@@ -529,11 +502,9 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the 120 sport modes.",
     "specs": {
-      "Screen": "1.6\" AMOLED",
-      "Sports": "120 modes",
-      "Battery": "10 days",
-      "Health": "HR / SpO2 / Stress",
-      "Waterproof": "5ATM"
+      "Brand": "Google",
+      "Type": "Smart Watches",
+      "Feature 1": "Black - Small and Large Bands"
     },
     "tags": [
       "Watches",
@@ -541,7 +512,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0B5F9SZW7"
   },
   {
     "id": "smart-watches-07",
@@ -549,7 +520,7 @@
     "name": "Smart Watch with NFC, Contactless Payment",
     "category": "smart-watches",
     "badge": "Worth a look",
-    "image": "assets/images/products/smart-watches-07.webp",
+    "image": "https://m.media-amazon.com/images/I/71fXXfgsl9L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with NFC contactless.",
     "pros": [
@@ -563,11 +534,11 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the NFC contactless.",
     "specs": {
-      "Screen": "1.85\" TFT",
-      "NFC": "Yes",
-      "Battery": "8 days",
-      "Health": "HR / SpO2",
-      "Waterproof": "IP68"
+      "Type": "Smart Watches",
+      "Screen": "2.01\"",
+      "Feature 1": "Make Calls",
+      "Ports": "100+ Sport Modes",
+      "Feature 2": "Fitness Watch w"
     },
     "tags": [
       "Watches",
@@ -575,7 +546,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FLCY5T9G"
   },
   {
     "id": "smart-watches-08",
@@ -583,7 +554,7 @@
     "name": "Round Face Smart Watch, Leather Strap",
     "category": "smart-watches",
     "badge": "",
-    "image": "assets/images/products/smart-watches-08.webp",
+    "image": "https://m.media-amazon.com/images/I/71dkeNQt1LL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with classic round face.",
     "pros": [
@@ -597,11 +568,9 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the classic round face.",
     "specs": {
-      "Screen": "1.3\" Round",
-      "Strap": "Leather",
-      "Battery": "6 days",
-      "Health": "HR / Sleep",
-      "Call": "Bluetooth call"
+      "Type": "Smart Watches",
+      "Feature 1": "Zinc-Alloy Case",
+      "Feature 2": "Roségold"
     },
     "tags": [
       "Watches",
@@ -609,15 +578,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0H9Z8LL7X"
   },
   {
     "id": "smart-watches-09",
     "affLink": "",
-    "name": "Smart Bracelet Watch, 1.47\" Full Screen",
+    "name": "Smartwatch with Bluetooth Calling, 1.85\" Full Touch Screen Fitness…",
     "category": "smart-watches",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/smart-watches-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61FO5p9QjxL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with a full-screen display.",
     "pros": [
@@ -631,11 +600,9 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the full-screen affordable pick.",
     "specs": {
-      "Screen": "1.47\" TFT",
-      "Battery": "7 days",
-      "Health": "HR / BP / SpO2",
-      "Waterproof": "IP67",
-      "Modes": "Multiple sport"
+      "Type": "Smart Watches",
+      "Screen": "1.85\"",
+      "Feature 1": "1.85\" Full Touch Screen Fitness Tracker"
     },
     "tags": [
       "Watches",
@@ -643,7 +610,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0H7XK44QV"
   },
   {
     "id": "smart-watches-10",
@@ -651,7 +618,7 @@
     "name": "Luxury Diamond Smart Watch, Custom Dial",
     "category": "smart-watches",
     "badge": "Popular pick",
-    "image": "assets/images/products/smart-watches-10.webp",
+    "image": "https://m.media-amazon.com/images/I/710zNWn+XPL._AC_SL1254_.jpg",
     "fallback": "assets/images/p-smart-watches.svg",
     "tagline": "Well-chosen watches with luxury custom design.",
     "pros": [
@@ -665,11 +632,10 @@
     ],
     "verdict": "A solid pick in Smart Watches. It delivers on the luxury custom design.",
     "specs": {
-      "Screen": "1.5\" HD",
-      "Band": "Diamond metal",
-      "Battery": "5 days",
-      "Dial": "Custom watch face",
-      "Health": "HR / Sleep"
+      "Brand": "Moissanite",
+      "Type": "Smart Watches",
+      "Feature 1": "Automatic Watch for 42mm",
+      "Feature 2": "Luxury Men's Watch"
     },
     "tags": [
       "Watches",
@@ -677,7 +643,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HG9L4VQG"
   },
   {
     "id": "power-banks-01",
@@ -685,7 +651,7 @@
     "name": "20000mAh Power Bank, 65W PD Fast Charge",
     "category": "power-banks",
     "badge": "Popular pick",
-    "image": "assets/images/products/power-banks-01.webp",
+    "image": "https://m.media-amazon.com/images/I/61a1ZVnLTkL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with 65W laptop charging.",
     "pros": [
@@ -699,11 +665,10 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the 65W laptop charging.",
     "specs": {
+      "Brand": "ASPERX",
+      "Type": "Power Banks",
       "Capacity": "20000mAh",
-      "Output": "65W PD",
-      "Ports": "USB-C x2 + USB-A",
-      "Display": "Digital %",
-      "Protocol": "QC/PD3.0"
+      "Power": "45W"
     },
     "tags": [
       "Power",
@@ -711,15 +676,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HQHHD3Q2"
   },
   {
     "id": "power-banks-02",
     "affLink": "",
-    "name": "Baseus 10000mAh Magnetic Power Bank, MagSafe",
+    "name": "Anker 622 Magnetic Power Bank, 5,000mAh Foldable Wireless Portable…",
     "category": "power-banks",
     "badge": "Notable pick",
-    "image": "assets/images/products/power-banks-02.webp",
+    "image": "https://m.media-amazon.com/images/I/61v4aT15YML._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with magnetic MagSafe snap-on.",
     "pros": [
@@ -733,11 +698,9 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the magnetic MagSafe snap-on.",
     "specs": {
-      "Capacity": "10000mAh",
-      "Type": "Magnetic wireless",
-      "Output": "22.5W",
-      "Wireless": "15W MagSafe",
-      "Slim": "Yes"
+      "Brand": "Anker",
+      "Type": "Power Banks",
+      "Ports": "000mAh Foldable Wireless Portable Charger"
     },
     "tags": [
       "Power",
@@ -745,15 +708,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0B468XB1P"
   },
   {
     "id": "power-banks-03",
     "affLink": "",
-    "name": "30000mAh Power Bank, 22.5W, LED Display",
+    "name": "Solar Power Bank 20000 mAh Built-in 3 Cables Wireless Charger",
     "category": "power-banks",
     "badge": "Top Pick",
-    "image": "assets/images/products/power-banks-03.webp",
+    "image": "https://m.media-amazon.com/images/I/71BhdJUYiEL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with massive 30000mAh capacity.",
     "pros": [
@@ -767,11 +730,8 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the massive 30000mAh capacity.",
     "specs": {
-      "Capacity": "30000mAh",
-      "Output": "22.5W",
-      "Ports": "4 ports",
-      "Display": "LED digital",
-      "Flashlight": "Yes"
+      "Type": "Power Banks",
+      "Battery": "20000 mAh"
     },
     "tags": [
       "Power",
@@ -779,7 +739,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HLDVW6MB"
   },
   {
     "id": "power-banks-04",
@@ -787,7 +747,7 @@
     "name": "Mini 10000mAh Power Bank, Pocket Size",
     "category": "power-banks",
     "badge": "New",
-    "image": "assets/images/products/power-banks-04.webp",
+    "image": "https://m.media-amazon.com/images/I/71XP25lQmlL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with pocket-sized 10000mAh.",
     "pros": [
@@ -801,11 +761,9 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the pocket-sized 10000mAh.",
     "specs": {
-      "Capacity": "10000mAh",
-      "Output": "22.5W",
-      "Size": "Pocket mini",
-      "Ports": "USB-C + USB-A",
-      "Weight": "180g"
+      "Brand": "INIU",
+      "Type": "Power Banks",
+      "Capacity": "10000mAh"
     },
     "tags": [
       "Power",
@@ -813,15 +771,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B08K7GHZ3V"
   },
   {
     "id": "power-banks-05",
     "affLink": "",
-    "name": "Solar Power Bank 20000mAh, Waterproof",
+    "name": "36800mAh Solar Power Bank-QC3.0 Fast Charging Portable Charger",
     "category": "power-banks",
     "badge": "",
-    "image": "assets/images/products/power-banks-05.webp",
+    "image": "https://m.media-amazon.com/images/I/81K+xRyaDNL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with solar charging for outdoors.",
     "pros": [
@@ -835,11 +793,8 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the solar charging for outdoors.",
     "specs": {
-      "Capacity": "20000mAh",
-      "Solar": "Yes",
-      "Output": "18W",
-      "Waterproof": "IPX4",
-      "Flashlight": "LED"
+      "Type": "Power Banks",
+      "Battery": "36800mAh"
     },
     "tags": [
       "Power",
@@ -847,15 +802,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0H2HQDZWM"
   },
   {
     "id": "power-banks-06",
     "affLink": "",
-    "name": "Power Bank with Built-in Cables, 20000mAh",
+    "name": "Magnetic Portable Charger 10000mAh, 20W Power Bank with Built in Cable",
     "category": "power-banks",
     "badge": "",
-    "image": "assets/images/products/power-banks-06.webp",
+    "image": "https://m.media-amazon.com/images/I/71CsxBXCKLL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with built-in cables, no extras.",
     "pros": [
@@ -869,11 +824,10 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the built-in cables, no extras.",
     "specs": {
-      "Capacity": "20000mAh",
-      "Cables": "Built-in 3",
-      "Output": "22.5W",
-      "Display": "Digital",
-      "Ports": "Type-C/Lightning/Micro"
+      "Type": "Power Banks",
+      "Battery": "10000mAh",
+      "Power": "20W",
+      "Feature 1": "20W Power Bank with Built in Cable"
     },
     "tags": [
       "Power",
@@ -881,15 +835,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FY5RFVX1"
   },
   {
     "id": "power-banks-07",
     "affLink": "",
-    "name": "65W GaN Charger Power Bank 2-in-1",
+    "name": "SUPERONE 5-in-1 67W Retractable Wall Charger with USB-C and Apple Cables",
     "category": "power-banks",
     "badge": "Worth a look",
-    "image": "assets/images/products/power-banks-07.webp",
+    "image": "https://m.media-amazon.com/images/I/610LdvtwkKL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with GaN charger + power bank.",
     "pros": [
@@ -903,11 +857,9 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the GaN charger + power bank.",
     "specs": {
-      "Capacity": "15000mAh",
-      "Output": "65W GaN",
-      "Type": "Charger+Bank",
-      "Ports": "USB-C x2",
-      "Display": "LED"
+      "Brand": "SUPERONE",
+      "Type": "Power Banks",
+      "Power": "67W"
     },
     "tags": [
       "Power",
@@ -915,7 +867,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GGZCCCZ7"
   },
   {
     "id": "power-banks-08",
@@ -923,7 +875,7 @@
     "name": "Wireless Power Bank 10000mAh, 15W Qi",
     "category": "power-banks",
     "badge": "",
-    "image": "assets/images/products/power-banks-08.webp",
+    "image": "https://m.media-amazon.com/images/I/617vzUMu-EL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with 15W wireless charging.",
     "pros": [
@@ -937,11 +889,12 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the 15W wireless charging.",
     "specs": {
+      "Brand": "myCharge",
+      "Type": "Power Banks",
       "Capacity": "10000mAh",
-      "Wireless": "15W Qi",
       "Output": "20W PD",
-      "Slim": "Yes",
-      "Coil": "Magnetic"
+      "Coil": "Magnetic",
+      "Power": "15W"
     },
     "tags": [
       "Power",
@@ -949,7 +902,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FXYFJQ41"
   },
   {
     "id": "power-banks-09",
@@ -957,7 +910,7 @@
     "name": "20000mAh Power Bank for Laptop, 100W",
     "category": "power-banks",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/power-banks-09.webp",
+    "image": "https://m.media-amazon.com/images/I/6142wvLtOnL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with 100W laptop-grade output.",
     "pros": [
@@ -971,11 +924,11 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the 100W laptop-grade output.",
     "specs": {
+      "Brand": "AsperX",
+      "Type": "Power Banks",
       "Capacity": "20000mAh",
       "Output": "100W",
-      "Laptop": "Supported",
-      "Ports": "USB-C PD x2",
-      "Display": "Digital"
+      "Range": "4Ft"
     },
     "tags": [
       "Power",
@@ -983,7 +936,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HQ3QKMSP"
   },
   {
     "id": "power-banks-10",
@@ -991,7 +944,7 @@
     "name": "Cute Cartoon Power Bank 10000mAh, LED",
     "category": "power-banks",
     "badge": "Popular pick",
-    "image": "assets/images/products/power-banks-10.webp",
+    "image": "https://m.media-amazon.com/images/I/6180ASJ-T7L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-power-banks.svg",
     "tagline": "Well-chosen power with fun cartoon design.",
     "pros": [
@@ -1005,11 +958,9 @@
     ],
     "verdict": "A solid pick in Power Banks. It delivers on the fun cartoon design.",
     "specs": {
+      "Type": "Power Banks",
       "Capacity": "10000mAh",
-      "Output": "18W",
-      "Design": "Cute cartoon",
-      "Display": "LED number",
-      "Ports": "Dual"
+      "Charging": "10000mAh Fast Charge Power Bank for iPhone"
     },
     "tags": [
       "Power",
@@ -1017,7 +968,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GVSY478L"
   },
   {
     "id": "phone-cases-01",
@@ -1025,7 +976,7 @@
     "name": "Magnetic Case for iPhone 15/16, MagSafe",
     "category": "phone-cases",
     "badge": "Popular pick",
-    "image": "assets/images/products/phone-cases-01.webp",
+    "image": "https://m.media-amazon.com/images/I/71Dzf33SjWL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with MagSafe magnetic lock.",
     "pros": [
@@ -1039,11 +990,8 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the MagSafe magnetic lock.",
     "specs": {
-      "Compatibility": "iPhone 15/16",
-      "Type": "MagSafe magnetic",
-      "Material": "TPU+PC",
-      "Feature": "Camera protection",
-      "Color": "Clear"
+      "Brand": "SUPFINE",
+      "Type": "Phone Cases"
     },
     "tags": [
       "Cases",
@@ -1051,7 +999,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DH232C6S"
   },
   {
     "id": "phone-cases-02",
@@ -1059,7 +1007,7 @@
     "name": "Rugged Shockproof Case, Military Grade",
     "category": "phone-cases",
     "badge": "Notable pick",
-    "image": "assets/images/products/phone-cases-02.webp",
+    "image": "https://m.media-amazon.com/images/I/8115d9+L0oL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with military shockproof.",
     "pros": [
@@ -1073,11 +1021,9 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the military shockproof.",
     "specs": {
-      "Compatibility": "Most models",
-      "Protection": "Military 10ft",
-      "Material": "TPU+PC",
-      "Feature": "Anti-slip",
-      "Waterproof": "Dustproof"
+      "Type": "Phone Cases",
+      "Feature 1": "Military Grade Phone Cover",
+      "Feature 2": "Dark Green"
     },
     "tags": [
       "Cases",
@@ -1085,7 +1031,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0G1HKTL7X"
   },
   {
     "id": "phone-cases-03",
@@ -1093,7 +1039,7 @@
     "name": "Clear Silicone Case, Anti-Yellowing",
     "category": "phone-cases",
     "badge": "Top Pick",
-    "image": "assets/images/products/phone-cases-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61bFUXZYqyL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with anti-yellowing clear.",
     "pros": [
@@ -1107,9 +1053,7 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the anti-yellowing clear.",
     "specs": {
-      "Compatibility": "Most models",
-      "Material": "Silicone",
-      "Feature": "Anti-yellow",
+      "Type": "Phone Cases",
       "Thickness": "Slim",
       "Color": "Transparent"
     },
@@ -1119,7 +1063,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GZMVSQYR"
   },
   {
     "id": "phone-cases-04",
@@ -1127,7 +1071,7 @@
     "name": "Wallet Case with Card Holder & Stand",
     "category": "phone-cases",
     "badge": "New",
-    "image": "assets/images/products/phone-cases-04.webp",
+    "image": "https://m.media-amazon.com/images/I/81JrJmg1cxL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with built-in wallet & stand.",
     "pros": [
@@ -1141,11 +1085,8 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the built-in wallet & stand.",
     "specs": {
-      "Compatibility": "Most models",
-      "Feature": "Card slot + stand",
-      "Material": "PU leather",
-      "Closure": "Flip",
-      "Color": "Multiple"
+      "Brand": "uCOLOR",
+      "Type": "Phone Cases"
     },
     "tags": [
       "Cases",
@@ -1153,7 +1094,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DDPBD373"
   },
   {
     "id": "phone-cases-05",
@@ -1161,7 +1102,7 @@
     "name": "Camera Lens Protector + Case Combo",
     "category": "phone-cases",
     "badge": "",
-    "image": "assets/images/products/phone-cases-05.webp",
+    "image": "https://m.media-amazon.com/images/I/61KvGol7miL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with full camera protection.",
     "pros": [
@@ -1175,11 +1116,11 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the full camera protection.",
     "specs": {
-      "Compatibility": "Pro models",
-      "Feature": "Lens protector included",
-      "Material": "Tempered glass+TPU",
-      "Protection": "Full cover",
-      "Color": "Clear"
+      "Brand": "Ailun",
+      "Type": "Phone Cases",
+      "Feature 1": "16 Pro Max",
+      "Feature 2": "14 Pro",
+      "Feature 3": "14 Pro Max"
     },
     "tags": [
       "Cases",
@@ -1187,15 +1128,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0B768XC42"
   },
   {
     "id": "phone-cases-06",
     "affLink": "",
-    "name": "Tempered Glass Screen Protector 3-Pack",
+    "name": "NEW'C for iPhone 16, iPhone 15 Screen Protector Installation Tool…",
     "category": "phone-cases",
     "badge": "",
-    "image": "assets/images/products/phone-cases-06.webp",
+    "image": "https://m.media-amazon.com/images/I/61-dLAjK5gL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with 9H tempered glass 3-pack.",
     "pros": [
@@ -1209,11 +1150,8 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the 9H tempered glass 3-pack.",
     "specs": {
-      "Compatibility": "Most models",
-      "Type": "Tempered glass",
-      "Pack": "3 pieces",
-      "Hardness": "9H",
-      "Feature": "Easy install frame"
+      "Brand": "NEW'C",
+      "Type": "Phone Cases"
     },
     "tags": [
       "Cases",
@@ -1221,7 +1159,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DHVD6TBX"
   },
   {
     "id": "phone-cases-07",
@@ -1229,7 +1167,7 @@
     "name": "Carbon Fiber Texture Case, Slim Fit",
     "category": "phone-cases",
     "badge": "Worth a look",
-    "image": "assets/images/products/phone-cases-07.webp",
+    "image": "https://m.media-amazon.com/images/I/71Rxsr+UKvL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with carbon fiber slim fit.",
     "pros": [
@@ -1243,11 +1181,9 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the carbon fiber slim fit.",
     "specs": {
-      "Compatibility": "Most models",
-      "Material": "TPU",
-      "Texture": "Carbon fiber",
-      "Thickness": "Ultra slim",
-      "Finish": "Matte"
+      "Brand": "Real",
+      "Type": "Phone Cases",
+      "Texture": "Carbon fiber"
     },
     "tags": [
       "Cases",
@@ -1255,7 +1191,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D1JWZQ6H"
   },
   {
     "id": "phone-cases-08",
@@ -1263,7 +1199,7 @@
     "name": "Leather Flip Case with Magnetic Closure",
     "category": "phone-cases",
     "badge": "",
-    "image": "assets/images/products/phone-cases-08.webp",
+    "image": "https://m.media-amazon.com/images/I/71FOrLs-1nL._AC_SL1200_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with premium leather flip.",
     "pros": [
@@ -1277,11 +1213,9 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the premium leather flip.",
     "specs": {
-      "Compatibility": "Most models",
-      "Material": "PU leather",
-      "Type": "Flip wallet",
-      "Closure": "Magnetic",
-      "Stand": "Yes"
+      "Brand": "Horizontal",
+      "Type": "Phone Cases",
+      "Screen": "0.85 Inch"
     },
     "tags": [
       "Cases",
@@ -1289,7 +1223,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B075H2MQHF"
   },
   {
     "id": "phone-cases-09",
@@ -1297,7 +1231,7 @@
     "name": "Transparent Glitter Case, Bling Cover",
     "category": "phone-cases",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/phone-cases-09.webp",
+    "image": "https://m.media-amazon.com/images/I/71ocwXfVRNL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with glitter bling style.",
     "pros": [
@@ -1311,11 +1245,7 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the glitter bling style.",
     "specs": {
-      "Compatibility": "Most models",
-      "Material": "TPU",
-      "Effect": "Glitter bling",
-      "Thickness": "Slim",
-      "Color": "Multiple"
+      "Type": "Phone Cases"
     },
     "tags": [
       "Cases",
@@ -1323,7 +1253,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FJBRBMSQ"
   },
   {
     "id": "phone-cases-10",
@@ -1331,7 +1261,7 @@
     "name": "Phone Case with Ring Holder & Kickstand",
     "category": "phone-cases",
     "badge": "Popular pick",
-    "image": "assets/images/products/phone-cases-10.webp",
+    "image": "https://m.media-amazon.com/images/I/71slklFUkIL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-phone-cases.svg",
     "tagline": "Well-chosen cases with ring holder kickstand.",
     "pros": [
@@ -1345,11 +1275,11 @@
     ],
     "verdict": "A solid pick in Phone Cases. It delivers on the ring holder kickstand.",
     "specs": {
-      "Compatibility": "Most models",
+      "Brand": "iPhone",
+      "Type": "Phone Cases",
       "Feature": "Ring stand",
-      "Material": "TPU+PC",
-      "Magnetic": "Car mount ready",
-      "Color": "Multiple"
+      "Screen": "6.3 inch",
+      "Mounting": "360 Magnetic Ring Stand"
     },
     "tags": [
       "Cases",
@@ -1357,7 +1287,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0G5P92VDV"
   },
   {
     "id": "chargers-01",
@@ -1365,7 +1295,7 @@
     "name": "65W GaN USB-C Charger, 3-Port PD",
     "category": "chargers",
     "badge": "Popular pick",
-    "image": "assets/images/products/chargers-01.webp",
+    "image": "https://m.media-amazon.com/images/I/61rA0e6pBHL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with compact 65W GaN.",
     "pros": [
@@ -1379,11 +1309,9 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the compact 65W GaN.",
     "specs": {
+      "Type": "Chargers & Cables",
       "Power": "65W",
-      "Ports": "2C+1A",
-      "Tech": "GaN III",
-      "Protocol": "PD3.0/QC4",
-      "Plug": "US/EU/UK"
+      "Range": "7m"
     },
     "tags": [
       "Charging",
@@ -1391,7 +1319,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GTQ64RDP"
   },
   {
     "id": "chargers-02",
@@ -1399,7 +1327,7 @@
     "name": "100W GaN Charger, 4-Port Fast Charger",
     "category": "chargers",
     "badge": "Notable pick",
-    "image": "assets/images/products/chargers-02.webp",
+    "image": "https://m.media-amazon.com/images/I/516szWmX2ZL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 100W multi-port GaN.",
     "pros": [
@@ -1413,11 +1341,10 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the 100W multi-port GaN.",
     "specs": {
+      "Brand": "UGREEN",
+      "Type": "Chargers & Cables",
       "Power": "100W",
-      "Ports": "3C+1A",
-      "Tech": "GaN",
-      "Protocol": "PD3.0/QC",
-      "Laptop": "Supported"
+      "Tech": "GaN"
     },
     "tags": [
       "Charging",
@@ -1425,7 +1352,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B091Z6JNX4"
   },
   {
     "id": "chargers-03",
@@ -1433,7 +1360,7 @@
     "name": "USB-C Cable 100W, Braided 2m 3-Pack",
     "category": "chargers",
     "badge": "Top Pick",
-    "image": "assets/images/products/chargers-03.webp",
+    "image": "https://m.media-amazon.com/images/I/71VjEnw2RIL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 100W braided cable 3-pack.",
     "pros": [
@@ -1447,11 +1374,10 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the 100W braided cable 3-pack.",
     "specs": {
+      "Brand": "UGREEN",
+      "Type": "Chargers & Cables",
       "Power": "100W",
-      "Length": "2m",
-      "Type": "USB-C to C",
-      "Material": "Nylon braided",
-      "Pack": "3"
+      "Range": "3ft"
     },
     "tags": [
       "Charging",
@@ -1459,7 +1385,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B09N94MZG9"
   },
   {
     "id": "chargers-04",
@@ -1467,7 +1393,7 @@
     "name": "3-in-1 Charging Cable, Type-C/Micro/Lightning",
     "category": "chargers",
     "badge": "New",
-    "image": "assets/images/products/chargers-04.webp",
+    "image": "https://m.media-amazon.com/images/I/61LCDYuThXL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with one cable, three connectors.",
     "pros": [
@@ -1481,11 +1407,10 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the one cable, three connectors.",
     "specs": {
-      "Type": "3-in-1",
-      "Length": "1.5m",
-      "Output": "3A fast",
-      "Material": "Nylon",
-      "Plug": "USB-A"
+      "Type": "Chargers & Cables",
+      "Power": "20W",
+      "Range": "6FT",
+      "Feature 1": "iPhone17 15 16 Pro Max"
     },
     "tags": [
       "Charging",
@@ -1493,7 +1418,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D9NTZ5Z8"
   },
   {
     "id": "chargers-05",
@@ -1501,7 +1426,7 @@
     "name": "Wireless Charging Pad 15W, Slim",
     "category": "chargers",
     "badge": "",
-    "image": "assets/images/products/chargers-05.webp",
+    "image": "https://m.media-amazon.com/images/I/71QSUeopQLL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 15W wireless charging pad.",
     "pros": [
@@ -1515,11 +1440,9 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the 15W wireless charging pad.",
     "specs": {
+      "Type": "Chargers & Cables",
       "Power": "15W",
-      "Type": "Wireless pad",
-      "Compatibility": "Qi phones",
-      "Thickness": "Slim",
-      "Safety": "Overheat protect"
+      "Charging": "Magnetic Fast Charging Pad"
     },
     "tags": [
       "Charging",
@@ -1527,7 +1450,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0F62W7T55"
   },
   {
     "id": "chargers-06",
@@ -1535,7 +1458,7 @@
     "name": "20W PD Fast Charger USB-C, Mini",
     "category": "chargers",
     "badge": "",
-    "image": "assets/images/products/chargers-06.webp",
+    "image": "https://m.media-amazon.com/images/I/51A1szH723L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with mini 20W PD charger.",
     "pros": [
@@ -1549,11 +1472,10 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the mini 20W PD charger.",
     "specs": {
+      "Brand": "Amazon",
+      "Type": "Chargers & Cables",
       "Power": "20W",
-      "Port": "USB-C",
-      "Protocol": "PD3.0/QC",
-      "Size": "Mini",
-      "Plug": "US/EU"
+      "Port": "USB-C"
     },
     "tags": [
       "Charging",
@@ -1561,15 +1483,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DBPRTG9H"
   },
   {
     "id": "chargers-07",
     "affLink": "",
-    "name": "Magnetic Wireless Charger for iPhone, 15W",
+    "name": "MagSafe 25W Wireless Charger for Apple Magnetic Fast Charging Pad",
     "category": "chargers",
     "badge": "Worth a look",
-    "image": "assets/images/products/chargers-07.webp",
+    "image": "https://m.media-amazon.com/images/I/71qj8mkDkcL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with MagSafe magnetic wireless.",
     "pros": [
@@ -1583,11 +1505,9 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the MagSafe magnetic wireless.",
     "specs": {
-      "Power": "15W",
-      "Type": "Magnetic MagSafe",
-      "Compatibility": "iPhone 12-16",
-      "Cooling": "Vent",
-      "Cable": "Included"
+      "Brand": "MagSafe",
+      "Type": "Chargers & Cables",
+      "Power": "25W"
     },
     "tags": [
       "Charging",
@@ -1595,7 +1515,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GGPBR4YP"
   },
   {
     "id": "chargers-08",
@@ -1603,7 +1523,7 @@
     "name": "Multi-Device Charging Station 6-in-1",
     "category": "chargers",
     "badge": "",
-    "image": "assets/images/products/chargers-08.webp",
+    "image": "https://m.media-amazon.com/images/I/61YCCG4YvJL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with 6-in-1 desk charging station.",
     "pros": [
@@ -1617,11 +1537,11 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the 6-in-1 desk charging station.",
     "specs": {
-      "Ports": "6-in-1",
-      "Output": "65W",
-      "Devices": "Phone/Watch/Buds",
-      "Type": "Dock station",
-      "Display": "LED"
+      "Type": "Chargers & Cables",
+      "Feature 1": "Night Light",
+      "Feature 2": "3 in 1 Charging Station for iPhone 18-12",
+      "App control": "Apple Watch",
+      "Feature 3": "AirPods"
     },
     "tags": [
       "Charging",
@@ -1629,7 +1549,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HN6RBPJT"
   },
   {
     "id": "chargers-09",
@@ -1637,7 +1557,7 @@
     "name": "Retractable USB-C Cable, 3A Fast Charge",
     "category": "chargers",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/chargers-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61KgOAptgTL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with tangle-free retractable.",
     "pros": [
@@ -1651,11 +1571,7 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the tangle-free retractable.",
     "specs": {
-      "Type": "Retractable",
-      "Length": "1m",
-      "Output": "3A",
-      "Connector": "USB-C",
-      "Portable": "Yes"
+      "Type": "Chargers & Cables"
     },
     "tags": [
       "Charging",
@@ -1663,7 +1579,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GR6758F5"
   },
   {
     "id": "chargers-10",
@@ -1671,7 +1587,7 @@
     "name": "Car USB Charger Dual Port QC 3.0",
     "category": "chargers",
     "badge": "Popular pick",
-    "image": "assets/images/products/chargers-10.webp",
+    "image": "https://m.media-amazon.com/images/I/71uGe9msZFL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-chargers.svg",
     "tagline": "Well-chosen charging with fast dual-port car charger.",
     "pros": [
@@ -1685,11 +1601,7 @@
     ],
     "verdict": "A solid pick in Chargers & Cables. It delivers on the fast dual-port car charger.",
     "specs": {
-      "Power": "Quick 3.0",
-      "Ports": "Dual USB",
-      "Input": "12-24V",
-      "Safety": "Multi-protect",
-      "Size": "Mini"
+      "Type": "Chargers & Cables"
     },
     "tags": [
       "Charging",
@@ -1697,7 +1609,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07WGZ8DSL"
   },
   {
     "id": "keyboards-01",
@@ -1705,7 +1617,7 @@
     "name": "75% Mechanical Keyboard, Hot-Swap RGB",
     "category": "keyboards",
     "badge": "Popular pick",
-    "image": "assets/images/products/keyboards-01.webp",
+    "image": "https://m.media-amazon.com/images/I/618lwxAvvEL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with hot-swap tri-mode RGB.",
     "pros": [
@@ -1719,11 +1631,10 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the hot-swap tri-mode RGB.",
     "specs": {
+      "Brand": "TECURS",
+      "Type": "Mechanical Keyboards",
       "Layout": "75%",
-      "Switch": "Hot-swap",
-      "RGB": "Per-key",
-      "Connect": "Tri-mode",
-      "Keycaps": "PBT"
+      "Feature 1": "Hot Swap Gaming Keyboard"
     },
     "tags": [
       "Keyboards",
@@ -1731,7 +1642,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GX5ZKSKG"
   },
   {
     "id": "keyboards-02",
@@ -1739,7 +1650,7 @@
     "name": "60% Mechanical Gaming Keyboard, RGB",
     "category": "keyboards",
     "badge": "Notable pick",
-    "image": "assets/images/products/keyboards-02.webp",
+    "image": "https://m.media-amazon.com/images/I/61nghmq8GPL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with compact 60% gaming.",
     "pros": [
@@ -1753,11 +1664,8 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the compact 60% gaming.",
     "specs": {
-      "Layout": "60%",
-      "Switch": "Blue/Red/Brown",
-      "RGB": "Rainbow",
-      "Connect": "USB-C",
-      "Backlight": "Yes"
+      "Type": "Mechanical Keyboards",
+      "Layout": "60%"
     },
     "tags": [
       "Keyboards",
@@ -1765,15 +1673,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0832CZNS5"
   },
   {
     "id": "keyboards-03",
     "affLink": "",
-    "name": "Kumara-style 96% Mechanical Keyboard",
+    "name": "RK ROYAL KLUDGE R98 Pro Wired Mechanical Keyboard, 96% Creamy Gaming…",
     "category": "keyboards",
     "badge": "Top Pick",
-    "image": "assets/images/products/keyboards-03.webp",
+    "image": "https://m.media-amazon.com/images/I/718cb2135RL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with 96% wireless hot-swap.",
     "pros": [
@@ -1787,11 +1695,11 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the 96% wireless hot-swap.",
     "specs": {
+      "Type": "Mechanical Keyboards",
       "Layout": "96%",
-      "Switch": "Hot-swap",
-      "RGB": "Per-key",
-      "Connect": "BT5.0/2.4G/USB",
-      "Battery": "4000mAh"
+      "Feature 1": "Gasket Mount",
+      "Feature 2": "MDA Profile PBT Keycaps",
+      "App control": "Hot Swappable Pre-lubed Linear Switch"
     },
     "tags": [
       "Keyboards",
@@ -1799,7 +1707,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DWMX5TXV"
   },
   {
     "id": "keyboards-04",
@@ -1807,7 +1715,7 @@
     "name": "Low Profile Mechanical Keyboard, Slim",
     "category": "keyboards",
     "badge": "New",
-    "image": "assets/images/products/keyboards-04.webp",
+    "image": "https://m.media-amazon.com/images/I/61BARNKwY0L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with low-profile slim design.",
     "pros": [
@@ -1821,11 +1729,9 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the low-profile slim design.",
     "specs": {
-      "Layout": "75%",
-      "Switch": "Low profile",
-      "Height": "Slim",
-      "Connect": "Tri-mode",
-      "Battery": "Rechargeable"
+      "Brand": "ATK",
+      "Type": "Mechanical Keyboards",
+      "Layout": "75%"
     },
     "tags": [
       "Keyboards",
@@ -1833,7 +1739,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HGL63PCD"
   },
   {
     "id": "keyboards-05",
@@ -1841,7 +1747,7 @@
     "name": "Wireless Mechanical Keyboard with Number Pad",
     "category": "keyboards",
     "badge": "",
-    "image": "assets/images/products/keyboards-05.webp",
+    "image": "https://m.media-amazon.com/images/I/71egj9AChBL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with full-size with numpad.",
     "pros": [
@@ -1855,11 +1761,8 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the full-size with numpad.",
     "specs": {
-      "Layout": "Full + numpad",
-      "Connect": "BT/2.4G",
-      "Switch": "Brown",
-      "Battery": "Rechargeable",
-      "RGB": "Backlit"
+      "Brand": "Kisnt",
+      "Type": "Mechanical Keyboards"
     },
     "tags": [
       "Keyboards",
@@ -1867,7 +1770,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GMB2X6TK"
   },
   {
     "id": "keyboards-06",
@@ -1875,7 +1778,7 @@
     "name": "Retro Typewriter Mechanical Keyboard",
     "category": "keyboards",
     "badge": "",
-    "image": "assets/images/products/keyboards-06.webp",
+    "image": "https://m.media-amazon.com/images/I/61RuZJpQOcL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with retro typewriter style.",
     "pros": [
@@ -1889,11 +1792,12 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the retro typewriter style.",
     "specs": {
-      "Layout": "84 keys",
-      "Style": "Retro typewriter",
-      "Switch": "Hot-swap",
-      "Connect": "Tri-mode",
-      "Keycaps": "PBT round"
+      "Brand": "Ajazz",
+      "Type": "Mechanical Keyboards",
+      "Bluetooth": "Bluetooth",
+      "Modes": "2.4G Dual-Mode Connection",
+      "Feature 1": "PC and Win",
+      "Feature 2": "Android Gray"
     },
     "tags": [
       "Keyboards",
@@ -1901,7 +1805,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0F6NN95VV"
   },
   {
     "id": "keyboards-07",
@@ -1909,7 +1813,7 @@
     "name": "Split Ergonomic Mechanical Keyboard",
     "category": "keyboards",
     "badge": "Worth a look",
-    "image": "assets/images/products/keyboards-07.webp",
+    "image": "https://m.media-amazon.com/images/I/613HfERM37S._AC_SL1400_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with ergonomic split design.",
     "pros": [
@@ -1923,11 +1827,9 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the ergonomic split design.",
     "specs": {
-      "Layout": "Split ergonomic",
-      "Switch": "Hot-swap",
-      "Connect": "USB-C",
-      "Feature": "Wrist rest",
-      "RGB": "Per-key"
+      "Brand": "Adesso",
+      "Type": "Mechanical Keyboards",
+      "Ports": "Wired USB"
     },
     "tags": [
       "Keyboards",
@@ -1935,7 +1837,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B071VMG4D7"
   },
   {
     "id": "keyboards-08",
@@ -1943,7 +1845,7 @@
     "name": "Mini 40% Mechanical Keyboard, Portable",
     "category": "keyboards",
     "badge": "",
-    "image": "assets/images/products/keyboards-08.webp",
+    "image": "https://m.media-amazon.com/images/I/71L+FGH-MML._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with ultra-portable 40%.",
     "pros": [
@@ -1957,11 +1859,11 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the ultra-portable 40%.",
     "specs": {
+      "Brand": "Koolertron",
+      "Type": "Mechanical Keyboards",
       "Layout": "40%",
-      "Switch": "Hot-swap",
-      "Connect": "BT/USB-C",
-      "Battery": "Rechargeable",
-      "RGB": "RGB backlit"
+      "RGB": "RGB backlit",
+      "Lighting": "Compact RGB Backlit Mechanical Keypad"
     },
     "tags": [
       "Keyboards",
@@ -1969,7 +1871,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FJ8BRCLM"
   },
   {
     "id": "keyboards-09",
@@ -1977,7 +1879,7 @@
     "name": "Mechanical Keypad, Numpad 21-Key",
     "category": "keyboards",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/keyboards-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61BC7Vibb-L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with dedicated mechanical numpad.",
     "pros": [
@@ -1991,11 +1893,10 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the dedicated mechanical numpad.",
     "specs": {
-      "Layout": "21-key numpad",
+      "Brand": "Wired",
+      "Type": "Mechanical Keyboards",
       "Switch": "Mechanical",
-      "Connect": "USB-C",
-      "RGB": "Backlit",
-      "Compatibility": "Plug & play"
+      "Lighting": "21 Key Mechanical Numpad RGB for Laptop PC"
     },
     "tags": [
       "Keyboards",
@@ -2003,7 +1904,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0BB9WW4B7"
   },
   {
     "id": "keyboards-10",
@@ -2011,7 +1912,7 @@
     "name": "Custom Keycap Set, PBT Dye-Sub",
     "category": "keyboards",
     "badge": "Popular pick",
-    "image": "assets/images/products/keyboards-10.webp",
+    "image": "https://m.media-amazon.com/images/I/71D8vai+MkL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-keyboards.svg",
     "tagline": "Well-chosen keyboards with premium PBT keycap set.",
     "pros": [
@@ -2025,11 +1926,10 @@
     ],
     "verdict": "A solid pick in Mechanical Keyboards. It delivers on the premium PBT keycap set.",
     "specs": {
+      "Type": "Mechanical Keyboards",
       "Material": "PBT",
       "Profile": "Cherry",
-      "Printing": "Dye-sub",
-      "Theme": "Multiple",
-      "Keys": "129 keys"
+      "Printing": "Dye-sub"
     },
     "tags": [
       "Keyboards",
@@ -2037,15 +1937,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GP7NPPJ8"
   },
   {
     "id": "speakers-01",
     "affLink": "",
-    "name": "JBL-style Portable Bluetooth Speaker, IPX7",
+    "name": "JBL Charge 5 - Portable Waterproof Speaker - Blue",
     "category": "speakers",
     "badge": "Popular pick",
-    "image": "assets/images/products/speakers-01.webp",
+    "image": "https://m.media-amazon.com/images/I/61068h6mIgL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with 40W waterproof sound.",
     "pros": [
@@ -2059,11 +1959,8 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the 40W waterproof sound.",
     "specs": {
-      "Output": "40W",
-      "Waterproof": "IPX7",
-      "Battery": "20h",
-      "Bluetooth": "5.3",
-      "Feature": "TWS pairing"
+      "Brand": "JBL",
+      "Type": "Bluetooth Speakers"
     },
     "tags": [
       "Speakers",
@@ -2071,7 +1968,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B08X4VXF1M"
   },
   {
     "id": "speakers-02",
@@ -2079,7 +1976,7 @@
     "name": "Mini Bluetooth Speaker, Pocket Size",
     "category": "speakers",
     "badge": "Notable pick",
-    "image": "assets/images/products/speakers-02.webp",
+    "image": "https://m.media-amazon.com/images/I/716FMuWpp4L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with pocket mini speaker.",
     "pros": [
@@ -2093,11 +1990,8 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the pocket mini speaker.",
     "specs": {
-      "Output": "5W",
-      "Bluetooth": "5.2",
-      "Battery": "8h",
-      "Size": "Pocket",
-      "Waterproof": "IPX4"
+      "Brand": "Sony",
+      "Type": "Bluetooth Speakers"
     },
     "tags": [
       "Speakers",
@@ -2105,7 +1999,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0C29CL98P"
   },
   {
     "id": "speakers-03",
@@ -2113,7 +2007,7 @@
     "name": "Bluetooth Speaker with RGB Light, 360° Sound",
     "category": "speakers",
     "badge": "Top Pick",
-    "image": "assets/images/products/speakers-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61PyKtmDk2L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with 360° RGB light show.",
     "pros": [
@@ -2127,11 +2021,10 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the 360° RGB light show.",
     "specs": {
-      "Output": "30W",
-      "Sound": "360°",
-      "RGB": "Light show",
-      "Battery": "12h",
-      "Bluetooth": "5.3"
+      "Brand": "Ferrofluid",
+      "Type": "Bluetooth Speakers",
+      "Mounting": "Magnetic Fluid Music Visualizer",
+      "Feature 1": "Desk Decor"
     },
     "tags": [
       "Speakers",
@@ -2139,7 +2032,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D947Z41B"
   },
   {
     "id": "speakers-04",
@@ -2147,7 +2040,7 @@
     "name": "Waterproof Shower Speaker with Suction",
     "category": "speakers",
     "badge": "New",
-    "image": "assets/images/products/speakers-04.webp",
+    "image": "https://m.media-amazon.com/images/I/71uICUK-wSL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with shower-ready waterproof.",
     "pros": [
@@ -2161,11 +2054,9 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the shower-ready waterproof.",
     "specs": {
-      "Waterproof": "IPX7",
-      "Output": "10W",
-      "Mount": "Suction cup",
-      "Battery": "10h",
-      "Bluetooth": "5.0"
+      "Brand": "XLEADER",
+      "Type": "Bluetooth Speakers",
+      "Waterproof": "IPX7"
     },
     "tags": [
       "Speakers",
@@ -2173,7 +2064,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FJLRQTJ1"
   },
   {
     "id": "speakers-05",
@@ -2181,7 +2072,7 @@
     "name": "Retro Bluetooth Speaker, Classic Design",
     "category": "speakers",
     "badge": "",
-    "image": "assets/images/products/speakers-05.webp",
+    "image": "https://m.media-amazon.com/images/I/81QFAQHCNuL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with classic retro look.",
     "pros": [
@@ -2195,11 +2086,11 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the classic retro look.",
     "specs": {
-      "Output": "20W",
+      "Brand": "Victrola",
+      "Type": "Bluetooth Speakers",
       "Style": "Retro",
-      "Battery": "15h",
-      "Bluetooth": "5.3",
-      "Radio": "FM"
+      "Radio": "FM",
+      "Feature 1": "FM - Walnut"
     },
     "tags": [
       "Speakers",
@@ -2207,7 +2098,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07FHDCJ55"
   },
   {
     "id": "speakers-06",
@@ -2215,7 +2106,7 @@
     "name": "Party Bluetooth Speaker, Big Bass 100W",
     "category": "speakers",
     "badge": "",
-    "image": "assets/images/products/speakers-06.webp",
+    "image": "https://m.media-amazon.com/images/I/817nfwHOmZL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with 100W party bass.",
     "pros": [
@@ -2229,11 +2120,12 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the 100W party bass.",
     "specs": {
-      "Output": "100W",
-      "Bass": "Deep bass",
-      "Battery": "18h",
+      "Brand": "QFX",
+      "Type": "Bluetooth Speakers",
       "RGB": "Light",
-      "Mic": "Karaoke input"
+      "Lighting": "LED Party Lights",
+      "Feature 1": "5-Band EQ",
+      "Feature 2": "TF Slot"
     },
     "tags": [
       "Speakers",
@@ -2241,7 +2133,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B076GBTDW1"
   },
   {
     "id": "speakers-07",
@@ -2249,7 +2141,7 @@
     "name": "Solar Bluetooth Speaker, Outdoor",
     "category": "speakers",
     "badge": "Worth a look",
-    "image": "assets/images/products/speakers-07.webp",
+    "image": "https://m.media-amazon.com/images/I/81QEwXSzDsL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with solar-powered outdoor.",
     "pros": [
@@ -2263,11 +2155,9 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the solar-powered outdoor.",
     "specs": {
-      "Output": "15W",
-      "Solar": "Yes",
-      "Waterproof": "IPX6",
-      "Battery": "14h",
-      "Flashlight": "Yes"
+      "Brand": "Alpine",
+      "Type": "Bluetooth Speakers",
+      "Feature 1": "Set of 2"
     },
     "tags": [
       "Speakers",
@@ -2275,7 +2165,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B08LW559RK"
   },
   {
     "id": "speakers-08",
@@ -2283,7 +2173,7 @@
     "name": "Bone Conduction Speaker, Clip-on",
     "category": "speakers",
     "badge": "",
-    "image": "assets/images/products/speakers-08.webp",
+    "image": "https://m.media-amazon.com/images/I/71olugX5QhL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with clip-on bone conduction.",
     "pros": [
@@ -2297,11 +2187,10 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the clip-on bone conduction.",
     "specs": {
-      "Type": "Bone conduction",
-      "Output": "10W",
-      "Clip": "Yes",
-      "Battery": "8h",
-      "Bluetooth": "5.2"
+      "Type": "Bluetooth Speakers",
+      "Ports": "Wireless Portable Speaker",
+      "Feature 1": "BT5.4 Mini Small Speaker with Big Sucker",
+      "Feature 2": "Crystal Clear Sound"
     },
     "tags": [
       "Speakers",
@@ -2309,7 +2198,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DPG88C6T"
   },
   {
     "id": "speakers-09",
@@ -2317,7 +2206,7 @@
     "name": "Smart Speaker with Voice Assistant",
     "category": "speakers",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/speakers-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61S64CeUX3L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with voice smart speaker.",
     "pros": [
@@ -2331,11 +2220,12 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the voice smart speaker.",
     "specs": {
-      "Output": "20W",
-      "Voice": "Assistant ready",
-      "WiFi": "Yes",
-      "Bluetooth": "5.2",
-      "Feature": "Smart home hub"
+      "Brand": "Third",
+      "Type": "Bluetooth Speakers",
+      "Power": "3W",
+      "Feature 1": "Dual Digital Mics",
+      "Feature 2": "3W Speaker",
+      "Feature 3": "2.4G WiFi only"
     },
     "tags": [
       "Speakers",
@@ -2343,7 +2233,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GQYW153Z"
   },
   {
     "id": "speakers-10",
@@ -2351,7 +2241,7 @@
     "name": "Bluetooth Speaker with FM Radio & Display",
     "category": "speakers",
     "badge": "Popular pick",
-    "image": "assets/images/products/speakers-10.webp",
+    "image": "https://m.media-amazon.com/images/I/61GFuookF2L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-speakers.svg",
     "tagline": "Well-chosen speakers with FM radio + LED display.",
     "pros": [
@@ -2365,11 +2255,9 @@
     ],
     "verdict": "A solid pick in Bluetooth Speakers. It delivers on the FM radio + LED display.",
     "specs": {
-      "Output": "12W",
+      "Type": "Bluetooth Speakers",
       "Radio": "FM",
-      "Display": "LED",
-      "Battery": "10h",
-      "Bluetooth": "5.1"
+      "Feature 1": "DC Power with 3.5mm Headphone Jack"
     },
     "tags": [
       "Speakers",
@@ -2377,7 +2265,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0B2WCD99X"
   },
   {
     "id": "smart-home-01",
@@ -2385,7 +2273,7 @@
     "name": "RGB LED Strip Light 5m, App Control",
     "category": "smart-home",
     "badge": "Popular pick",
-    "image": "assets/images/products/smart-home-01.webp",
+    "image": "https://m.media-amazon.com/images/I/61SBQTGbtXL._AC_SL1000_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with app-controlled RGB strip.",
     "pros": [
@@ -2399,11 +2287,10 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the app-controlled RGB strip.",
     "specs": {
+      "Type": "Smart Home & LED",
       "Length": "5m",
-      "Control": "App + Voice",
-      "LED": "RGB 5050",
       "Power": "12V",
-      "Sync": "Music"
+      "Range": "4ft"
     },
     "tags": [
       "Smart Home",
@@ -2411,7 +2298,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B006LW2NJM"
   },
   {
     "id": "smart-home-02",
@@ -2419,7 +2306,7 @@
     "name": "Smart WiFi Bulb E27, Dimmable 2-Pack",
     "category": "smart-home",
     "badge": "Notable pick",
-    "image": "assets/images/products/smart-home-02.webp",
+    "image": "https://m.media-amazon.com/images/I/61m82Uwqt6L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with WiFi smart bulb 2-pack.",
     "pros": [
@@ -2433,11 +2320,12 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the WiFi smart bulb 2-pack.",
     "specs": {
-      "Type": "E27 WiFi",
-      "Color": "RGB+W",
-      "Dimmable": "Yes",
-      "Voice": "Alexa/Google",
-      "Pack": "2"
+      "Brand": "Govee",
+      "Type": "Smart Home & LED",
+      "Colors": "19 Color",
+      "Feature 1": "A19 Color Changing Light Bulb",
+      "Feature 2": "800 LM",
+      "Feature 3": "E26 Base"
     },
     "tags": [
       "Smart Home",
@@ -2445,7 +2333,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B09B7NQT2K"
   },
   {
     "id": "smart-home-03",
@@ -2453,7 +2341,7 @@
     "name": "Smart Plug WiFi with Energy Monitor",
     "category": "smart-home",
     "badge": "Top Pick",
-    "image": "assets/images/products/smart-home-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61lVVt4ggSL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with energy-monitoring smart plug.",
     "pros": [
@@ -2467,11 +2355,11 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the energy-monitoring smart plug.",
     "specs": {
-      "Type": "WiFi plug",
-      "Power": "16A/2200W",
+      "Brand": "Tapo",
+      "Type": "Smart Home & LED",
       "Monitor": "Energy",
-      "Voice": "Alexa/Google",
-      "App": "Tuya"
+      "Feature 1": "Energy Monitoring",
+      "Feature 2": "P115(4-Pack)"
     },
     "tags": [
       "Smart Home",
@@ -2479,7 +2367,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D7FZ97T5"
   },
   {
     "id": "smart-home-04",
@@ -2487,7 +2375,7 @@
     "name": "LED Desk Light Bar, Monitor Backlight",
     "category": "smart-home",
     "badge": "New",
-    "image": "assets/images/products/smart-home-04.webp",
+    "image": "https://m.media-amazon.com/images/I/61hM64TY2EL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with monitor backlight bar.",
     "pros": [
@@ -2501,11 +2389,10 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the monitor backlight bar.",
     "specs": {
-      "Length": "40cm",
-      "Type": "Light bar",
-      "Control": "App",
+      "Type": "Smart Home & LED",
       "Color": "RGB",
-      "Power": "USB"
+      "Lighting": "RGB Backlight",
+      "Screen": "Computer Screen Lamp"
     },
     "tags": [
       "Smart Home",
@@ -2513,7 +2400,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CP3B3PZL"
   },
   {
     "id": "smart-home-05",
@@ -2521,7 +2408,7 @@
     "name": "Sunset Projection Lamp, 16 Colors",
     "category": "smart-home",
     "badge": "",
-    "image": "assets/images/products/smart-home-05.webp",
+    "image": "https://m.media-amazon.com/images/I/71-Jsib7PoL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with sunset projector lamp.",
     "pros": [
@@ -2535,11 +2422,10 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the sunset projector lamp.",
     "specs": {
-      "Type": "Projection lamp",
-      "Colors": "16 RGB",
-      "Remote": "Yes",
-      "Power": "USB",
-      "Effect": "Sunset"
+      "Type": "Smart Home & LED",
+      "Effect": "Sunset",
+      "Colors": "16 Color",
+      "Modes": "4 Modes"
     },
     "tags": [
       "Smart Home",
@@ -2547,7 +2433,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D2K99LL6"
   },
   {
     "id": "smart-home-06",
@@ -2555,7 +2441,7 @@
     "name": "Smart Doorbell Camera, WiFi 1080P",
     "category": "smart-home",
     "badge": "",
-    "image": "assets/images/products/smart-home-06.webp",
+    "image": "https://m.media-amazon.com/images/I/8174U3YsiUL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with WiFi video doorbell.",
     "pros": [
@@ -2569,11 +2455,8 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the WiFi video doorbell.",
     "specs": {
-      "Camera": "1080P",
-      "WiFi": "Yes",
-      "Feature": "Two-way talk",
-      "Motion": "Detection",
-      "Night": "Vision"
+      "Brand": "Wired",
+      "Type": "Smart Home & LED"
     },
     "tags": [
       "Smart Home",
@@ -2581,15 +2464,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FCSR7PQQ"
   },
   {
     "id": "smart-home-07",
     "affLink": "",
-    "name": "Tuya Smart Light Panel, Hexagon DIY",
+    "name": "20 Pack DIY Hexagon LED Lights, Music Sync RGB Gaming Lights with APP…",
     "category": "smart-home",
     "badge": "Worth a look",
-    "image": "assets/images/products/smart-home-07.webp",
+    "image": "https://m.media-amazon.com/images/I/71Hsb0sAZ8L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with hexagon light panels.",
     "pros": [
@@ -2603,10 +2486,7 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the hexagon light panels.",
     "specs": {
-      "Type": "Hex panels",
-      "Control": "App/Voice",
-      "Pieces": "6 pack",
-      "RGB": "16M colors",
+      "Type": "Smart Home & LED",
       "Mount": "Wall"
     },
     "tags": [
@@ -2615,7 +2495,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0D4R7LYN8"
   },
   {
     "id": "smart-home-08",
@@ -2623,7 +2503,7 @@
     "name": "Mini Security Camera 4MP, Night Vision",
     "category": "smart-home",
     "badge": "",
-    "image": "assets/images/products/smart-home-08.webp",
+    "image": "https://m.media-amazon.com/images/I/51u7Q4EiKuL._AC_SL1000_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with 4MP security camera.",
     "pros": [
@@ -2637,11 +2517,9 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the 4MP security camera.",
     "specs": {
+      "Type": "Smart Home & LED",
       "Camera": "4MP",
-      "Night": "Color vision",
-      "Storage": "TF card",
-      "WiFi": "2.4G",
-      "Feature": "PTZ"
+      "Resolution": "2K"
     },
     "tags": [
       "Smart Home",
@@ -2649,7 +2527,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0BWFJ1T1B"
   },
   {
     "id": "smart-home-09",
@@ -2657,7 +2535,7 @@
     "name": "Smart Curtain Motor, App Control",
     "category": "smart-home",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/smart-home-09.webp",
+    "image": "https://m.media-amazon.com/images/I/614h4Z9qnCL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with automated smart curtains.",
     "pros": [
@@ -2671,11 +2549,8 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the automated smart curtains.",
     "specs": {
-      "Type": "Curtain motor",
-      "Control": "App/Voice",
-      "Compatibility": "Roman rod",
-      "Quiet": "Yes",
-      "Power": "Rechargeable"
+      "Brand": "Motorized",
+      "Type": "Smart Home & LED"
     },
     "tags": [
       "Smart Home",
@@ -2683,7 +2558,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GFHHRC5T"
   },
   {
     "id": "smart-home-10",
@@ -2691,7 +2566,7 @@
     "name": "Wireless Motion Sensor Night Light",
     "category": "smart-home",
     "badge": "Popular pick",
-    "image": "assets/images/products/smart-home-10.webp",
+    "image": "https://m.media-amazon.com/images/I/616VBfdQw3L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-smart-home.svg",
     "tagline": "Well-chosen smart home with motion-sensor night light.",
     "pros": [
@@ -2705,11 +2580,8 @@
     ],
     "verdict": "A solid pick in Smart Home & LED. It delivers on the motion-sensor night light.",
     "specs": {
-      "Sensor": "PIR motion",
-      "LED": "Warm white",
-      "Power": "Battery",
-      "Install": "Magnetic",
-      "Auto": "On/Off"
+      "Type": "Smart Home & LED",
+      "Sensor": "Motion Sensor Light Indoor"
     },
     "tags": [
       "Smart Home",
@@ -2717,7 +2589,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0978DVRZK"
   },
   {
     "id": "car-accessories-01",
@@ -2725,7 +2597,7 @@
     "name": "Car Phone Holder, Dashboard & Windshield",
     "category": "car-accessories",
     "badge": "Popular pick",
-    "image": "assets/images/products/car-accessories-01.webp",
+    "image": "https://m.media-amazon.com/images/I/71Maoz7dJDL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with auto-lock phone mount.",
     "pros": [
@@ -2739,11 +2611,8 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the auto-lock phone mount.",
     "specs": {
-      "Mount": "Dashboard/Windshield",
-      "Compatibility": "4.7-7\" phones",
-      "Feature": "Gravity auto-lock",
-      "Rotation": "360°",
-      "Install": "Tool-free"
+      "Type": "Car Accessories",
+      "Feature 1": "Car Phone Mount for Various Dashboards"
     },
     "tags": [
       "Car Gear",
@@ -2751,7 +2620,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07TZSC1P3"
   },
   {
     "id": "car-accessories-02",
@@ -2759,7 +2628,7 @@
     "name": "Magnetic Car Phone Mount, MagSafe",
     "category": "car-accessories",
     "badge": "Notable pick",
-    "image": "assets/images/products/car-accessories-02.webp",
+    "image": "https://m.media-amazon.com/images/I/71wmQWuWFUL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with MagSafe magnetic car mount.",
     "pros": [
@@ -2773,11 +2642,10 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the MagSafe magnetic car mount.",
     "specs": {
-      "Type": "Magnetic MagSafe",
-      "Mount": "Vent/Dashboard",
-      "Magnet": "Strong",
-      "Rotation": "360°",
-      "Compatibility": "All phones"
+      "Brand": "SYNCWIRE",
+      "Type": "Car Accessories",
+      "Portability": "Foldable Aluminum Arm",
+      "Feature 1": "Space Gray"
     },
     "tags": [
       "Car Gear",
@@ -2785,7 +2653,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CLVBLC5Z"
   },
   {
     "id": "car-accessories-03",
@@ -2793,7 +2661,7 @@
     "name": "Car Dash Camera 4K, Dual Lens",
     "category": "car-accessories",
     "badge": "Top Pick",
-    "image": "assets/images/products/car-accessories-03.webp",
+    "image": "https://m.media-amazon.com/images/I/619MvQ9Q6NL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with 4K dual-lens dashcam.",
     "pros": [
@@ -2807,11 +2675,11 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the 4K dual-lens dashcam.",
     "specs": {
-      "Camera": "4K front + 1080p rear",
-      "Screen": "3\" IPS",
-      "Night": "Vision",
-      "G-sensor": "Yes",
-      "Storage": "TF support"
+      "Brand": "Baseus",
+      "Type": "Car Accessories",
+      "Resolution": "4K",
+      "Feature 1": "STARVIS",
+      "Feature 2": "64GB Card"
     },
     "tags": [
       "Car Gear",
@@ -2819,7 +2687,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GTLSK1CZ"
   },
   {
     "id": "car-accessories-04",
@@ -2827,7 +2695,7 @@
     "name": "Car Vacuum Cleaner, Cordless Mini",
     "category": "car-accessories",
     "badge": "New",
-    "image": "assets/images/products/car-accessories-04.webp",
+    "image": "https://m.media-amazon.com/images/I/71LO5-BtkNL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with cordless mini car vacuum.",
     "pros": [
@@ -2841,11 +2709,12 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the cordless mini car vacuum.",
     "specs": {
-      "Type": "Cordless handheld",
-      "Power": "120W suction",
-      "Battery": "Rechargeable",
+      "Brand": "Handheld",
+      "Type": "Car Accessories",
       "Weight": "Light",
-      "Noise": "Low"
+      "Feature 1": "1.2lbs Lightweight",
+      "Feature 2": "Type-C Charge",
+      "Feature 3": "Multiple Accessories"
     },
     "tags": [
       "Car Gear",
@@ -2853,7 +2722,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GZN45WN2"
   },
   {
     "id": "car-accessories-05",
@@ -2861,7 +2730,7 @@
     "name": "Car Air Purifier, Ionizer",
     "category": "car-accessories",
     "badge": "",
-    "image": "assets/images/products/car-accessories-05.webp",
+    "image": "https://m.media-amazon.com/images/I/81z+N12rXKL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with car air ionizer purifier.",
     "pros": [
@@ -2875,11 +2744,10 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the car air ionizer purifier.",
     "specs": {
-      "Type": "Ionizer",
-      "Coverage": "Car cabin",
-      "Feature": "Odor remove",
+      "Type": "Car Accessories",
       "Power": "12V",
-      "Quiet": "Yes"
+      "Feature 1": "Pet and Food Odors",
+      "Feature 2": "Allergens"
     },
     "tags": [
       "Car Gear",
@@ -2887,7 +2755,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07MDKMWSK"
   },
   {
     "id": "car-accessories-06",
@@ -2895,7 +2763,7 @@
     "name": "Car Charger Dual USB QC 3.0",
     "category": "car-accessories",
     "badge": "",
-    "image": "assets/images/products/car-accessories-06.webp",
+    "image": "https://m.media-amazon.com/images/I/81i-SAY6-bL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with dual-port fast car charger.",
     "pros": [
@@ -2909,11 +2777,11 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the dual-port fast car charger.",
     "specs": {
-      "Input": "12-24V",
-      "Ports": "Dual USB",
+      "Brand": "AINOPE",
+      "Type": "Car Accessories",
       "Output": "QC 3.0",
-      "Safety": "Multi-protect",
-      "Size": "Mini"
+      "Ports": "Cigarette Lighter USB Charger",
+      "Feature 1": "Fast Car Charger"
     },
     "tags": [
       "Car Gear",
@@ -2921,7 +2789,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07XJTT9WG"
   },
   {
     "id": "car-accessories-07",
@@ -2929,7 +2797,7 @@
     "name": "Car Seat Gap Filler Organizer 2-Pack",
     "category": "car-accessories",
     "badge": "Worth a look",
-    "image": "assets/images/products/car-accessories-07.webp",
+    "image": "https://m.media-amazon.com/images/I/71SFS-Qz8wL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with seat gap organizer 2-pack.",
     "pros": [
@@ -2943,11 +2811,9 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the seat gap organizer 2-pack.",
     "specs": {
-      "Type": "Seat gap filler",
-      "Pack": "2",
+      "Type": "Car Accessories",
       "Feature": "Storage slot",
-      "Material": "PU leather",
-      "Fit": "Universal"
+      "Feature 1": "2 in 1 Car Accessories Interior"
     },
     "tags": [
       "Car Gear",
@@ -2955,7 +2821,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0H8Z2CG4C"
   },
   {
     "id": "car-accessories-08",
@@ -2963,7 +2829,7 @@
     "name": "Car LED Ambient Light Strip, App Control",
     "category": "car-accessories",
     "badge": "",
-    "image": "assets/images/products/car-accessories-08.webp",
+    "image": "https://m.media-amazon.com/images/I/71NUmtMv4vL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with RGB car ambient lighting.",
     "pros": [
@@ -2977,11 +2843,10 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the RGB car ambient lighting.",
     "specs": {
-      "Length": "Multiple",
+      "Brand": "Nilight",
+      "Type": "Car Accessories",
       "Control": "App",
-      "Colors": "RGB",
-      "Power": "12V",
-      "Sync": "Music"
+      "Colors": "RGB"
     },
     "tags": [
       "Car Gear",
@@ -2989,7 +2854,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0B3JGM48R"
   },
   {
     "id": "car-accessories-09",
@@ -2997,7 +2862,7 @@
     "name": "Car Tire Pressure Monitor, Digital",
     "category": "car-accessories",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/car-accessories-09.webp",
+    "image": "https://m.media-amazon.com/images/I/71Qi787IU7L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with digital tire pressure monitor.",
     "pros": [
@@ -3011,11 +2876,10 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the digital tire pressure monitor.",
     "specs": {
-      "Type": "TPMS",
-      "Display": "Digital",
-      "Sensors": "4",
-      "Alert": "Yes",
-      "Power": "Solar/USB"
+      "Brand": "Tire",
+      "Type": "Car Accessories",
+      "Colors": "3 Color",
+      "Feature 1": "4 Pcs)"
     },
     "tags": [
       "Car Gear",
@@ -3023,7 +2887,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GF866G1Z"
   },
   {
     "id": "car-accessories-10",
@@ -3031,7 +2895,7 @@
     "name": "Car Trunk Organizer, Foldable",
     "category": "car-accessories",
     "badge": "Popular pick",
-    "image": "assets/images/products/car-accessories-10.webp",
+    "image": "https://m.media-amazon.com/images/I/71dQT6T-cIL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-car-accessories.svg",
     "tagline": "Well-chosen car gear with foldable trunk organizer.",
     "pros": [
@@ -3045,11 +2909,10 @@
     ],
     "verdict": "A solid pick in Car Accessories. It delivers on the foldable trunk organizer.",
     "specs": {
-      "Type": "Trunk organizer",
-      "Material": "Oxford fabric",
+      "Brand": "Deosk",
+      "Type": "Car Accessories",
       "Feature": "Foldable",
-      "Compartments": "Multiple",
-      "Waterproof": "Yes"
+      "Portability": "Foldable Car Organizers and Storage"
     },
     "tags": [
       "Car Gear",
@@ -3057,15 +2920,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0BZ6ZN854"
   },
   {
     "id": "gaming-01",
     "affLink": "",
-    "name": "Wireless Gaming Mouse, 26K DPI RGB",
+    "name": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue…",
     "category": "gaming",
     "badge": "Popular pick",
-    "image": "assets/images/products/gaming-01.webp",
+    "image": "https://m.media-amazon.com/images/I/51lWnqodMlL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with 26K DPI wireless.",
     "pros": [
@@ -3079,11 +2942,12 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the 26K DPI wireless.",
     "specs": {
-      "DPI": "26000",
-      "Connect": "2.4G/BT/USB",
-      "RGB": "Per-key",
-      "Buttons": "Programmable",
-      "Battery": "Rechargeable"
+      "Brand": "Logitech",
+      "Type": "Gaming Gear",
+      "Sensor": "Hero 12K Sensor - Blue",
+      "Feature 1": "000 DPI",
+      "Feature 2": "Lightweight",
+      "Feature 3": "6 programmable Buttons"
     },
     "tags": [
       "Gaming",
@@ -3091,7 +2955,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B086PDW7BB"
   },
   {
     "id": "gaming-02",
@@ -3099,7 +2963,7 @@
     "name": "Gaming Headset with Mic, 7.1 Surround",
     "category": "gaming",
     "badge": "Notable pick",
-    "image": "assets/images/products/gaming-02.webp",
+    "image": "https://m.media-amazon.com/images/I/71ltsViEA8L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with 7.1 surround gaming headset.",
     "pros": [
@@ -3113,11 +2977,9 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the 7.1 surround gaming headset.",
     "specs": {
-      "Sound": "7.1 surround",
-      "Driver": "50mm",
-      "Mic": "Detachable",
-      "Connect": "USB 7.1",
-      "Light": "RGB"
+      "Brand": "HyperX",
+      "Type": "Gaming Gear",
+      "Feature 1": "Xbox Series"
     },
     "tags": [
       "Gaming",
@@ -3125,7 +2987,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B00SAYCXWG"
   },
   {
     "id": "gaming-03",
@@ -3133,7 +2995,7 @@
     "name": "RGB Gaming Mouse Pad, Large XXL",
     "category": "gaming",
     "badge": "Top Pick",
-    "image": "assets/images/products/gaming-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61QadMYliLL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with XXL RGB mouse pad.",
     "pros": [
@@ -3147,11 +3009,11 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the XXL RGB mouse pad.",
     "specs": {
-      "Size": "XXL 900x400",
-      "RGB": "Edge light",
+      "Brand": "KDD",
+      "Type": "Gaming Gear",
       "Surface": "Smooth",
       "Base": "Non-slip",
-      "Control": "App"
+      "Power": "15W"
     },
     "tags": [
       "Gaming",
@@ -3159,15 +3021,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FVM8MHY9"
   },
   {
     "id": "gaming-04",
     "affLink": "",
-    "name": "Game Controller for PC/Android, Wireless",
+    "name": "HyperX Clutch Gladiate RGB Wired Gaming Controller for Xbox",
     "category": "gaming",
     "badge": "New",
-    "image": "assets/images/products/gaming-04.webp",
+    "image": "https://m.media-amazon.com/images/I/81TMYWPMbNL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with wireless game controller.",
     "pros": [
@@ -3181,11 +3043,8 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the wireless game controller.",
     "specs": {
-      "Connect": "BT/2.4G",
-      "Compatibility": "PC/Android/TV",
-      "Battery": "Rechargeable",
-      "Feature": "Dual vibration",
-      "Layout": "Gamepad"
+      "Brand": "HyperX",
+      "Type": "Gaming Gear"
     },
     "tags": [
       "Gaming",
@@ -3193,7 +3052,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CKH9TWSM"
   },
   {
     "id": "gaming-05",
@@ -3201,7 +3060,7 @@
     "name": "Mechanical Gaming Keypad, One-Handed",
     "category": "gaming",
     "badge": "",
-    "image": "assets/images/products/gaming-05.webp",
+    "image": "https://m.media-amazon.com/images/I/71zS0BekOfL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with one-handed game keypad.",
     "pros": [
@@ -3215,11 +3074,10 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the one-handed game keypad.",
     "specs": {
+      "Brand": "Redragon",
+      "Type": "Gaming Gear",
       "Layout": "One-handed",
-      "Switch": "Mechanical",
-      "Keys": "Programmable",
-      "RGB": "Backlit",
-      "Connect": "USB"
+      "Feature 1": "Tactical 42-Key Layout"
     },
     "tags": [
       "Gaming",
@@ -3227,7 +3085,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07NBJVH4G"
   },
   {
     "id": "gaming-06",
@@ -3235,7 +3093,7 @@
     "name": "Gaming Chair Cushion, Ergonomic",
     "category": "gaming",
     "badge": "",
-    "image": "assets/images/products/gaming-06.webp",
+    "image": "https://m.media-amazon.com/images/I/81y9bKjCpaL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with ergonomic chair cushion.",
     "pros": [
@@ -3249,11 +3107,10 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the ergonomic chair cushion.",
     "specs": {
-      "Type": "Chair cushion",
+      "Brand": "Everlasting",
+      "Type": "Gaming Gear",
       "Material": "Memory foam",
-      "Feature": "Lumbar support",
-      "Cover": "Breathable",
-      "Strap": "Adjustable"
+      "Feature 1": "Pillow for Sciatica - (Black)"
     },
     "tags": [
       "Gaming",
@@ -3261,7 +3118,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B01EBDV9BU"
   },
   {
     "id": "gaming-07",
@@ -3269,7 +3126,7 @@
     "name": "RGB PC Cooling Fan Kit, 3-Pack",
     "category": "gaming",
     "badge": "Worth a look",
-    "image": "assets/images/products/gaming-07.webp",
+    "image": "https://m.media-amazon.com/images/I/61JuOzL3F1L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with addressable RGB fan 3-pack.",
     "pros": [
@@ -3283,11 +3140,11 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the addressable RGB fan 3-pack.",
     "specs": {
+      "Brand": "Thermalright",
+      "Type": "Gaming Gear",
       "Size": "120mm",
-      "Pack": "3",
-      "RGB": "Addressable",
-      "Control": "App/Mobo",
-      "Connector": "PWM"
+      "Connector": "PWM",
+      "Feature 1": "up to 1550RPM Cooling Fan（3 Quantities）"
     },
     "tags": [
       "Gaming",
@@ -3295,7 +3152,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FQ293XFQ"
   },
   {
     "id": "gaming-08",
@@ -3303,7 +3160,7 @@
     "name": "Gaming Desk Mat, Waterproof Extended",
     "category": "gaming",
     "badge": "",
-    "image": "assets/images/products/gaming-08.webp",
+    "image": "https://m.media-amazon.com/images/I/81yhNGnIOYL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with extended waterproof mat.",
     "pros": [
@@ -3317,10 +3174,7 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the extended waterproof mat.",
     "specs": {
-      "Size": "Extended",
-      "Surface": "Micro-weave",
-      "Waterproof": "Yes",
-      "Base": "Rubber",
+      "Type": "Gaming Gear",
       "Edge": "Stitched"
     },
     "tags": [
@@ -3329,7 +3183,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B08DS7FM9K"
   },
   {
     "id": "gaming-09",
@@ -3337,7 +3191,7 @@
     "name": "Wireless Gamepad with Hall Joystick",
     "category": "gaming",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/gaming-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61wkfHpqojL._AC_SL1100_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with Hall-effect no-drift joystick.",
     "pros": [
@@ -3351,11 +3205,9 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the Hall-effect no-drift joystick.",
     "specs": {
-      "Stick": "Hall effect",
-      "Connect": "BT/2.4G",
-      "Compatibility": "Multi-platform",
-      "Battery": "1000mAh",
-      "Feature": "No drift"
+      "Brand": "V-one",
+      "Type": "Gaming Gear",
+      "Feature 1": "11) & Steam & Android & PS3 - Red"
     },
     "tags": [
       "Gaming",
@@ -3363,15 +3215,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07FM7D6YT"
   },
   {
     "id": "gaming-10",
     "affLink": "",
-    "name": "Streaming Microphone, USB Condenser",
+    "name": "MAONO A04 USB Microphone, 192kHz/24Bit Condenser Mic Kit for PC Podcast",
     "category": "gaming",
     "badge": "Popular pick",
-    "image": "assets/images/products/gaming-10.webp",
+    "image": "https://m.media-amazon.com/images/I/61nBnmqugjL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gaming.svg",
     "tagline": "Well-chosen gaming with USB streaming microphone.",
     "pros": [
@@ -3385,11 +3237,10 @@
     ],
     "verdict": "A solid pick in Gaming Gear. It delivers on the USB streaming microphone.",
     "specs": {
-      "Type": "USB condenser",
-      "Pattern": "Cardioid",
-      "Feature": "Plug & play",
-      "Mount": "Included",
-      "Compatibility": "PC/Mac"
+      "Brand": "MAONO",
+      "Type": "Gaming Gear",
+      "Feature 1": "192kHz",
+      "Feature 2": "24Bit Condenser Mic Kit for PC Podcast"
     },
     "tags": [
       "Gaming",
@@ -3397,15 +3248,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07GQT8879"
   },
   {
     "id": "wearables-01",
     "affLink": "",
-    "name": "Fitness Tracker Band, HR & SpO2",
+    "name": "Garmin CIRQA™ Smart Band, No Subscription, L-XL Black",
     "category": "wearables",
     "badge": "Popular pick",
-    "image": "assets/images/products/wearables-01.webp",
+    "image": "https://m.media-amazon.com/images/I/71ByTmo8dML._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with AMOLED fitness band.",
     "pros": [
@@ -3419,11 +3270,10 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the AMOLED fitness band.",
     "specs": {
-      "Screen": "AMOLED",
-      "Health": "HR/SpO2/Sleep",
-      "Battery": "10 days",
-      "Waterproof": "5ATM",
-      "Sports": "110+ modes"
+      "Brand": "Garmin",
+      "Type": "Fitness & Wearables",
+      "Feature 1": "No Subscription",
+      "Feature 2": "L-XL Black"
     },
     "tags": [
       "Wearables",
@@ -3431,7 +3281,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0H93Y497R"
   },
   {
     "id": "wearables-02",
@@ -3439,7 +3289,7 @@
     "name": "Smart Ring, Health & Sleep Tracking",
     "category": "wearables",
     "badge": "Notable pick",
-    "image": "assets/images/products/wearables-02.webp",
+    "image": "https://m.media-amazon.com/images/I/61RhS75RmML._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with discreet smart health ring.",
     "pros": [
@@ -3453,11 +3303,9 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the discreet smart health ring.",
     "specs": {
-      "Type": "Smart ring",
-      "Sensors": "HR/SpO2/Temp",
-      "Battery": "7 days",
-      "Waterproof": "100m",
-      "Sizes": "8-13"
+      "Brand": "ciciglow",
+      "Type": "Fitness & Wearables",
+      "Water resistance": "IP68"
     },
     "tags": [
       "Wearables",
@@ -3465,15 +3313,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CTJ3HHSG"
   },
   {
     "id": "wearables-03",
     "affLink": "",
-    "name": "Heart Rate Monitor Chest Strap",
+    "name": "WHOOP 5.0/MG Screenless Fitness, Health, Sleep Wearable-12 Month…",
     "category": "wearables",
     "badge": "Top Pick",
-    "image": "assets/images/products/wearables-03.webp",
+    "image": "https://m.media-amazon.com/images/I/71ooXQAGCkL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with accurate chest HR strap.",
     "pros": [
@@ -3487,11 +3335,11 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the accurate chest HR strap.",
     "specs": {
-      "Type": "Chest strap",
-      "Sensor": "HR accurate",
-      "Connect": "BT/ANT+",
-      "Battery": "Replaceable",
-      "Waterproof": "IP67"
+      "Brand": "WHOOP",
+      "Type": "Fitness & Wearables",
+      "Screen": "MG Screenless Fitness",
+      "Feature 1": "Health",
+      "Feature 2": "Sleep Wearable-12 Month Membership"
     },
     "tags": [
       "Wearables",
@@ -3499,15 +3347,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DY2PB7RB"
   },
   {
     "id": "wearables-04",
     "affLink": "",
-    "name": "Digital Jump Rope with Counter",
+    "name": "Smart Jump Rope with 9-Axis Gyroscope,Wireless Jumping Rope,Supports…",
     "category": "wearables",
     "badge": "New",
-    "image": "assets/images/products/wearables-04.webp",
+    "image": "https://m.media-amazon.com/images/I/71qM29-aI1L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with digital counter jump rope.",
     "pros": [
@@ -3521,11 +3369,8 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the digital counter jump rope.",
     "specs": {
-      "Type": "Smart jump rope",
-      "Counter": "Digital",
-      "Feature": "Calorie track",
-      "Cord": "Adjustable",
-      "Display": "LCD"
+      "Type": "Fitness & Wearables",
+      "Wireless": "Wireless Jumping Rope"
     },
     "tags": [
       "Wearables",
@@ -3533,7 +3378,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HPF1PTWS"
   },
   {
     "id": "wearables-05",
@@ -3541,7 +3386,7 @@
     "name": "Smart Body Fat Scale, Bluetooth",
     "category": "wearables",
     "badge": "",
-    "image": "assets/images/products/wearables-05.webp",
+    "image": "https://m.media-amazon.com/images/I/71oRTt+mSqL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with 13-metric body scale.",
     "pros": [
@@ -3555,11 +3400,11 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the 13-metric body scale.",
     "specs": {
-      "Type": "Body composition",
-      "Metrics": "13 metrics",
-      "Connect": "Bluetooth",
-      "Capacity": "180kg",
-      "App": "Yes"
+      "Brand": "LOFTILLA",
+      "Type": "Fitness & Wearables",
+      "Screen": "5.4\"",
+      "Feature 1": "Body Fat",
+      "Feature 2": "Muscle Mass"
     },
     "tags": [
       "Wearables",
@@ -3567,7 +3412,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GDCMLPSY"
   },
   {
     "id": "wearables-06",
@@ -3575,7 +3420,7 @@
     "name": "Pedometer Clip, 3D Counter",
     "category": "wearables",
     "badge": "",
-    "image": "assets/images/products/wearables-06.webp",
+    "image": "https://m.media-amazon.com/images/I/61yVNwFvleL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with simple 3D pedometer.",
     "pros": [
@@ -3589,11 +3434,8 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the simple 3D pedometer.",
     "specs": {
-      "Type": "Clip pedometer",
-      "Counter": "3D sensor",
-      "Feature": "Calorie",
-      "Display": "LCD",
-      "Battery": "Replaceable"
+      "Type": "Fitness & Wearables",
+      "Display": "LCD"
     },
     "tags": [
       "Wearables",
@@ -3601,7 +3443,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HK3JWK83"
   },
   {
     "id": "wearables-07",
@@ -3609,7 +3451,7 @@
     "name": "Posture Corrector Smart Brace",
     "category": "wearables",
     "badge": "Worth a look",
-    "image": "assets/images/products/wearables-07.webp",
+    "image": "https://m.media-amazon.com/images/I/51YIEHN6TLL._AC_SL1024_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with smart posture corrector.",
     "pros": [
@@ -3623,11 +3465,8 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the smart posture corrector.",
     "specs": {
-      "Type": "Posture trainer",
-      "Sensor": "Vibration alert",
-      "Connect": "Bluetooth",
-      "Battery": "Rechargeable",
-      "Adjustable": "Yes"
+      "Brand": "Posture",
+      "Type": "Fitness & Wearables"
     },
     "tags": [
       "Wearables",
@@ -3635,7 +3474,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0DJ8GXTTB"
   },
   {
     "id": "wearables-08",
@@ -3643,7 +3482,7 @@
     "name": "Smart Water Bottle, Hydration Reminder",
     "category": "wearables",
     "badge": "",
-    "image": "assets/images/products/wearables-08.webp",
+    "image": "https://m.media-amazon.com/images/I/612BMQXy3NL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with hydration reminder bottle.",
     "pros": [
@@ -3657,11 +3496,8 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the hydration reminder bottle.",
     "specs": {
-      "Capacity": "500ml",
-      "Feature": "Hydration reminder",
-      "Display": "LED temp",
-      "Material": "Stainless",
-      "App": "Bluetooth"
+      "Brand": "HidrateSpark",
+      "Type": "Fitness & Wearables"
     },
     "tags": [
       "Wearables",
@@ -3669,7 +3505,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0G5SRCV8C"
   },
   {
     "id": "wearables-09",
@@ -3677,7 +3513,7 @@
     "name": "EMS Muscle Stimulator Ab Belt",
     "category": "wearables",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/wearables-09.webp",
+    "image": "https://m.media-amazon.com/images/I/717mCFB8KfL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with EMS muscle stimulator.",
     "pros": [
@@ -3691,11 +3527,9 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the EMS muscle stimulator.",
     "specs": {
-      "Type": "EMS belt",
-      "Modes": "Multiple",
-      "Intensity": "Adjustable",
-      "Battery": "Rechargeable",
-      "Feature": "Toning"
+      "Brand": "EMS",
+      "Type": "Fitness & Wearables",
+      "Feature 1": "TENS Unit Muscle Stimulator for Abdomen"
     },
     "tags": [
       "Wearables",
@@ -3703,7 +3537,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0881QRGQS"
   },
   {
     "id": "wearables-10",
@@ -3711,7 +3545,7 @@
     "name": "Sleep Eye Mask with Bluetooth Music",
     "category": "wearables",
     "badge": "Popular pick",
-    "image": "assets/images/products/wearables-10.webp",
+    "image": "https://m.media-amazon.com/images/I/71RxJj7NAvL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-wearables.svg",
     "tagline": "Well-chosen wearables with Bluetooth music sleep mask.",
     "pros": [
@@ -3725,11 +3559,8 @@
     ],
     "verdict": "A solid pick in Fitness & Wearables. It delivers on the Bluetooth music sleep mask.",
     "specs": {
-      "Type": "Sleep mask",
-      "Audio": "Bluetooth speakers",
-      "Feature": "Light block",
-      "Battery": "Rechargeable",
-      "Comfort": "Soft"
+      "Brand": "MongDa",
+      "Type": "Fitness & Wearables"
     },
     "tags": [
       "Wearables",
@@ -3737,7 +3568,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HFWGSRW2"
   },
   {
     "id": "gadgets-01",
@@ -3745,7 +3576,7 @@
     "name": "Mini Projector 1080P, Android WiFi",
     "category": "gadgets",
     "badge": "Popular pick",
-    "image": "assets/images/products/gadgets-01.webp",
+    "image": "https://m.media-amazon.com/images/I/71RS-HD7CkL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with portable 1080p projector.",
     "pros": [
@@ -3759,11 +3590,11 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the portable 1080p projector.",
     "specs": {
-      "Resolution": "1080P support",
+      "Brand": "Built-in",
+      "Type": "Creative Gadgets",
       "System": "Android",
-      "Connect": "WiFi/HDMI/USB",
-      "Lumens": "300 ANSI",
-      "Portable": "Yes"
+      "Resolution": "1080P",
+      "Remote": "Phone Remote"
     },
     "tags": [
       "Gadgets",
@@ -3771,7 +3602,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FWXBV756"
   },
   {
     "id": "gadgets-02",
@@ -3779,7 +3610,7 @@
     "name": "3-Axis Handheld Gimbal Stabilizer",
     "category": "gadgets",
     "badge": "Notable pick",
-    "image": "assets/images/products/gadgets-02.webp",
+    "image": "https://m.media-amazon.com/images/I/612AEzN12rL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 3-axis phone gimbal.",
     "pros": [
@@ -3793,11 +3624,12 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the 3-axis phone gimbal.",
     "specs": {
+      "Brand": "DJI",
+      "Type": "Creative Gadgets",
       "Axis": "3-axis",
       "Compatibility": "Smartphone",
-      "Battery": "8h",
-      "Feature": "Object tracking",
-      "Weight": "Light"
+      "Feature 1": "3-Axis Phone Gimbal",
+      "Feature 2": "Built-In Extension Rod"
     },
     "tags": [
       "Gadgets",
@@ -3805,7 +3637,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B099ZXD27F"
   },
   {
     "id": "gadgets-03",
@@ -3813,7 +3645,7 @@
     "name": "Instant Print Camera for Kids, Thermal",
     "category": "gadgets",
     "badge": "Top Pick",
-    "image": "assets/images/products/gadgets-03.webp",
+    "image": "https://m.media-amazon.com/images/I/61L6Q4h+6QL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with kids instant print camera.",
     "pros": [
@@ -3827,11 +3659,11 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the kids instant print camera.",
     "specs": {
-      "Type": "Instant print",
-      "Print": "Thermal paper",
+      "Brand": "KODAK",
+      "Type": "Creative Gadgets",
       "Camera": "HD",
-      "Battery": "Rechargeable",
-      "Feature": "Stickers"
+      "Ports": "Portable",
+      "Feature 1": "Creative Fun Gift for Birthday"
     },
     "tags": [
       "Gadgets",
@@ -3839,7 +3671,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B07BB5FDS2"
   },
   {
     "id": "gadgets-04",
@@ -3847,7 +3679,7 @@
     "name": "AI Translation Earbuds, 144 Languages",
     "category": "gadgets",
     "badge": "New",
-    "image": "assets/images/products/gadgets-04.webp",
+    "image": "https://m.media-amazon.com/images/I/71P1BUcu05L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 144-language translation.",
     "pros": [
@@ -3861,11 +3693,9 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the 144-language translation.",
     "specs": {
-      "Languages": "144",
-      "Type": "Translation earbuds",
-      "Connect": "Bluetooth",
-      "App": "Yes",
-      "Battery": "6h"
+      "Brand": "Xmenha",
+      "Type": "Creative Gadgets",
+      "Languages": "144"
     },
     "tags": [
       "Gadgets",
@@ -3873,7 +3703,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FCS3DQFX"
   },
   {
     "id": "gadgets-05",
@@ -3881,7 +3711,7 @@
     "name": "Mini Drone with Camera, Pocket",
     "category": "gadgets",
     "badge": "",
-    "image": "assets/images/products/gadgets-05.webp",
+    "image": "https://m.media-amazon.com/images/I/71OF76Ji3LL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with pocket camera drone.",
     "pros": [
@@ -3895,11 +3725,9 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the pocket camera drone.",
     "specs": {
-      "Camera": "HD",
-      "Type": "Mini drone",
-      "Flight": "8 min",
-      "Control": "Remote/App",
-      "Feature": "Altitude hold"
+      "Type": "Creative Gadgets",
+      "Screen": "2.8\"",
+      "Resolution": "4K"
     },
     "tags": [
       "Gadgets",
@@ -3907,15 +3735,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0HHDX82TV"
   },
   {
     "id": "gadgets-06",
     "affLink": "",
-    "name": "Electronic Dog Training Collar, Rechargeable",
+    "name": "PATPET Dog Training Collar Shock Collar with Remote - 3 Training Modes…",
     "category": "gadgets",
     "badge": "",
-    "image": "assets/images/products/gadgets-06.webp",
+    "image": "https://m.media-amazon.com/images/I/71GwuDpZ8cL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with rechargeable dog trainer.",
     "pros": [
@@ -3929,11 +3757,10 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the rechargeable dog trainer.",
     "specs": {
-      "Type": "Training collar",
-      "Modes": "Beep/Vib/Shock",
-      "Range": "300m",
-      "Waterproof": "IPX7",
-      "Battery": "Rechargeable"
+      "Brand": "PATPET",
+      "Type": "Creative Gadgets",
+      "Modes": "3 Training Modes",
+      "Range": "000 ft"
     },
     "tags": [
       "Gadgets",
@@ -3941,7 +3768,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0BGYGFPKH"
   },
   {
     "id": "gadgets-07",
@@ -3949,7 +3776,7 @@
     "name": "Digital Microscope, 1000x, WiFi",
     "category": "gadgets",
     "badge": "Worth a look",
-    "image": "assets/images/products/gadgets-07.webp",
+    "image": "https://m.media-amazon.com/images/I/71Tb4hCAAGL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 1000x WiFi microscope.",
     "pros": [
@@ -3963,11 +3790,10 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the 1000x WiFi microscope.",
     "specs": {
+      "Brand": "Jiusion",
+      "Type": "Creative Gadgets",
       "Magnification": "1000x",
-      "Connect": "WiFi/USB",
-      "Screen": "HD display",
-      "Feature": "Photo/Video",
-      "Light": "LED"
+      "Resolution": "1080P"
     },
     "tags": [
       "Gadgets",
@@ -3975,15 +3801,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FMMVHX7N"
   },
   {
     "id": "gadgets-08",
     "affLink": "",
-    "name": "Portable Neck Fan, Bladeless 4000mAh",
+    "name": "Portable Neck Fan, 6000mAh Rechargeable Personal Fan, 6 Speeds Hands…",
     "category": "gadgets",
     "badge": "",
-    "image": "assets/images/products/gadgets-08.webp",
+    "image": "https://m.media-amazon.com/images/I/71+MNpwFjuL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with bladeless hands-free neck fan.",
     "pros": [
@@ -3997,11 +3823,10 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the bladeless hands-free neck fan.",
     "specs": {
-      "Type": "Neck fan",
-      "Battery": "4000mAh",
-      "Speed": "3 levels",
-      "Blade": "Bladeless",
-      "Wear": "Hands-free"
+      "Type": "Creative Gadgets",
+      "Battery": "6000mAh",
+      "Charging": "6000mAh Rechargeable Personal Fan",
+      "Feature 1": "Ideal for Travel"
     },
     "tags": [
       "Gadgets",
@@ -4009,15 +3834,15 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0GGXFSB7S"
   },
   {
     "id": "gadgets-09",
     "affLink": "",
-    "name": "Smart Laser Measure, 50m Digital",
+    "name": "Elitech Laser Measuring Tool, 165ft Laser Tape Measure with Bubble Level",
     "category": "gadgets",
     "badge": "Editor's Pick",
-    "image": "assets/images/products/gadgets-09.webp",
+    "image": "https://m.media-amazon.com/images/I/61ohPhdKxuL._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with 50m digital laser measure.",
     "pros": [
@@ -4031,11 +3856,10 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the 50m digital laser measure.",
     "specs": {
-      "Range": "50m",
-      "Type": "Laser measure",
-      "Display": "Digital",
-      "Feature": "Area/Volume",
-      "Battery": "AAA"
+      "Brand": "Elitech",
+      "Type": "Creative Gadgets",
+      "Range": "165ft",
+      "Feature 1": "165ft Laser Tape Measure with Bubble Level"
     },
     "tags": [
       "Gadgets",
@@ -4043,7 +3867,7 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0FC67222D"
   },
   {
     "id": "gadgets-10",
@@ -4051,7 +3875,7 @@
     "name": "Mini Thermal Printer, Bluetooth Receipt",
     "category": "gadgets",
     "badge": "Popular pick",
-    "image": "assets/images/products/gadgets-10.webp",
+    "image": "https://m.media-amazon.com/images/I/71DKmeqRG8L._AC_SL1500_.jpg",
     "fallback": "assets/images/p-gadgets.svg",
     "tagline": "Well-chosen gadgets with Bluetooth mini printer.",
     "pros": [
@@ -4065,11 +3889,10 @@
     ],
     "verdict": "A solid pick in Creative Gadgets. It delivers on the Bluetooth mini printer.",
     "specs": {
-      "Type": "Thermal printer",
+      "Brand": "Core",
+      "Type": "Creative Gadgets",
       "Connect": "Bluetooth",
-      "Paper": "58mm",
-      "Battery": "Rechargeable",
-      "Compatibility": "iOS/Android"
+      "Feature 1": "Sierra Blue"
     },
     "tags": [
       "Gadgets",
@@ -4077,6 +3900,6 @@
       "Shenzhen-inspired"
     ],
     "updated": "2026-11-19",
-    "asin": ""
+    "asin": "B0CSQMKL46"
   }
 ]

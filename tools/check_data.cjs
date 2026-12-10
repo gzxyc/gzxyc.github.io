@@ -1,0 +1,23 @@
+const d = require('../content/products.json');
+const site = require('../content/site.json');
+const tid = site.affiliate.trackingId, tpl = site.affiliate.linkTemplate;
+let bad = [];
+d.forEach(p => {
+  if (!p.asin || !/^[A-Z0-9]{10}$/.test(p.asin)) bad.push(['asin', p.id, p.asin]);
+  if (!/^https:\/\/m\.media-amazon\.com\/images\/I\//.test(p.image)) bad.push(['img', p.id, p.image]);
+  const url = tpl.replace('{id}', p.asin).replace('{tid}', tid);
+  if (!url.includes('tag=' + tid)) bad.push(['url', p.id, url]);
+  if (!p.name || !p.tagline || !p.specs || !Object.keys(p.specs).length) bad.push(['field', p.id]);
+});
+console.log('商品数', d.length, '异常', bad.length);
+if (bad.length) console.log(bad.slice(0, 6));
+console.log('示例链接', tpl.replace('{id}', d[0].asin).replace('{tid}', tid));
+console.log('trackingId', tid, '| program', site.affiliate.program);
+const names = new Set(), dup = [];
+d.forEach(p => { const k = p.name.toLowerCase(); if (names.has(k)) dup.push(p.id); names.add(k); });
+console.log('重名', dup.length ? dup : '无');
+const asins = new Set(), dup2 = [];
+d.forEach(p => { if (asins.has(p.asin)) dup2.push(p.id); asins.add(p.asin); });
+console.log('重复ASIN', dup2.length ? dup2 : '无');
+const longName = d.filter(p => p.name.length > 60).length;
+console.log('名称>60字符', longName, '件');
