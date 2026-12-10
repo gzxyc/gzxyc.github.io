@@ -27,9 +27,9 @@
   ],
   "affiliate": {
     "program": "Amazon Associates (Amazon.com)",
-    "status": "placeholder",
-    "note": "TWO-LAYER TRACKING. (1) Per-product affLink: paste an Amazon tracking link you build in Associates Central (e.g. via SiteStripe) into a product's 'affLink' — most accurate. (2) Site-wide fallback: fill trackingId (your Amazon Tracking ID / tag) below; every product without an affLink uses linkTemplate with its ASIN, or searchTemplate with the product name when ASIN is empty. Fill either or both.",
-    "trackingId": "YOUR_TRACKING_ID",
+    "status": "active",
+    "note": "TWO-LAYER TRACKING. (1) Per-product affLink: paste an Amazon tracking link you build in Associates Central (e.g. via SiteStripe) into a product's 'affLink' — most accurate. (2) Site-wide fallback: trackingId (Amazon Tracking ID / tag) is configured; every product without an affLink uses linkTemplate with its ASIN, or searchTemplate with the product name when ASIN is empty. Currently no ASINs are filled, so links go through Amazon search with the tag — attribution still works via Amazon's 24-hour cookie.",
+    "trackingId": "gzxyc-20",
     "linkTemplate": "https://www.amazon.com/dp/{id}?tag={tid}",
     "searchTemplate": "https://www.amazon.com/s?k={q}&tag={tid}",
     "disclosure": "As an Amazon Associate I earn from qualifying purchases. Prices and availability on Amazon change frequently; always check the live price on the product page. All picks and opinions are our own."
