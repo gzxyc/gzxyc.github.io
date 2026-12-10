@@ -21,9 +21,10 @@
     site: ROOT + 'content/site.json',
     categories: ROOT + 'content/categories.json',
     products: ROOT + 'content/products.json',
-    guides: ROOT + 'content/guides.json'
+    guides: ROOT + 'content/guides.json',
+    pages: ROOT + 'content/pages.json'
   };
-  var state = { site: null, categories: [], products: [], guides: [] };
+  var state = { site: null, categories: [], products: [], guides: [], pages: {} };
   var THEME_KEY = 'hqb-electronics-theme';
 
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -44,6 +45,7 @@
   function uGuide(id) { return ROOT + 'guides/' + encodeURIComponent(id) + '/'; }
   function uProduct(id) { return ROOT + 'p/' + encodeURIComponent(id) + '/'; }
   function uAbout() { return ROOT + 'about/'; }
+  function uDoc(id) { return ROOT + encodeURIComponent(id) + '/'; }
   function uSearch() { return ROOT + 'search/'; }
   function rooted(u) {
     if (!u) return '';
@@ -107,7 +109,9 @@
     var fb = rooted(p.fallback || '');
     var hi = (p.image && p.image.replace(/\s/g, '')) ? p.image : fb;
     var src = hi ? imgSrc(hi, size || 'SL500') : fb;
-    return '<img' + (cls ? ' class="' + cls + '"' : '') +
+    /* 宽高属性让浏览器在图片下载前就预留空间，避免布局跳动（CLS） */
+    var dim = size === 'SL1000' ? ' width="1000" height="1000"' : ' width="600" height="600"';
+    return '<img' + (cls ? ' class="' + cls + '"' : '') + dim +
       ' src="' + esc(src) + '" data-hi="' + esc(hi) + '" data-fb="' + esc(fb) + '"' +
       ' alt="' + esc(p.name) + '"' +
       (eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') + ' decoding="async"' +
@@ -453,7 +457,8 @@
             '<span class="product-cat"><a href="' + uCat(p.category) + '">' + esc(catName(p.category)) + '</a> \u00b7 SHENZHEN CURATED</span>' +
             '<h1>' + esc(p.name) + '</h1>' +
             '<p class="detail-tagline">' + esc(p.tagline) + '</p>' +
-            '<div class="detail-meta"><span class="shop-on">Available on Amazon \u00b7 check live price, shipping and reviews there</span></div>' +
+            '<div class="detail-meta"><span class="shop-on">Available on Amazon \u00b7 check live price, shipping and reviews there</span>' +
+              (p.updated ? '<span class="last-checked">Last checked ' + esc(p.updated) + '</span>' : '') + '</div>' +
             '<a class="btn btn-primary btn-lg" href="' + url + '"' + dealAttrs() + '>Check price on Amazon \u2192</a>' +
             '<div class="trust-row"><span>\u2713 Secure checkout on Amazon</span><span>\u2713 See live price &amp; availability</span><span>\u2713 Amazon returns policy</span></div>' +
             '<p class="disclosure-mini">' + esc((state.site.affiliate || {}).disclosure || '') + '</p>' +
@@ -503,8 +508,15 @@
     var body = (g.body || []).map(function (b) {
       if (b.type === 'h2') return '<h2>' + esc(b.text) + '</h2>';
       if (b.type === 'callout') return '<div class="callout">' + esc(b.text) + '</div>';
+      if (b.type === 'ul') return '<ul>' + (b.items || []).map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>';
       return '<p>' + esc(b.text) + '</p>';
     }).join('');
+    if ((g.faq || []).length) {
+      body += '<h2>Common questions</h2><div class="faq">' +
+        g.faq.map(function (q) {
+          return '<div class="faq-item"><h3>' + esc(q.q) + '</h3><p>' + esc(q.a) + '</p></div>';
+        }).join('') + '</div>';
+    }
     var picks = state.products.filter(function (p) { return p.category === g.category; }).slice(0, 3);
     $('#app').innerHTML =
       '<header class="site-header" id="site-header"></header><main>' +
@@ -548,6 +560,46 @@
     renderHeader(); renderFooter();
   }
 
+  /* ---------------- 通用文档页（隐私/条款/披露/编辑方针/联系/FAQ） ---------------- */
+  function renderDoc() {
+    var id = document.body.getAttribute('data-doc');
+    var pg = (state.pages || {})[id];
+    if (!pg) {
+      document.title = 'Not found — ' + (state.site ? state.site.name : 'Huaqiangbei Electronics');
+      $('#app').innerHTML = '<header class="site-header" id="site-header"></header><main><div class="empty-state">' +
+        '<span class="big">404</span>Page not found. <a href="' + uHome() + '">Go home</a>.</div></main>' +
+        '<footer class="site-footer" id="site-footer"></footer>';
+      renderHeader(); renderFooter(); return;
+    }
+    document.title = (pg.seoTitle || pg.title) + ' — ' + state.site.name;
+    var email = state.site.email || '';
+    var mailLink = email
+      ? '<a href="mailto:' + esc(email) + '">' + esc(email) + '</a>'
+      : 'the contact form';
+    var html = (pg.blocks || []).map(function (b) {
+      /* 先转义再替换占位符，避免把已生成的链接标签再转义一遍 */
+      var t = esc(b.text || '').replace(/\[\[EMAIL\]\]/g, mailLink);
+      if (b.type === 'h2') return '<h2>' + esc(b.text) + '</h2>';
+      if (b.type === 'callout') return '<div class="callout">' + esc(b.text) + '</div>';
+      if (b.type === 'ul') return '<ul>' + (b.items || []).map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>';
+      return '<p>' + t + '</p>';
+    }).join('');
+    var faq = (pg.faq || []).length
+      ? '<div class="faq">' + pg.faq.map(function (q) {
+          return '<div class="faq-item"><h3>' + esc(q.q) + '</h3><p>' + esc(q.a) + '</p></div>';
+        }).join('') + '</div>'
+      : '';
+    $('#app').innerHTML =
+      '<header class="site-header" id="site-header"></header><main>' +
+        crumbs([{ label: 'Home', url: uHome() }, { label: pg.title }]) +
+        '<article class="article doc-page">' +
+          '<h1>' + esc(pg.title) + '</h1>' +
+          '<div class="article-body">' + html + faq + '</div>' +
+          '<p class="doc-foot">Questions about this page? <a href="' + uDoc('contact') + '">Contact us</a>.</p>' +
+        '</article></main><footer class="site-footer" id="site-footer"></footer>';
+    renderHeader(); renderFooter();
+  }
+
   /* ---------------- 启动 ---------------- */
   function loadJSON(url) {
     return fetch(url).then(function (r) {
@@ -566,13 +618,14 @@
     /* 预渲染页面：正文与页头页脚已在 HTML 里，只需挂交互 */
     if (PRERENDERED) { bindStatic(); return; }
     Promise.all([loadJSON(DATA.site), loadJSON(DATA.categories),
-      loadJSON(DATA.products), loadJSON(DATA.guides)]).then(function (res) {
+      loadJSON(DATA.products), loadJSON(DATA.guides), loadJSON(DATA.pages)]).then(function (res) {
       state.site = res[0]; state.categories = res[1];
-      state.products = res[2]; state.guides = res[3];
+      state.products = res[2]; state.guides = res[3]; state.pages = res[4] || {};
       var page = document.body.dataset.page || 'home';
       var routes = {
         home: renderHome, category: renderCategory, search: renderSearch,
-        product: renderProduct, guides: renderGuides, guide: renderGuide, about: renderAbout
+        product: renderProduct, guides: renderGuides, guide: renderGuide, about: renderAbout,
+        doc: renderDoc
       };
       (routes[page] || renderHome)();
     }).catch(function (err) {

@@ -1,298 +1,831 @@
 [
-  {
-    "id": "buying-from-huaqiangbei",
-    "title": "Buying Tech from Huaqiangbei: What the Pros Check",
-    "category": "gadgets",
-    "date": "2026-11-18",
-    "readTime": "8 min",
-    "image": "assets/images/p-gadgets.svg",
-    "excerpt": "Huaqiangbei in Shenzhen is the largest electronics market on earth. Here is how to shortlist reliable gear without getting burned.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "Why Huaqiangbei prices are so low"
-      },
-      {
-        "type": "p",
-        "text": "Huaqiangbei is not a shopping mall — it is where components, assemblies and finished goods change hands before they reach the wider market. It is a useful place to understand what goes into a product and which specs matter, so you can shortlist gear with confidence."
-      },
-      {
-        "type": "h2",
-        "text": "Check the chipset, not the brand name"
-      },
-      {
-        "type": "p",
-        "text": "Many budget devices use the same real chipsets as premium ones. Look for the chipset model in the spec sheet — a Bluetooth 5.3 earbud with a known chip and a 10mm driver will outperform a no-name claiming exaggerated numbers. Specs you can verify beat marketing words every time."
-      },
-      {
-        "type": "callout",
-        "text": "Rule of thumb: if a listing hides the chipset, driver size or battery capacity, treat the bold claims on the banner as decoration."
-      },
-      {
-        "type": "h2",
-        "text": "Check the listing, not just the headline"
-      },
-      {
-        "type": "p",
-        "text": "A headline claim tells you little on its own. Look for detailed customer reviews, recent feedback and clear spec information — those signal whether a product is well supported and worth considering."
-      },
-      {
-        "type": "h2",
-        "text": "Batteries and plugs are the two gotchas"
-      },
-      {
-        "type": "p",
-        "text": "Battery-containing items can face shipping restrictions depending on your country. And mains chargers come in US, EU and UK plug variants — always check which one you are getting. These are the two most common sources of returns, and both are avoidable with a 10-second spec check."
-      }
+ {
+  "id": "buying-from-huaqiangbei",
+  "title": "Buying Tech from Huaqiangbei: What the Pros Actually Check",
+  "category": "gadgets",
+  "date": "2026-11-19",
+  "readTime": "8 min",
+  "image": "assets/images/p-gadgets.svg",
+  "excerpt": "Huaqiangbei is where a lot of the world's small electronics get designed, assembled and traded. Here is what experienced buyers check before they commit, and why the cheap version is rarely the bargain it looks like.",
+  "body": [
+   {
+    "type": "p",
+    "text": "Huaqiangbei is a district in Shenzhen, not a single building. It covers the SEG electronics market, the Huaqiang Plaza component floors, and a surrounding grid of stalls selling everything from bare PCBs to finished consumer products. A large share of the small electronics sold worldwide under a hundred different brand names passes through it in some form."
+   },
+   {
+    "type": "p",
+    "text": "That matters to a buyer anywhere else because the listings you see on Amazon are often the same products, sold under whichever brand the seller registered. Knowing how the trade works tells you which claims to trust and which to treat as decoration."
+   },
+   {
+    "type": "h2",
+    "text": "1. The same product exists at four quality tiers"
+   },
+   {
+    "type": "p",
+    "text": "A single design is usually manufactured at several grades: the reference build, a cost-reduced version with a smaller battery or a cheaper cell, a version with the same shell but a different chipset, and a cosmetic clone. They look identical in photos. The difference appears in three places: the cell, the charging IC, and the connector."
+   },
+   {
+    "type": "p",
+    "text": "This is why two listings with the same photographs can behave completely differently in use. It is also why the specification sheet matters more than the styling. Capacity in mAh, wattage in W, and a named chipset are the three things a cost-reduction pass changes first."
+   },
+   {
+    "type": "callout",
+    "text": "Rule of thumb: if a listing will not state capacity, wattage or chipset as a number, the number is probably not flattering."
+   },
+   {
+    "type": "h2",
+    "text": "2. Ask what the cell is, not what the box says"
+   },
+   {
+    "type": "p",
+    "text": "In power banks and earbuds the battery is the most expensive component and the first to be substituted. A-grade cells from established manufacturers cost meaningfully more than unbranded equivalents, and the giveaway is honest cycle-life language. A listing that talks about 500 cycles is telling you something a listing that says long life is not."
+   },
+   {
+    "type": "p",
+    "text": "The same logic applies to chargers. A GaN charger with a named controller and proper isolation is a different object from a silicon brick in a small case. GaN is not marketing — it genuinely runs cooler and packs smaller — but it only helps if the rest of the design is competent."
+   },
+   {
+    "type": "h2",
+    "text": "3. Physical connectors are where cheap gear fails"
+   },
+   {
+    "type": "p",
+    "text": "Ports and cables fail before electronics do. A USB-C receptacle rated for a few thousand insertions is a different part from one rated for ten thousand, and you cannot see the difference. What you can see is strain relief: a moulded boot that flexes rather than a rigid plug that transmits every bend into the solder joint."
+   },
+   {
+    "type": "p",
+    "text": "On cables, look for an explicit wattage rating, and for e-marker support if you are pushing more than 60W. On devices, look for a port that sits flush and does not wobble. A wobbling port is a five-dollar repair that becomes a dead device."
+   },
+   {
+    "type": "h2",
+    "text": "4. Read the negative reviews for the same sentence"
+   },
+   {
+    "type": "p",
+    "text": "One bad review means nothing. The same complaint repeated by twelve buyers means everything. The complaints worth searching for are specific and mechanical: stopped charging after two months, left bud died, port came loose, app would not pair after an update."
+   },
+   {
+    "type": "p",
+    "text": "Ignore complaints about delivery speed and packaging. They are about the retailer, not the product, and they inflate the negative count without telling you anything about build quality."
+   },
+   {
+    "type": "h2",
+    "text": "5. What the market does not sell well"
+   },
+   {
+    "type": "p",
+    "text": "Two categories are consistently worse than their marketing: earbuds claiming active noise cancellation at very low prices, and power banks claiming both high capacity and pocket size. Physics does not negotiate. Real hybrid ANC needs microphones, processing and a sealed fit; a 20,000mAh pack needs cells that take up volume."
+   },
+   {
+    "type": "p",
+    "text": "Conversely, three categories are consistently better than expected: cables, GaN chargers and mechanical keyboards. They are mature, the components are commodity parts, and a competent small factory can build a genuinely good one."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Check the four numbers that get cheapened first: capacity, wattage, chipset, port rating.",
+     "Check whether the listing names a cell or cycle life, or avoids the subject entirely.",
+     "Check whether the same mechanical complaint appears across many reviews.",
+     "Skip ANC claims at the bottom of the price range, and high capacity in a tiny body."
     ]
-  },
-  {
-    "id": "best-tws-earbuds-under-25",
-    "title": "Best TWS Earbuds: What Specs Actually Matter",
-    "category": "tws-earbuds",
-    "date": "2026-11-17",
-    "readTime": "7 min",
-    "image": "assets/images/p-tws-earbuds.svg",
-    "excerpt": "Real ANC, decent calls and 30+ hour cases are now widely available. Here is what to look for and which specs actually matter.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "Bluetooth 5.3 is the new floor"
-      },
-      {
-        "type": "p",
-        "text": "Do not settle for Bluetooth 5.0 in 2026. Version 5.3 brings better power efficiency and more stable connections, which translates directly into longer case life and fewer dropouts. It is one of the most worthwhile upgrades you can make."
-      },
-      {
-        "type": "h2",
-        "text": "ANC: how much is real?"
-      },
-      {
-        "type": "p",
-        "text": "Hybrid ANC in the 30–45dB range genuinely quiets a commute or an office. Anything claiming 60dB+ at this price is marketing. Look for a transparency mode too — it is what you will use at a café or crossing a street."
-      },
-      {
-        "type": "callout",
-        "text": "For most people the sweet spot is hybrid ANC, a 30–40 hour case and USB-C. Beyond that, you are often paying for brand name rather than sound."
-      },
-      {
-        "type": "h2",
-        "text": "Calls need microphones, not luck"
-      },
-      {
-        "type": "p",
-        "text": "If you take calls, count the microphones. Four-mic models with call noise cancellation handle wind and street noise far better than single-mic buds. Check the game-mode latency too if you play mobile games — under 70ms feels responsive."
-      }
+   },
+   {
+    "type": "h2",
+    "text": "How this site uses all of that"
+   },
+   {
+    "type": "p",
+    "text": "We read the listing the way a buyer at the market would: find the numbers, check whether they are consistent with the physical object being described, and say plainly when a number is missing. Every product page here links to the live Amazon listing so you can verify the current specification, seller and price yourself before committing."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is everything from Huaqiangbei counterfeit?",
+    "a": "No. The district is a legitimate manufacturing and trading hub, and a great deal of ordinary consumer electronics is designed and assembled around it. The problem is not counterfeiting so much as grade substitution: the same design built to different cost targets."
+   },
+   {
+    "q": "Is it cheaper to buy direct from Shenzhen?",
+    "a": "Sometimes, but shipping, duty, returns and support usually eat the difference on a single unit. Buying the same product through a marketplace listing gives you a returns path that a direct order does not."
+   },
+   {
+    "q": "Do Shenzhen brand names mean anything?",
+    "a": "Some do. A few have built real engineering teams and consistent quality control. Many are a registered trademark applied to a generic design. The specification sheet is a better guide than the badge."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "tws-earbuds-specs-that-matter",
+  "title": "TWS Earbuds: Which Specs Actually Change How They Sound",
+  "category": "tws-earbuds",
+  "date": "2026-11-17",
+  "readTime": "7 min",
+  "image": "assets/images/p-tws-earbuds.svg",
+  "excerpt": "Driver size, Bluetooth version, ANC depth, codec support: most of the numbers on an earbud listing do not affect what you hear. Here is the short list that does, and the order to weigh it in.",
+  "body": [
+   {
+    "type": "p",
+    "text": "True wireless earbuds are the most over-specified product in consumer electronics. A typical listing throws out driver diameter, Bluetooth version, charging case capacity, ANC depth in decibels, microphone count and a codec list, most of which matters far less than the fit of the tip you end up using."
+   },
+   {
+    "type": "p",
+    "text": "This guide separates the specifications that change the experience from the ones that exist to fill a bullet list."
+   },
+   {
+    "type": "h2",
+    "text": "Fit beats every specification on the page"
+   },
+   {
+    "type": "p",
+    "text": "A sealed fit is worth more than any driver. It sets bass response, it sets isolation, and it sets whether the ANC has a chance of working. Two people using the same pair with different tip sizes will hear genuinely different products."
+   },
+   {
+    "type": "p",
+    "text": "So the first thing to check is not the driver, it is whether several tip sizes ship in the box and whether replacements are available in the size you need. A set with three sizes and a supply of spares will outperform a marginally better set with one size that does not fit you."
+   },
+   {
+    "type": "callout",
+    "text": "If a bud does not seal, ANC degrades and bass disappears. No specification on the box compensates for that."
+   },
+   {
+    "type": "h2",
+    "text": "Bluetooth version: 5.3 is the floor, not the headline"
+   },
+   {
+    "type": "p",
+    "text": "Do not buy Bluetooth 5.0 in 2026. Versions 5.2 and later bring better power efficiency and more stable links, which shows up as longer case life and fewer dropouts in a pocket. It is one of the few upgrades that reliably changes day-to-day behaviour."
+   },
+   {
+    "type": "p",
+    "text": "That said, the version number stops being interesting once you are on 5.3 or above. A 5.4 set is not meaningfully better than a 5.3 set. What matters more at that point is which codecs are supported."
+   },
+   {
+    "type": "h2",
+    "text": "Codecs: AAC is the baseline, LDAC is the upgrade"
+   },
+   {
+    "type": "p",
+    "text": "Almost everything supports SBC and AAC. AAC is fine on an iPhone and adequate on Android. LDAC carries a materially higher bitrate and is the one codec worth paying for if you listen to lossless sources on an Android phone. It is Android-only, so it is irrelevant on iOS."
+   },
+   {
+    "type": "p",
+    "text": "aptX variants sit in between and matter mostly for latency on Android. If a listing advertises Hi-Res Audio without naming a codec, treat it as decoration until you find the codec line."
+   },
+   {
+    "type": "h2",
+    "text": "ANC: depth in decibels is close to meaningless"
+   },
+   {
+    "type": "p",
+    "text": "Hybrid ANC in the 30 to 45dB range genuinely quiets a commute or an open office. Listings claiming 60dB or more at this price are describing a laboratory figure under conditions you will never reproduce, or simply making it up. The practical test is whether the set has both feedforward and feedback microphones, which is what hybrid means, and whether a transparency mode is included."
+   },
+   {
+    "type": "p",
+    "text": "Transparency mode matters more than people expect. It is what you will actually use at a counter, on a platform, or when someone speaks to you, and a poor implementation is worse than none because it amplifies the room."
+   },
+   {
+    "type": "h2",
+    "text": "Microphones: count them, and count again"
+   },
+   {
+    "type": "p",
+    "text": "If you take calls, microphone count is the specification that decides whether you sound close or distant. Four-mic designs with call-side noise reduction handle wind and street noise far better than single-mic buds. Two microphones is the minimum for anything you plan to use outdoors."
+   },
+   {
+    "type": "p",
+    "text": "ENC refers to environmental noise cancellation on the outgoing call, not to what you hear. It is a separate feature from ANC, and it is the one that matters on a call."
+   },
+   {
+    "type": "h2",
+    "text": "Playtime: read the total, then discount it"
+   },
+   {
+    "type": "p",
+    "text": "Advertised playtime is measured at moderate volume with ANC off. Real use runs shorter, and ANC on typically costs a fifth of the figure. A listing that quotes total playtime including the case is quoting the number that matters least. What you want is the single-charge figure."
+   },
+   {
+    "type": "h2",
+    "text": "What we would skip"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Driver diameter as a headline claim: an 11mm driver tells you almost nothing without the tuning.",
+     "ANC depth figures above 50dB at a low price, which are physically implausible.",
+     "Gaming mode latency claims on a set that is not marketed for gaming.",
+     "Colour-matched cases and celebrity endorsements, which add cost without adding sound."
     ]
-  },
-  {
-    "id": "power-bank-buying-guide",
-    "title": "How to Choose a Power Bank: Capacity, Wattage, Ports",
-    "category": "power-banks",
-    "date": "2026-11-16",
-    "readTime": "6 min",
-    "image": "assets/images/p-power-banks.svg",
-    "excerpt": "Capacity, wattage and ports explained in plain language — plus why a 65W bank can charge your laptop.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "Capacity: match it to your device"
-      },
-      {
-        "type": "p",
-        "text": "A 10,000mAh bank adds roughly two phone charges; 20,000mAh gives about four. Go larger only if you are charging a laptop or travelling off-grid — capacity adds weight, and airlines cap carried batteries at 100Wh (about 27,000mAh at 3.7V)."
-      },
-      {
-        "type": "h2",
-        "text": "Wattage is what changed everything"
-      },
-      {
-        "type": "p",
-        "text": "A 22.5W bank is fine for phones. If you want to charge a USB-C laptop, look for 65W or 100W Power Delivery. GaN models pack that wattage into a surprisingly small body — that is the upgrade worth considering."
-      },
-      {
-        "type": "callout",
-        "text": "Built-in cables are underrated: one fewer thing to forget, and they keep the whole kit in a single pocket."
-      },
-      {
-        "type": "h2",
-        "text": "Ports and pass-through"
-      },
-      {
-        "type": "p",
-        "text": "Two outputs let you charge a phone and earbuds together. Pass-through charging (charging the bank and a device at once) is handy but slow — treat it as convenience, not a feature to pay extra for."
-      }
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are expensive earbuds actually better?",
+    "a": "Above a certain point you are paying for tuning, fit and support rather than components. The jump from very cheap to mid-range is real; the jump from mid-range to flagship is mostly refinement."
+   },
+   {
+    "q": "Does ANC work without a good seal?",
+    "a": "Poorly. ANC cancels what reaches the microphone, and a leaking tip lets in sound the system never sees. Fit first, ANC second."
+   },
+   {
+    "q": "Is LDAC worth it on an iPhone?",
+    "a": "No. iOS does not support LDAC, so a set advertising it will fall back to AAC on an iPhone. It is an Android-only benefit."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "power-bank-buying-guide",
+  "title": "How to Choose a Power Bank: Capacity, Wattage, Ports",
+  "category": "power-banks",
+  "date": "2026-11-16",
+  "readTime": "7 min",
+  "image": "assets/images/p-power-banks.svg",
+  "excerpt": "Printed capacity is not what reaches your phone, and wattage matters more than mAh once you charge anything bigger than a phone. A short guide to the three numbers that decide whether a power bank is useful.",
+  "body": [
+   {
+    "type": "p",
+    "text": "Power bank listings lead with capacity because it is the biggest number on the box. It is also the number most often misunderstood. A 20,000mAh pack does not deliver 20,000mAh to your phone, and a pack that cannot deliver enough wattage will not fast-charge anything regardless of how much charge it holds."
+   },
+   {
+    "type": "h2",
+    "text": "Capacity: expect roughly two-thirds"
+   },
+   {
+    "type": "p",
+    "text": "Cells are rated at their nominal voltage, typically 3.7V. USB output runs at 5V and above. Converting between them loses energy as heat, and a good pack converts at around 85 to 90%, with further loss in the phone's own charging circuit."
+   },
+   {
+    "type": "p",
+    "text": "In practice, plan on 60 to 70% of the printed capacity reaching a device. A 10,000mAh pack gives roughly one solid phone charge and a bit. A 20,000mAh pack gives three or four, not six."
+   },
+   {
+    "type": "callout",
+    "text": "Quick maths: usable watt-hours is roughly printed mAh x 3.7 / 1000 x 0.65. A 20,000mAh pack is about 48Wh usable."
+   },
+   {
+    "type": "h2",
+    "text": "Wattage: the number that decides if it is fast"
+   },
+   {
+    "type": "p",
+    "text": "Output wattage determines charge speed. 18 to 20W will fast-charge most phones. 30W covers phones that support it and tops up tablets. 45W and above is where laptops become realistic, and 65 to 100W is genuinely useful for a notebook."
+   },
+   {
+    "type": "p",
+    "text": "Two things follow. First, a high-capacity pack with low output is a slow charger requiring patience. Second, the cable and the phone both have to support the profile: a 100W pack with a basic cable charges at basic-cable speed."
+   },
+   {
+    "type": "h2",
+    "text": "Ports: fewer, better"
+   },
+   {
+    "type": "p",
+    "text": "Two USB-C ports with PD on both is more useful than three ports where only one is fast. Check whether the ports share output, because on many multi-port packs plugging in a second device drops the first to a trickle."
+   },
+   {
+    "type": "p",
+    "text": "A built-in cable is convenient and removes a failure point from your bag, but it is also the part that breaks first and cannot be replaced. Retractable designs trade the same convenience for a mechanism that wears out."
+   },
+   {
+    "type": "h2",
+    "text": "Airline rules, briefly"
+   },
+   {
+    "type": "p",
+    "text": "Carry-on lithium limits are set in watt-hours, not mAh. The common thresholds are 100Wh without approval and up to 160Wh with airline approval. A 20,000mAh pack is about 74Wh and clears the first limit comfortably; a 26,800mAh pack sits right on the line. Packs travel in the cabin, not in checked baggage."
+   },
+   {
+    "type": "h2",
+    "text": "What actually breaks"
+   },
+   {
+    "type": "p",
+    "text": "Cells degrade. After a few hundred full cycles a pack holds noticeably less, and the printed capacity becomes a historical claim. This is normal, and it is why a pack is a consumable rather than a permanent purchase."
+   },
+   {
+    "type": "p",
+    "text": "The other failure is the port. A loose USB-C receptacle is the most common hardware fault, and it usually comes from plugging in at an angle. Strain relief on the cable matters as much as the port itself."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Match wattage to the device rather than to the marketing: 20W for a phone, 45W or more for a laptop.",
+     "Treat printed capacity as roughly 1.5 times the real charge count.",
+     "Prefer two fast USB-C ports over three mixed ports.",
+     "Check the watt-hour figure against your airline before a long trip."
     ]
-  },
-  {
-    "id": "gan-chargers-explained",
-    "title": "GaN Chargers Explained: Smaller, Cooler, Faster",
-    "category": "chargers",
-    "date": "2026-11-15",
-    "readTime": "5 min",
-    "image": "assets/images/p-chargers.svg",
-    "excerpt": "Why the tiny charger in your pocket can now deliver 65W — and how to pick the right wattage.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "What GaN actually is"
-      },
-      {
-        "type": "p",
-        "text": "Gallium nitride is a semiconductor that handles higher voltages and temperatures than traditional silicon. In practice that means a charger can be half the size and run cooler at the same power. It is a real materials improvement, not a marketing term."
-      },
-      {
-        "type": "h2",
-        "text": "How much wattage do you need?"
-      },
-      {
-        "type": "p",
-        "text": "20W covers a phone. 45W is comfortable for a phone plus earbuds or a small tablet. 65W and up will run most ultrabooks. Buy for the most demanding device you own, then use one charger for everything."
-      },
-      {
-        "type": "callout",
-        "text": "Check the plug standard before ordering — the same model ships with US, EU or UK prongs, and the wrong one needs an adapter."
-      }
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I take a 20,000mAh power bank on a plane?",
+    "a": "Yes, in carry-on. 20,000mAh is roughly 74Wh, which is under the 100Wh limit most airlines apply without approval. It cannot go in checked baggage."
+   },
+   {
+    "q": "Why does my 10,000mAh pack only give one charge?",
+    "a": "Conversion loss. Roughly a third of the cell capacity is lost turning 3.7V into USB voltage and then into the phone battery. One solid charge is the honest expectation."
+   },
+   {
+    "q": "Does fast charging damage the phone battery?",
+    "a": "Not by itself. Heat is what ages lithium cells, and fast charging produces more of it. A well-designed pack and phone manage this; charging on a duvet does not."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "gan-chargers-explained",
+  "title": "GaN Chargers Explained: Smaller, Cooler, and When It Does Not Matter",
+  "category": "chargers",
+  "date": "2026-11-15",
+  "readTime": "6 min",
+  "image": "assets/images/p-chargers.svg",
+  "excerpt": "Gallium nitride lets a charger shrink without melting. That is genuinely useful, but it is not the reason your phone charges slowly. Here is what GaN does, and the two things that decide actual speed.",
+  "body": [
+   {
+    "type": "p",
+    "text": "GaN stands for gallium nitride, the semiconductor material that replaced silicon in the switching stage of a certain class of chargers. It switches at higher frequency with lower losses, which means the transformer and the heatsink can both be smaller for the same output. That is the whole benefit, and it is a real one: a 65W GaN brick is genuinely pocketable in a way a 65W silicon brick never was."
+   },
+   {
+    "type": "h2",
+    "text": "What GaN does not do"
+   },
+   {
+    "type": "p",
+    "text": "GaN does not make charging faster. Speed is negotiated between the charger, the cable and the device. A GaN charger that only speaks a basic 5V profile charges exactly as slowly as a cheap silicon one. It is just smaller while doing it."
+   },
+   {
+    "type": "p",
+    "text": "So GaN on a listing tells you about size and heat, not about speed. The speed specification is the wattage plus the protocol: USB Power Delivery, or Quick Charge on older Android devices."
+   },
+   {
+    "type": "callout",
+    "text": "Size and heat are decided by GaN. Speed is decided by wattage, protocol and cable. Do not let one stand in for the other."
+   },
+   {
+    "type": "h2",
+    "text": "Pick wattage by device, not by ambition"
+   },
+   {
+    "type": "p",
+    "text": "A phone tops out somewhere between 20W and 45W depending on the model. A tablet usually wants 30W. A thin laptop wants 45 to 65W, and a performance laptop wants 90 to 100W. Buying above what the device accepts gains nothing: the device draws what it needs, and the extra headroom only helps if you also charge something bigger."
+   },
+   {
+    "type": "p",
+    "text": "The exception is a multi-port brick. Total output is shared, so a 65W three-port charger might allocate 45W to a laptop and 20W split across two phones. That is usually the right trade for travel, where one brick beats three."
+   },
+   {
+    "type": "h2",
+    "text": "The cable is half the charger"
+   },
+   {
+    "type": "p",
+    "text": "This is the single most common reason a fast charger disappoints. Above 60W, USB-C cables must be electronically marked to negotiate the higher profile, and a basic cable will hold the charger at a lower output. Above 100W the cable also needs to carry 5A, which means a thicker conductor."
+   },
+   {
+    "type": "p",
+    "text": "If you buy a 100W brick, buy a 100W-rated cable. If you cannot find a wattage rating on the cable, it is not rated."
+   },
+   {
+    "type": "h2",
+    "text": "Heat is the thing to actually watch"
+   },
+   {
+    "type": "p",
+    "text": "Any charger gets warm. A charger that becomes uncomfortable to hold, or that throttles a laptop after twenty minutes, is telling you something. GaN reduces heat generation at the switching stage, but a compact high-wattage brick still concentrates the remaining heat in a small volume."
+   },
+   {
+    "type": "p",
+    "text": "Practical rule: do not charge a 100W laptop from a brick sitting on a bed or inside a bag. Airflow around the charger matters more than the material inside it."
+   },
+   {
+    "type": "h2",
+    "text": "When GaN genuinely does not matter"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "A 20W single-port charger for a phone, where the silicon version is small enough already.",
+     "A charger that never leaves a desk, where size and heat are irrelevant.",
+     "Any device that only accepts a basic 5V profile, where extra headroom buys nothing.",
+     "Budget builds where the GaN claim replaced the money that should have gone into isolation and safety."
     ]
-  },
-  {
-    "id": "smart-watch-value-guide",
-    "title": "Budget Smart Watches: What You Actually Get",
-    "category": "smart-watches",
-    "date": "2026-11-14",
-    "readTime": "7 min",
-    "image": "assets/images/p-smart-watches.svg",
-    "excerpt": "AMOLED screens, SpO2, 100+ sport modes — a realistic look at budget watches and where they fall short.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "The screen is the biggest visible win"
-      },
-      {
-        "type": "p",
-        "text": "Budget AMOLED panels are genuinely bright and sharp, with always-on display and custom watch faces. This is the spec that makes an affordable watch feel premium, and it is the first thing you notice every day."
-      },
-      {
-        "type": "h2",
-        "text": "Health sensors: useful, not medical"
-      },
-      {
-        "type": "p",
-        "text": "Heart rate, SpO2 and sleep tracking are fine for trends and motivation. They are not diagnostic tools, and claims of blood pressure or ECG at this price should be treated sceptically. Use them to notice patterns, not to make health decisions."
-      },
-      {
-        "type": "callout",
-        "text": "If you want GPS for runs, make sure it says built-in GPS. Phones-connected 'GPS' just borrows your phone's location and drains the battery."
-      },
-      {
-        "type": "h2",
-        "text": "Battery and water resistance"
-      },
-      {
-        "type": "p",
-        "text": "Five to ten days is realistic. For swimming, look for 5ATM or at least IP68. And check the band — a comfortable strap matters more than one extra sport mode."
-      }
+   },
+   {
+    "type": "p",
+    "text": "Where it does matter: travel, multi-port bricks, and anything above 65W. That is where the size and thermal difference stops being cosmetic."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a GaN charger safe?",
+    "a": "Yes, from a competent manufacturer. GaN is a well-understood material, and the safety of a charger depends on its isolation, creepage distance and certification, not on the semiconductor."
+   },
+   {
+    "q": "Can a 100W charger damage my phone?",
+    "a": "No. Devices draw what their charging controller asks for. A higher-wattage charger supplies less when the phone negotiates a lower profile."
+   },
+   {
+    "q": "Why does my laptop charge slowly from a 65W brick?",
+    "a": "Either the cable is not e-marked, or the laptop is drawing more than 65W under load and running from the battery at the same time. Check the cable rating first."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "smart-watch-value-guide",
+  "title": "Budget Smart Watches: What You Actually Get for the Money",
+  "category": "smart-watches",
+  "date": "2026-11-14",
+  "readTime": "6 min",
+  "image": "assets/images/p-smart-watches.svg",
+  "excerpt": "Under a certain price a smart watch is a notification relay with a step counter. That can be exactly what you want, as long as you know which features are real and which are a menu entry that does nothing.",
+  "body": [
+   {
+    "type": "p",
+    "text": "A budget smart watch is not a cheap version of a flagship. It is a different product that happens to look similar. Knowing which capabilities survive at a lower price tells you whether it will do the job you have in mind."
+   },
+   {
+    "type": "h2",
+    "text": "What survives the price cut"
+   },
+   {
+    "type": "p",
+    "text": "Notifications, step counting, heart rate at rest, sleep duration, timers, alarms and a multi-day battery. These are cheap to implement and they cover most of what people actually use a watch for. A well-executed budget watch does these competently."
+   },
+   {
+    "type": "p",
+    "text": "The screen often survives too. AMOLED panels have become inexpensive, so a 1.8-inch display at a low price is realistic, and it is the single biggest factor in whether the watch feels cheap or not."
+   },
+   {
+    "type": "h2",
+    "text": "What quietly disappears"
+   },
+   {
+    "type": "p",
+    "text": "GPS is the first casualty. Without it, a run is tracked by the phone and relayed, which means you must carry the phone and the distance is only as good as its signal. If outdoor training matters, GPS is the one feature to pay for."
+   },
+   {
+    "type": "p",
+    "text": "The second is app depth. Budget watches run a vendor app that syncs steps and notifications and little else. Third-party apps are effectively absent, so anything you plan to rely on needs checking before purchase."
+   },
+   {
+    "type": "p",
+    "text": "The third is sensor quality. Optical heart rate on a cheap watch is directional at best during exercise, and SpO2 readings on a wrist are closer to a novelty than a measurement. Treat trends as trends."
+   },
+   {
+    "type": "callout",
+    "text": "Ask one question before buying: will I wear this overnight? If the answer is no, sleep tracking is a feature you are paying for and not using."
+   },
+   {
+    "type": "h2",
+    "text": "Battery life is a design choice, not a spec"
+   },
+   {
+    "type": "p",
+    "text": "A week of battery usually means a lower-resolution panel, fewer sensors running continuously, or a smaller feature set. Two weeks usually means it is closer to a fitness band with a watch screen. None of these are bad. They are trade-offs, and the honest listings say which one they made."
+   },
+   {
+    "type": "p",
+    "text": "What to avoid is the claim of flagship features and a month of battery in the same product. Those two things do not coexist."
+   },
+   {
+    "type": "h2",
+    "text": "Compatibility is where people get caught"
+   },
+   {
+    "type": "p",
+    "text": "Some watches pair fully with iOS and Android; many pair fully with one and partially with the other. Calling, replying to messages and installing watch faces are the functions most often lost on the wrong phone. Check the compatibility line on the listing against the phone in your pocket, not against the phone in the photos."
+   },
+   {
+    "type": "h2",
+    "text": "The shortlist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Buy for: notifications, steps, sleep, battery life, screen quality.",
+     "Pay extra for: GPS, contactless payment, and a strap standard you can replace.",
+     "Do not expect: reliable exercise heart rate, third-party apps, or clinical SpO2.",
+     "Check first: iOS or Android compatibility for calls and message replies."
     ]
-  },
-  {
-    "id": "mechanical-keyboard-first",
-    "title": "Your First Mechanical Keyboard: A Plain-English Guide",
-    "category": "keyboards",
-    "date": "2026-11-13",
-    "readTime": "6 min",
-    "image": "assets/images/p-keyboards.svg",
-    "excerpt": "Switch types, layouts and hot-swap explained — so your first board is the right one.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "Pick a layout first"
-      },
-      {
-        "type": "p",
-        "text": "60% is compact and travel-friendly but drops the arrow and function row. 75% keeps the essentials in a small footprint and is the best all-round starting point. Full-size with a numpad still wins for spreadsheets."
-      },
-      {
-        "type": "h2",
-        "text": "Switches: linear, tactile, clicky"
-      },
-      {
-        "type": "p",
-        "text": "Linear switches are smooth and quiet-ish — good for gaming and shared spaces. Tactile give a bump you can feel — great for typing. Clicky add an audible click — satisfying but not office-friendly."
-      },
-      {
-        "type": "callout",
-        "text": "Get a hot-swap board. It lets you change switches later without soldering, so your first keyboard can grow with your taste."
-      },
-      {
-        "type": "h2",
-        "text": "Connectivity and keycaps"
-      },
-      {
-        "type": "p",
-        "text": "Tri-mode (Bluetooth + 2.4G + USB-C) covers desk and travel. PBT keycaps resist shine far better than ABS. Those two details improve long-term satisfaction more than RGB lighting does."
-      }
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do budget smart watches need a subscription?",
+    "a": "Most do not. A few, mainly in the fitness band space, put detailed metrics behind one. Check before buying, because a subscription changes the real cost."
+   },
+   {
+    "q": "Can a cheap watch track sleep accurately?",
+    "a": "It can track time in bed and rough sleep stages. Accuracy against a sleep study is limited on any wrist device, and more limited at lower prices. Trends are useful; single nights are not."
+   },
+   {
+    "q": "Are budget watches waterproof?",
+    "a": "Only if the listing states a rating. Without an IP or ATM figure, assume splash resistance at most and take it off before swimming."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "mechanical-keyboard-first",
+  "title": "Your First Mechanical Keyboard: A Plain-English Guide",
+  "category": "keyboards",
+  "date": "2026-11-13",
+  "readTime": "7 min",
+  "image": "assets/images/p-keyboards.svg",
+  "excerpt": "Switch type, layout, mount and keycaps: four decisions decide whether a mechanical keyboard feels like an upgrade or a regret. Here is what each one actually changes.",
+  "body": [
+   {
+    "type": "p",
+    "text": "A mechanical keyboard is not automatically better than the one in your laptop. It is better if the switch suits your typing, the layout suits your work, and the case does not flex like a biscuit tin. Those are the four things worth deciding deliberately."
+   },
+   {
+    "type": "h2",
+    "text": "1. Switch type: linear, tactile or clicky"
+   },
+   {
+    "type": "p",
+    "text": "Linear switches travel smoothly with no bump. They are the safe default for gaming and for anyone who types fast, because there is nothing to synchronise with. Tactile switches have a bump at the actuation point, which many typists find reduces accidental keystrokes. Clicky switches add an audible click on top of the bump."
+   },
+   {
+    "type": "p",
+    "text": "Clicky switches are wonderful alone and unbearable to everyone else in the room. If you share a space, do not buy them. If you do not know which you prefer, linear is the lower-risk first purchase."
+   },
+   {
+    "type": "h2",
+    "text": "2. Layout: percent means how much you give up"
+   },
+   {
+    "type": "p",
+    "text": "100% is a full board with a numpad. TKL drops the numpad. 75% keeps the function row and arrow cluster in a compact frame, and is the sweet spot for most people. 65% drops the function row to a layer. 60% drops the arrows too. 40% is a specialist tool."
+   },
+   {
+    "type": "p",
+    "text": "Every step down saves desk space and costs you a reachable key. If you use arrow keys daily, do not go below 65%. If you type numbers all day, TKL or 96% is the practical floor."
+   },
+   {
+    "type": "callout",
+    "text": "The layout decides how much you have to relearn. The switch decides how much you enjoy typing. Most buyers overthink the switch and underthink the layout."
+   },
+   {
+    "type": "h2",
+    "text": "3. Hot-swap and mount: what makes it feel expensive"
+   },
+   {
+    "type": "p",
+    "text": "Hot-swap sockets let you pull a switch and push in a different one without a soldering iron. It is the single most useful feature on a first board, because it turns switch preference from a purchase decision into a cheap experiment."
+   },
+   {
+    "type": "p",
+    "text": "Mount style is the other half. A tray mount transmits every keystroke straight into a rigid case, which is why cheap boards sound hollow and ring. A gasket mount floats the plate on soft material, which absorbs the impact and produces the deeper, softer sound people call creamy."
+   },
+   {
+    "type": "h2",
+    "text": "4. Keycaps: material matters more than colour"
+   },
+   {
+    "type": "p",
+    "text": "ABS keycaps are smooth and develop a visible shine on the most-used keys within months. PBT is textured, more resistant to shine, and generally thicker. If a listing does not name the material, assume ABS."
+   },
+   {
+    "type": "p",
+    "text": "Legends matter too. Dye-sublimated legends are fused into the plastic and do not wear off; pad-printed legends sit on the surface and eventually do. For a board you intend to keep, dye-sub PBT is the combination worth paying for."
+   },
+   {
+    "type": "h2",
+    "text": "What to skip on a first board"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Clicky switches in any shared space.",
+     "Layouts below 65% if you have never used one.",
+     "Boards without hot-swap if you are unsure about switches.",
+     "Heavy RGB premiums, because you will set it once and leave it."
     ]
-  },
-  {
-    "id": "phone-accessories-that-matter",
-    "title": "Phone Accessories Worth Buying",
-    "category": "phone-cases",
-    "date": "2026-11-12",
-    "readTime": "5 min",
-    "image": "assets/images/p-phone-cases.svg",
-    "excerpt": "Cases, screen protectors and cables are consumables — here is where a careful shortlist really pays.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "Why these are the best value buys"
-      },
-      {
-        "type": "p",
-        "text": "Phone accessories are the classic feature-per-dollar win. A magnetic case or a 9H tempered-glass protector does the same job across brands — the difference is mostly branding. This is where a careful shortlist pays off."
-      },
-      {
-        "type": "h2",
-        "text": "MagSafe is worth it"
-      },
-      {
-        "type": "p",
-        "text": "A magnetic case plus a magnetic power bank turns charging into a snap-on action with no cable fiddling. Make sure the case explicitly supports MagSafe and has a strong enough magnet to hold the accessory."
-      },
-      {
-        "type": "callout",
-        "text": "Screen protectors are consumables — a multi-pack means you can replace them whenever they scratch, instead of looking after a single sheet."
-      }
+   },
+   {
+    "type": "p",
+    "text": "Spend the difference on hot-swap, a gasket mount and PBT keycaps instead. Those three things are what a first board should get right, because everything else can be changed later."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a mechanical keyboard better for typing?",
+    "a": "It gives a defined actuation point and longer travel, which many people find more precise. Whether it is better for you depends on switch weight and keycap profile, not on the mechanism alone."
+   },
+   {
+    "q": "What is hot-swap and why does it matter?",
+    "a": "It means switches plug into sockets rather than being soldered. You can change the feel of the board for the price of a set of switches instead of buying a new keyboard."
+   },
+   {
+    "q": "Do I need a wrist rest?",
+    "a": "Only if the board is tall. Mechanical boards sit higher than laptop keyboards, and a rest keeps your wrists neutral rather than bent upward."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "phone-accessories-that-matter",
+  "title": "Phone Accessories Worth Buying (and the Ones That Are Not)",
+  "category": "phone-cases",
+  "date": "2026-11-12",
+  "readTime": "6 min",
+  "image": "assets/images/p-phone-cases.svg",
+  "excerpt": "Most phone accessories exist to be bought, not to be used. These four earn their place, these five are usually waste, and here is how to tell which is which before you order.",
+  "body": [
+   {
+    "type": "p",
+    "text": "The accessory market is optimised for impulse purchase. A case costs a fraction of the phone it protects, so the decision feels trivial, which is exactly why people accumulate six of them and use one."
+   },
+   {
+    "type": "h2",
+    "text": "Worth it: a case that actually protects"
+   },
+   {
+    "type": "p",
+    "text": "The phone's most expensive component is the display, and the most common damage is a corner drop. A case earns its price by having reinforced corners and a raised lip around both the screen and the camera, not by having a pattern on the back."
+   },
+   {
+    "type": "p",
+    "text": "Thickness is a poor proxy for protection. A 2mm case with a rigid bumper and an air gap protects better than a 4mm slab of soft silicone, because the gap is what decelerates the phone instead of transmitting the impact straight through."
+   },
+   {
+    "type": "h2",
+    "text": "Worth it: a screen protector you install properly"
+   },
+   {
+    "type": "p",
+    "text": "Tempered glass takes the impact instead of the display and is replaceable for a few dollars. The failure mode is never the glass. It is the installation: dust trapped under the protector leaves bubbles that cannot be removed without lifting it."
+   },
+   {
+    "type": "p",
+    "text": "Installation frames and dust-removal stickers genuinely improve the outcome. If a protector kit includes them, that is worth more than slightly harder glass."
+   },
+   {
+    "type": "callout",
+    "text": "A cheap protector installed well beats an expensive one installed in a steamy bathroom."
+   },
+   {
+    "type": "h2",
+    "text": "Worth it: a charger that matches the phone"
+   },
+   {
+    "type": "p",
+    "text": "The charger in the box is often the slowest part of the setup. Matching the phone's maximum charging wattage with a PD charger and a rated cable is the cheapest meaningful upgrade you can make, and it is the one people most often skip because the old charger still works."
+   },
+   {
+    "type": "p",
+    "text": "One good multi-port brick also removes three others from your bag. That is a genuine improvement in daily friction, not just a spec bump."
+   },
+   {
+    "type": "h2",
+    "text": "Worth it: a mount if you use the phone hands-free"
+   },
+   {
+    "type": "p",
+    "text": "A magnetic mount in a car and a stand on a desk solve the same problem: the phone is in the wrong place. Both are cheap, both are used daily, and both are more useful than most of what passes for a phone accessory."
+   },
+   {
+    "type": "h2",
+    "text": "Usually waste"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Thin-film lens protectors, which scratch faster than the lens glass and soften photos.",
+     "Case-mounted card wallets holding more than two cards, where the stack prevents the case closing flat.",
+     "Grips and rings on a phone you also use with a magnetic charger.",
+     "Privacy screen filters of unknown quality, most of which simply dim the display.",
+     "Cheap wireless pads without a magnet: slow, hot, and fussy about placement."
     ]
-  },
-  {
-    "id": "smart-home-starter",
-    "title": "A Smart-Home Starter Kit That Actually Works",
-    "category": "smart-home",
-    "date": "2026-11-11",
-    "readTime": "6 min",
-    "image": "assets/images/p-smart-home.svg",
-    "excerpt": "Start with three affordable devices and avoid the app-compatibility trap.",
-    "body": [
-      {
-        "type": "h2",
-        "text": "The three-device starter"
-      },
-      {
-        "type": "p",
-        "text": "A smart plug with energy monitoring, an RGB LED strip and a motion-sensor night light cover most of what people actually want: remote control, ambience and hands-free lighting. All three are easy to find and simple to set up."
-      },
-      {
-        "type": "h2",
-        "text": "The compatibility trap"
-      },
-      {
-        "type": "p",
-        "text": "The most common failure is a gadget whose app does not support your region or your voice assistant. Stick to devices that say Tuya / Smart Life, Alexa and Google Home explicitly, and check 2.4GHz WiFi support — many budget devices do not join 5GHz networks."
-      },
-      {
-        "type": "callout",
-        "text": "A gadget is only a good buy if it works in your home. Verify the app and WiFi band before you order."
-      }
+   },
+   {
+    "type": "h2",
+    "text": "How to judge before ordering"
+   },
+   {
+    "type": "p",
+    "text": "Ask what problem the accessory solves on a normal Tuesday. If the answer is that it looks nice, that is a legitimate reason, but it is a different budget line from protection and it should not displace a case that fits."
+   },
+   {
+    "type": "p",
+    "text": "Then check the mechanical detail: does the case say which phone generation it fits, does the protector say how it installs, does the charger state wattage and protocol. An accessory that will not state these things is usually not worth the shipping."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a case make wireless charging slower?",
+    "a": "It can. Thick cases increase the distance between coils, which reduces efficiency and generates more heat. Cases marketed as MagSafe-compatible are thin enough by design."
+   },
+   {
+    "q": "Are expensive screen protectors better?",
+    "a": "Marginally, in hardness and coating. Installation quality matters more than the glass, so buy a kit with a frame and take your time."
+   },
+   {
+    "q": "Do I need a lens protector?",
+    "a": "Only if the camera bump is exposed. A case with a raised lip around the camera does the same job without adding a layer of plastic over the optics."
+   }
+  ],
+  "modified": "2026-12-10"
+ },
+ {
+  "id": "smart-home-starter",
+  "title": "A Smart-Home Starter Kit That Actually Works",
+  "category": "smart-home",
+  "date": "2026-11-11",
+  "readTime": "6 min",
+  "image": "assets/images/p-smart-home.svg",
+  "excerpt": "Most smart-home purchases are abandoned within a month because they solve a problem nobody had. Start with three devices that remove real friction, and avoid the two that generate it.",
+  "body": [
+   {
+    "type": "p",
+    "text": "The failure mode of home automation is buying eleven devices and using two. The successful pattern is the opposite: start with the three things you do every day that are mildly annoying, automate those, and stop."
+   },
+   {
+    "type": "h2",
+    "text": "Start here: lighting on a schedule"
+   },
+   {
+    "type": "p",
+    "text": "A smart plug on a lamp, or a smart bulb in the socket you actually use, gives you the one automation people keep using: lights that come on before you get home and go off when you forget. It costs very little and it removes a decision from every evening."
+   },
+   {
+    "type": "p",
+    "text": "Prefer a plug over a bulb if the lamp has a physical switch you like. Prefer a bulb if you want dimming and colour temperature without fitting a dimmer circuit."
+   },
+   {
+    "type": "h2",
+    "text": "Then: a motion sensor where you walk with your hands full"
+   },
+   {
+    "type": "p",
+    "text": "Hallways, utility rooms and stairwells are where a motion sensor earns its place. It is the cheapest automation that feels like the house is paying attention, and it needs no wiring if you buy a battery model."
+   },
+   {
+    "type": "p",
+    "text": "Set the timeout short and the sensitivity moderate. A sensor that stays on for five minutes after you leave is more irritating than a light switch."
+   },
+   {
+    "type": "h2",
+    "text": "Then: one camera, at the door"
+   },
+   {
+    "type": "p",
+    "text": "A doorbell camera or a single outdoor camera answers the two questions people actually have: who is at the door, and did the parcel arrive. That is the honest use case. Whole-house camera coverage is a different project with different costs."
+   },
+   {
+    "type": "p",
+    "text": "Budget for storage. Live view is usually free; recorded clips usually are not, and the subscription is the real price of the device."
+   },
+   {
+    "type": "callout",
+    "text": "Three devices, one app, one routine. If your first purchase needs a hub, a bridge and a second app, you have started too large."
+   },
+   {
+    "type": "h2",
+    "text": "Two things to avoid at the start"
+   },
+   {
+    "type": "p",
+    "text": "First, motorised curtains. They are the automation people admire most and maintain least, because rail compatibility and battery life both turn out to be worse than advertised."
+   },
+   {
+    "type": "p",
+    "text": "Second, anything that requires replacing a wall switch yourself. Mains wiring is not a starter project, and in most places it is not legal to do without a qualified electrician."
+   },
+   {
+    "type": "h2",
+    "text": "The practical constraints nobody mentions"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Most budget devices only join 2.4GHz Wi-Fi. If your router publishes one merged network name, that is the usual cause of a failed pairing.",
+     "Cloud dependence means an internet outage takes the automation with it. Local control is worth paying for on anything important.",
+     "Vendor apps are the weakest part of the category. Two brands means two apps, and nobody opens two apps.",
+     "Keep the physical switch working. Automation should add a layer, never remove the fallback."
     ]
-  }
+   },
+   {
+    "type": "p",
+    "text": "Do those four things and a small setup stays useful for years. Ignore them and you end up with a drawer of devices that needed an app you have since deleted."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need a hub?",
+    "a": "Usually not. Most budget smart plugs, bulbs and cameras connect directly over Wi-Fi. A hub helps when you want local control or devices from several brands to work together reliably."
+   },
+   {
+    "q": "Why will my smart device not connect?",
+    "a": "The most common cause is a 2.4GHz-only radio trying to join a 5GHz or merged network. Temporarily separating the bands during setup solves most cases."
+   },
+   {
+    "q": "Is smart home gear a privacy risk?",
+    "a": "It can be. Cameras and always-listening speakers are the ones to think about. Check where footage and recordings are stored, and prefer devices with a physical microphone or shutter switch."
+   }
+  ],
+  "modified": "2026-12-10"
+ }
 ]

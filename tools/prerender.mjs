@@ -31,6 +31,7 @@ const site = read('content/site.json');
 const categories = read('content/categories.json');
 const products = read('content/products.json');
 const guides = read('content/guides.json');
+const pagesData = read('content/pages.json');
 
 const BASE = String(site.url || '').replace(/\/+$/, '');
 if (!BASE) throw new Error('content/site.json 缺少 url 字段（canonical / sitemap 需要绝对地址）');
@@ -52,6 +53,32 @@ const clamp = (s, n) => {
   t = i > n * 0.55 ? cut.slice(0, i) : cut;
   return t.replace(/[,;:.&/\-–—]+$/, '').trim();
 };
+
+/* 补齐句末标点，避免拼接出无标点的长串 */
+const ensureStop = (t) => {
+  const v = String(t == null ? '' : t).trim();
+  if (!v) return '';
+  return /[.!?]$/.test(v) ? v : v + '.';
+};
+/* 整句拼接：只保留完整放进上限内的句子，绝不从词中截断 */
+const sentenceClamp = (parts, max) => {
+  let out = '';
+  for (const part of parts) {
+    const add = (out ? ' ' : '') + part;
+    if ((out + add).length > max) break;
+    out += add;
+  }
+  if (!out) {
+    const first = String(parts[0] || '');
+    const cut = first.slice(0, max);
+    const i = cut.lastIndexOf(' ');
+    out = (i > 20 ? cut.slice(0, i) : cut).replace(/[,;:&/\-–—]+$/, '') + '…';
+  }
+  return out.trim();
+};
+/* 标题里去掉 ® ™ 和多余修饰，保留型号主体 */
+const displayName = (name) =>
+  String(name || '').replace(/[®™©]/g, '').replace(/\s+/g, ' ').trim();
 
 const jsonLd = (obj) =>
   '<script type="application/ld+json">' +
@@ -157,16 +184,19 @@ for (const c of categories) {
 for (const p of products) {
   const specs = p.specs || {};
   const specPairs = Object.keys(specs).slice(0, 3).map((k) => `${k} ${specs[k]}`).join(', ');
-  const desc = clamp(
-    `${p.tagline || ''} ${specPairs ? specPairs + '.' : ''} Honest specs, pros and cons, and a link to check the live price on Amazon.`,
-    158
-  );
+  /* 按整句拼接，句子放不下就整句丢弃 —— 旧版 clamp 会把描述切成 "...and a" 这种残句 */
+  const descParts = [
+    ensureStop(p.tagline || ''),
+    specPairs ? `Key specs: ${specPairs}.` : '',
+    `Honest notes on ${(catOf(p.category) || {}).name || 'this category'}, plus a direct link to check the live price and reviews on Amazon.`
+  ].filter(Boolean);
+  const desc = sentenceClamp(descParts, 156);
   const brand = brandOf(p.name);
   const cat = catOf(p.category);
   pages.push({
     out: `p/${p.id}/index.html`, root: '../../', page: 'product', nav: 'products', pid: p.id,
     url: BASE + '/p/' + p.id + '/',
-    title: `${clamp(p.name, 48)} — Review & Specs`,
+    title: `${clamp(displayName(p.name), 38)} — Review & Specs`,
     desc,
     ogType: 'product', ogImage: p.image,
     ld: (u) => breadcrumb(u, [
@@ -239,13 +269,21 @@ for (const g of guides) {
         '@context': 'https://schema.org', '@type': 'Article', '@id': u + '#article',
         headline: g.title, description: g.excerpt, url: u,
         image: g.image ? [BASE + '/' + g.image.replace(/^\//, '')] : [],
-        datePublished: g.date, dateModified: g.date,
+        datePublished: g.date, dateModified: g.modified || g.date,
         articleSection: cat ? cat.name : '',
+        wordCount: (g.body || []).reduce((n, b) => n + String(b.text || '').split(/\s+/).length, 0),
+        inLanguage: 'en',
         author: { '@id': BASE + '/#org' }, publisher: { '@id': BASE + '/#org' },
         isPartOf: { '@id': BASE + '/#website' }, mainEntityOfPage: { '@id': u }
       }
-    ]),
-    lastmod: g.date || ''
+    ]).concat(Array.isArray(g.faq) && g.faq.length ? [{
+      '@context': 'https://schema.org', '@type': 'FAQPage', '@id': u + '#faq',
+      mainEntity: g.faq.map((q) => ({
+        '@type': 'Question', name: q.q,
+        acceptedAnswer: { '@type': 'Answer', text: q.a }
+      }))
+    }] : []),
+    lastmod: g.modified || g.date || ''
   });
 }
 
@@ -260,6 +298,36 @@ pages.push({
     .concat([{ '@context': 'https://schema.org', '@type': 'AboutPage', '@id': u + '#page', url: u, name: 'About', isPartOf: { '@id': BASE + '/#website' } }]),
   lastmod: newestDate
 });
+
+/* 合规与信任页（Amazon 联盟审核 + Google E-E-A-T 都要求） */
+const DOC_PRIORITY = { privacy: 0.3, terms: 0.3, disclosure: 0.4, editorial: 0.5, contact: 0.5, faq: 0.6 };
+for (const [id, d] of Object.entries(pagesData)) {
+  const isFaq = Array.isArray(d.faq) && d.faq.length;
+  const ld = (u) => breadcrumb(u, [{ label: 'Home', url: BASE + '/' }, { label: d.title }])
+    .concat([{
+      '@context': 'https://schema.org',
+      '@type': isFaq ? 'FAQPage' : 'WebPage',
+      '@id': u + '#page', url: u, name: d.seoTitle || d.title,
+      description: d.description, inLanguage: 'en',
+      isPartOf: { '@id': BASE + '/#website' },
+      publisher: { '@id': BASE + '/#org' },
+      dateModified: newestDate,
+      ...(isFaq ? {
+        mainEntity: d.faq.map((q) => ({
+          '@type': 'Question', name: q.q,
+          acceptedAnswer: { '@type': 'Answer', text: q.a }
+        }))
+      } : {})
+    }]);
+  pages.push({
+    out: `${id}/index.html`, root: '../', page: 'doc', nav: '', doc: id,
+    url: BASE + '/' + id + '/',
+    title: d.seoTitle || `${d.title} — Huaqiangbei Electronics`,
+    desc: d.description || d.title,
+    ogType: 'website',
+    ld, lastmod: newestDate
+  });
+}
 
 /* ---------------- JSON-LD 片段 ---------------- */
 function breadcrumb(u, items) {
@@ -293,6 +361,7 @@ function shell(cfg) {
     cfg.cat ? `data-cat="${cfg.cat}"` : '',
     cfg.pid ? `data-pid="${cfg.pid}"` : '',
     cfg.gid ? `data-gid="${cfg.gid}"` : '',
+    cfg.doc ? `data-doc="${cfg.doc}"` : '',
     'data-prerendered="0"'
   ].filter(Boolean).join(' ');
   return `<!DOCTYPE html>
@@ -304,6 +373,8 @@ function shell(cfg) {
 <meta name="theme-color" content="#fbf8f6">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="${cfg.root}assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="${cfg.root}assets/images/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="${cfg.root}assets/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://m.media-amazon.com" crossorigin>
 <script>(function(){try{var t=localStorage.getItem('hqb-electronics-theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#16110f');}}catch(e){}})();</script>
 <link rel="stylesheet" href="${cfg.root}assets/css/style.css">
@@ -319,7 +390,8 @@ const CONTENT_MAP = {
   'content/site.json': site,
   'content/categories.json': categories,
   'content/products.json': products,
-  'content/guides.json': guides
+  'content/guides.json': guides,
+  'content/pages.json': pagesData
 };
 
 async function render(cfg) {
@@ -412,6 +484,7 @@ function writeSearchPage() {
 <meta name="description" content="Search the 120 hand-picked products on Huaqiangbei Electronics.">
 <meta name="theme-color" content="#fbf8f6">
 <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
 <script>(function(){try{var t=localStorage.getItem('hqb-electronics-theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 <link rel="stylesheet" href="../assets/css/style.css">
 </head>
@@ -435,6 +508,7 @@ function write404() {
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#fbf8f6">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body data-page="home" data-root="/" data-prerendered="1">
@@ -458,6 +532,27 @@ function writeStubs() {
 <link rel="canonical" href="${esc(BASE + '/' + target)}">
 <script>location.replace(${JSON.stringify(target)});</script>
 </head><body><p>Moved to <a href="${esc(target)}">${esc(target)}</a>.</p></body></html>`;
+
+  /* 改过 id 的页面：旧地址留跳转桩，避免死链丢权重。
+     注意跳转目标必须是相对当前目录的路径，不能是从站根算起的路径。 */
+  const RENAMED = {
+    'guides/best-tws-earbuds-under-25': 'guides/tws-earbuds-specs-that-matter'
+  };
+  for (const [from, to] of Object.entries(RENAMED)) {
+    const depth = from.split('/').length;
+    const rel = '../'.repeat(depth - 1) + to.split('/').slice(depth - 1).join('/') + '/';
+    const abs = path.join(ROOTDIR, from);
+    fs.mkdirSync(abs, { recursive: true });
+    fs.writeFileSync(path.join(abs, 'index.html'), `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This guide has moved — Huaqiangbei Electronics</title>
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="This buying guide has been renamed. Follow the link to the current version.">
+<link rel="canonical" href="${esc(BASE + '/' + to + '/')}">
+<script>location.replace(${JSON.stringify(rel)});</script>
+</head><body><p>This guide has moved. <a href="${esc(rel)}">Continue to the current version</a>.</p></body></html>`, 'utf8');
+  }
 
   fs.writeFileSync(path.join(ROOTDIR, 'product.html'), `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
@@ -521,6 +616,7 @@ function writeSitemap() {
     else if (p.out.startsWith('guides/')) { pr = 0.65; }
     else if (p.out.startsWith('p/')) { pr = 0.6; }
     else if (p.out.startsWith('about/')) { pr = 0.3; cf = 'yearly'; }
+    else if (p.page === 'doc') { pr = DOC_PRIORITY[p.doc] || 0.3; cf = p.doc === 'faq' ? 'monthly' : 'yearly'; }
     return url(p.url, p.lastmod, pr, cf);
   });
 

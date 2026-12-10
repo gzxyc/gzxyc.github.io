@@ -1,87 +1,107 @@
 {
-  "name": "China Shenzhen Huaqiangbei Electronics",
-  "brandMain": "Huaqiangbei",
-  "brandAccent": "Electronics",
-  "tagline": "Curated Shenzhen tech, available on Amazon",
-  "description": "China Shenzhen Huaqiangbei Electronics — hand-picked electronics inspired by Shenzhen's famous tech market. Explore TWS earbuds, smart watches, power banks and more with honest specs and guides, then check the live price on Amazon.",
-  "language": "en",
-  "locale": "en-US",
-  "accent": "#c1362e",
-  "email": "hello@hqbelectronics.example",
-  "sellingPoints": [
-    {
-      "icon": "source",
-      "title": "Inspired by Huaqiangbei",
-      "text": "We track the gadgets coming out of the world's biggest electronics market and shortlist the ones worth a closer look."
-    },
-    {
-      "icon": "value",
-      "title": "Honest, spec-first picks",
-      "text": "We compare verifiable specs and real-world value — not marketing claims or paid placements."
-    },
-    {
-      "icon": "curated",
-      "title": "Buy with confidence on Amazon",
-      "text": "Every pick links to Amazon, where you see the live price, shipping options and returns policy before you decide."
-    }
-  ],
-  "affiliate": {
-    "program": "Amazon Associates (Amazon.com)",
-    "status": "active",
-    "note": "TWO-LAYER TRACKING. (1) Per-product affLink: paste an Amazon tracking link you build in Associates Central (e.g. via SiteStripe) into a product's 'affLink' — most accurate. (2) Site-wide fallback: trackingId (Amazon Tracking ID / tag) is configured; every product without an affLink uses linkTemplate with its ASIN, or searchTemplate with the product name when ASIN is empty. Currently no ASINs are filled, so links go through Amazon search with the tag — attribution still works via Amazon's 24-hour cookie.",
-    "trackingId": "gzxyc-20",
-    "linkTemplate": "https://www.amazon.com/dp/{id}?tag={tid}",
-    "searchTemplate": "https://www.amazon.com/s?k={q}&tag={tid}",
-    "disclosure": "As an Amazon Associate I earn from qualifying purchases. Prices and availability on Amazon change frequently; always check the live price on the product page. All picks and opinions are our own."
+ "name": "China Shenzhen Huaqiangbei Electronics",
+ "brandMain": "Huaqiangbei",
+ "brandAccent": "Electronics",
+ "tagline": "Curated Shenzhen tech, available on Amazon",
+ "description": "China Shenzhen Huaqiangbei Electronics — hand-picked electronics inspired by Shenzhen's famous tech market. Explore TWS earbuds, smart watches, power banks and more with honest specs and guides, then check the live price on Amazon.",
+ "language": "en",
+ "locale": "en-US",
+ "accent": "#c1362e",
+ "email": "yangchengxie@qq.com",
+ "sellingPoints": [
+  {
+   "icon": "source",
+   "title": "Inspired by Huaqiangbei",
+   "text": "We track the gadgets coming out of the world's biggest electronics market and shortlist the ones worth a closer look."
   },
-  "url": "https://gzxyc.github.io",
-  "nav": [
-    {
-      "label": "Home",
-      "url": "",
-      "key": "home"
-    },
-    {
-      "label": "All Products",
-      "url": "category/",
-      "key": "products"
-    },
-    {
-      "label": "Buying Guides",
-      "url": "guides/",
-      "key": "guides"
-    },
-    {
-      "label": "About",
-      "url": "about/",
-      "key": "about"
-    }
-  ],
-  "footerLinks": [
-    {
-      "label": "All Products",
-      "url": "category/"
-    },
-    {
-      "label": "Buying Guides",
-      "url": "guides/"
-    },
-    {
-      "label": "About & Disclosure",
-      "url": "about/"
-    },
-    {
-      "label": "Contact",
-      "url": "about/#contact"
-    }
-  ],
-  "copyright": "China Shenzhen Huaqiangbei Electronics. All rights reserved.",
-  "nameZh": "中国深圳华强北电子产品",
-  "brandEyebrow": "CHINA · SHENZHEN",
-  "verification": {
-    "google": "",
-    "bing": "",
-    "pinterest": "",
-    "_note": "把 Search Console / Bing 提供的验证码填到对应字段，运行 node tools/prerender.mjs 会注入全站 meta 标签"
+  {
+   "icon": "value",
+   "title": "Honest, spec-first picks",
+   "text": "We compare verifiable specs and real-world value — not marketing claims or paid placements."
+  },
+  {
+   "icon": "curated",
+   "title": "Buy with confidence on Amazon",
+   "text": "Every pick links to Amazon, where you see the live price, shipping options and returns policy before you decide."
   }
+ ],
+ "affiliate": {
+  "program": "Amazon Associates (Amazon.com)",
+  "status": "active",
+  "note": "TWO-LAYER TRACKING. (1) Per-product affLink: paste an Amazon tracking link you build in Associates Central (e.g. via SiteStripe) into a product's 'affLink' — most accurate. (2) Site-wide fallback: trackingId (Amazon Tracking ID / tag) is configured; every product without an affLink uses linkTemplate with its ASIN, or searchTemplate with the product name when ASIN is empty. Currently no ASINs are filled, so links go through Amazon search with the tag — attribution still works via Amazon's 24-hour cookie.",
+  "trackingId": "gzxyc-20",
+  "linkTemplate": "https://www.amazon.com/dp/{id}?tag={tid}",
+  "searchTemplate": "https://www.amazon.com/s?k={q}&tag={tid}",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases. Prices and availability on Amazon change frequently; always check the live price on the product page. All picks and opinions are our own."
+ },
+ "url": "https://gzxyc.github.io",
+ "nav": [
+  {
+   "label": "Home",
+   "url": "",
+   "key": "home"
+  },
+  {
+   "label": "All Products",
+   "url": "category/",
+   "key": "products"
+  },
+  {
+   "label": "Buying Guides",
+   "url": "guides/",
+   "key": "guides"
+  },
+  {
+   "label": "About",
+   "url": "about/",
+   "key": "about"
+  }
+ ],
+ "footerLinks": [
+  {
+   "label": "All Products",
+   "url": "category/"
+  },
+  {
+   "label": "Buying Guides",
+   "url": "guides/"
+  },
+  {
+   "label": "FAQ",
+   "url": "faq/"
+  },
+  {
+   "label": "About",
+   "url": "about/"
+  },
+  {
+   "label": "Editorial Policy",
+   "url": "editorial/"
+  },
+  {
+   "label": "Affiliate Disclosure",
+   "url": "disclosure/"
+  },
+  {
+   "label": "Privacy Policy",
+   "url": "privacy/"
+  },
+  {
+   "label": "Terms of Use",
+   "url": "terms/"
+  },
+  {
+   "label": "Contact",
+   "url": "contact/"
+  }
+ ],
+ "copyright": "China Shenzhen Huaqiangbei Electronics. All rights reserved.",
+ "nameZh": "中国深圳华强北电子产品",
+ "brandEyebrow": "CHINA · SHENZHEN",
+ "verification": {
+  "google": "",
+  "bing": "",
+  "pinterest": "",
+  "_note": "把 Search Console / Bing 提供的验证码填到对应字段，运行 node tools/prerender.mjs 会注入全站 meta 标签"
+ }
 }

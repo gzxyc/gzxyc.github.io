@@ -1,0 +1,162 @@
+{
+ "privacy": {
+  "id": "privacy",
+  "title": "Privacy Policy",
+  "seoTitle": "Privacy Policy — Huaqiangbei Electronics",
+  "description": "What this site collects, what it does not, how cookies and Amazon affiliate tracking work, and how to contact us about your data.",
+  "blocks": [
+    { "type": "p", "text": "This policy explains what data Huaqiangbei Electronics (\"the site\", \"we\") collects when you visit, why, and what control you have. It is written to be read, not to hide things in clause 14(b)." },
+    { "type": "h2", "text": "The short version" },
+    { "type": "p", "text": "We do not run accounts, we do not ask you to log in, we do not sell anything, and we do not sell or rent personal data. The site is a set of static pages. There is no server-side database storing visitor information." },
+    { "type": "h2", "text": "What is stored on your device" },
+    { "type": "p", "text": "The site stores one preference in your browser's local storage: whether you chose the light or dark theme. That value never leaves your device and is not sent to us. Clearing your browser storage removes it. No advertising identifiers and no cross-site tracking pixels are set by this site." },
+    { "type": "h2", "text": "Affiliate links and Amazon" },
+    { "type": "p", "text": "Outbound shopping links point to Amazon.com and carry our Amazon Associates tracking ID. When you click one, Amazon sets its own cookies in order to attribute the referral and, if you buy something, pay us a commission at no extra cost to you. That tracking is controlled by Amazon, not by us, and is governed by Amazon's own privacy notice and cookies policy. We never see your name, address, payment details or order contents — Amazon does not share them with associates." },
+    { "type": "p", "text": "If you would rather not be tracked, you can block third-party cookies in your browser, use a private window, or clear cookies after visiting. The site works identically either way." },
+    { "type": "h2", "text": "Analytics" },
+    { "type": "p", "text": "The site is served as static files and does not embed a third-party analytics script. If aggregate, privacy-friendly traffic measurement is enabled in future, this page will be updated before it goes live, and any such tool will be configured without advertising cookies or cross-site profiles." },
+    { "type": "h2", "text": "Product images and external requests" },
+    { "type": "p", "text": "Product photographs are loaded directly from Amazon's image servers (m.media-amazon.com) rather than copied onto this site. When a page loads, your browser makes a request to that server, which necessarily sees your IP address and user agent, exactly as it would if you visited Amazon directly." },
+    { "type": "h2", "text": "Search" },
+    { "type": "p", "text": "The search box filters the product list locally in your browser. Search terms are not transmitted anywhere and are not logged." },
+    { "type": "h2", "text": "Children" },
+    { "type": "p", "text": "The site is not directed at children under 13 and we do not knowingly collect information from them. Purchases are completed on Amazon, which applies its own age and account requirements." },
+    { "type": "h2", "text": "Your rights" },
+    { "type": "p", "text": "Because we do not hold a database of visitors, there is usually nothing for us to export or delete. If you have corresponded with us by email, you can ask us to delete that correspondence and we will do so, unless we are required to retain it. Depending on where you live, you may also have rights under the GDPR or state privacy laws; write to us and we will respond." },
+    { "type": "h2", "text": "Changes" },
+    { "type": "p", "text": "If this policy changes materially, the effective date below changes with it. Continued use of the site after an update means you accept the revised policy." },
+    { "type": "p", "text": "Effective date: 10 December 2026." }
+  ]
+ },
+ "terms": {
+  "id": "terms",
+  "title": "Terms of Use",
+  "seoTitle": "Terms of Use — Huaqiangbei Electronics",
+  "description": "The terms under which you may use this site, including the limits of our editorial content and the fact that purchases happen on Amazon.",
+  "blocks": [
+    { "type": "p", "text": "By reading this site you agree to these terms. They are deliberately short." },
+    { "type": "h2", "text": "What this site is" },
+    { "type": "p", "text": "Huaqiangbei Electronics is an independent editorial site. We describe consumer electronics, explain what their published specifications mean, and link to Amazon where you can see current prices and buy. We are not the seller, the manufacturer, the importer or the warranty provider for anything described here." },
+    { "type": "h2", "text": "Prices and availability" },
+    { "type": "p", "text": "We do not publish prices on this site, because they change faster than any page can be updated. Everything you see about price, stock, shipping, promotions and returns lives on Amazon and is authoritative there. A listing may change or disappear after we write about it." },
+    { "type": "h2", "text": "Accuracy and your own judgement" },
+    { "type": "p", "text": "We describe only specifications that are stated on the product listing, and we say so when a specification is missing rather than guessing. Even so, listings change, and sellers sometimes state specifications loosely. Verify anything that matters to you — voltage, plug type, regional compatibility, warranty terms — on the product page before ordering. Nothing here is a substitute for your own check." },
+    { "type": "h2", "text": "No professional advice" },
+    { "type": "p", "text": "Content is general information about consumer products. It is not legal, medical, electrical, safety or financial advice. Anything involving mains wiring, lithium batteries, or use in a vehicle is subject to the manufacturer's instructions and your local regulations." },
+    { "type": "h2", "text": "Affiliate relationship" },
+    { "type": "p", "text": "Shopping links are affiliate links and we earn a commission on qualifying purchases. That relationship never determines which products we cover or what we say about them. The full explanation is on the affiliate disclosure page." },
+    { "type": "h2", "text": "Intellectual property" },
+    { "type": "p", "text": "Our own text and layout are ours. Product names, logos and photographs belong to their respective owners and appear here for identification and commentary. If you believe something infringes your rights, contact us and we will act." },
+    { "type": "h2", "text": "Liability" },
+    { "type": "p", "text": "The site is provided as is. To the extent permitted by law, we are not liable for losses arising from use of the site or from purchases made on third-party sites. Your contract of sale is with the retailer, not with us." },
+    { "type": "h2", "text": "Changes" },
+    { "type": "p", "text": "We may update these terms; the effective date below will change accordingly." },
+    { "type": "p", "text": "Effective date: 10 December 2026." }
+  ]
+ },
+ "disclosure": {
+  "id": "disclosure",
+  "title": "Affiliate Disclosure",
+  "seoTitle": "Affiliate Disclosure — Amazon Associates",
+  "description": "How this site earns money: Amazon Associates commission on qualifying purchases, at no extra cost to you, and what that does not influence.",
+  "blocks": [
+    { "type": "p", "text": "Huaqiangbei Electronics is a participant in the Amazon Services LLC Associates Program, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com." },
+    { "type": "p", "text": "In plain terms: as an Amazon Associate, we earn from qualifying purchases. When you click a shopping link on this site and complete a purchase on Amazon, Amazon pays us a small commission. The price you pay is exactly the same as if you had arrived at Amazon directly. Nothing is added to your basket on our behalf." },
+    { "type": "h2", "text": "What this does not buy" },
+    { "type": "p", "text": "Sellers cannot pay for a place on this site, for a positive write-up, or for removal of a criticism. We are not enrolled in Amazon's paid-placement programmes and we do not accept sponsored posts. If that ever changes, the affected content will say so at the top of the page, in the same size text as the body." },
+    { "type": "h2", "text": "Why we do not show prices" },
+    { "type": "p", "text": "Amazon's operating agreement and simple accuracy both point the same way: prices must come from Amazon, at the moment you look. So this site never states a price, a discount, a rating or a sales rank. You see those on the product page, live." },
+    { "type": "h2", "text": "Which links are affiliate links" },
+    { "type": "p", "text": "Every link that leaves this site for Amazon is an affiliate link and is marked with rel=\"sponsored\". Links to our own guides, categories and product pages are not." },
+    { "type": "h2", "text": "Questions" },
+    { "type": "p", "text": "If anything about this arrangement is unclear, ask and we will answer directly rather than pointing at a policy." }
+  ]
+ },
+ "editorial": {
+  "id": "editorial",
+  "title": "Editorial Policy",
+  "seoTitle": "Editorial Policy — How We Choose and Describe Products",
+  "description": "How products get selected, what we verify, what we refuse to claim, and how corrections are handled.",
+  "blocks": [
+    { "type": "p", "text": "This page describes how content on this site is produced, so you can judge how much weight to give it." },
+    { "type": "h2", "text": "What we are, and are not" },
+    { "type": "p", "text": "We are a small editorial operation based in Guangzhou, China, with a long-standing interest in the electronics trade around Shenzhen. We are not a testing laboratory. We do not claim to have bench-tested every product on this site, and we never present a specification as if we had measured it. What we do is read listings carefully, translate specification claims into what they mean in use, and flag what a listing leaves out." },
+    { "type": "h2", "text": "How products are selected" },
+    { "type": "p", "text": "We start from categories where buyers are routinely misled — earbuds sold on meaningless driver numbers, power banks whose capacity claims ignore conversion loss, chargers whose wattage depends on a cable nobody mentions. Within a category we look for listings that state verifiable specifications, have a consistent seller history, and represent a sensible point in the price range. A product with a thin or contradictory listing does not get covered." },
+    { "type": "h2", "text": "What we verify" },
+    { "type": "p", "text": "Every specification shown on a product page comes from the listing itself. Where a figure is missing — water resistance, playtime, port count, switch type — we say it is missing instead of filling the gap. This is why some pages read shorter than others: the listing was shorter." },
+    { "type": "h2", "text": "What we never do" },
+    { "type": "p", "text": "We do not invent specifications, test results, ratings, review counts, sales figures or prices. We do not copy manufacturer marketing copy into our own voice. We do not describe a product as the \"best\" without saying best for whom." },
+    { "type": "h2", "text": "Artificial intelligence" },
+    { "type": "p", "text": "Some drafting and structuring work on this site is assisted by software, including language models. Every page is reviewed by a human before publication, and factual claims are checked against the product listing. Where software has been used to produce an image, that image is labelled as generated. We do not remove or alter provenance markings." },
+    { "type": "h2", "text": "Corrections" },
+    { "type": "p", "text": "If a page states something wrong, tell us and we will fix it and note the change. Corrections are not quietly edited away; a materially corrected page gets a new update date." },
+    { "type": "h2", "text": "Updates" },
+    { "type": "p", "text": "Listings change, products get discontinued, and specifications get revised. Pages carry the date they were last reviewed, and we revisit categories periodically rather than treating publication as finished." }
+  ]
+ },
+ "contact": {
+  "id": "contact",
+  "title": "Contact",
+  "seoTitle": "Contact — Huaqiangbei Electronics",
+  "description": "How to reach the editor: corrections, product suggestions, broken links or licensing questions.",
+  "blocks": [
+    { "type": "p", "text": "One person reads this inbox. Write in English or Chinese; both are fine." },
+    { "type": "h2", "text": "Email" },
+    { "type": "p", "text": "[[EMAIL]]" },
+    { "type": "h2", "text": "What gets a fast reply" },
+    { "type": "p", "text": "Corrections with a source — a specification that is wrong, a product that is discontinued, a link that no longer resolves. Tell us the page and what should change, and it usually goes up within a few days." },
+    { "type": "h2", "text": "What does not" },
+    { "type": "p", "text": "Paid placements, sponsored posts, link insertions and \"guest post\" offers. This site does not accept them, and the answer will be no. We also cannot help with orders, deliveries, warranties or returns — those are handled by Amazon, and only Amazon can look at your account." },
+    { "type": "h2", "text": "Copyright" },
+    { "type": "p", "text": "If you own content that appears here and believe it is used incorrectly, write with the URL and the details and we will respond promptly." }
+  ]
+ },
+ "faq": {
+  "id": "faq",
+  "title": "Frequently Asked Questions",
+  "seoTitle": "FAQ — Buying Shenzhen Tech on Amazon",
+  "description": "Straight answers on how this site makes money, why there are no prices, how products are chosen, and whether the gear is genuine.",
+  "blocks": [
+    { "type": "p", "text": "The questions that come up most, answered without a runaround." }
+  ],
+  "faq": [
+    {
+      "q": "Does this site sell the products?",
+      "a": "No. This site is editorial. Every purchase happens on Amazon.com, where the seller, the price, the shipping and the returns policy all live. We are not the retailer and cannot see your order."
+    },
+    {
+      "q": "Why are there no prices on the site?",
+      "a": "Because any price we printed would be wrong within days. Amazon prices move with stock and promotions, so the only accurate price is the one on the product page at the moment you look. Every product page links directly to it."
+    },
+    {
+      "q": "How does the site make money?",
+      "a": "Through the Amazon Associates programme: if you click a link here and buy something, Amazon pays us a small commission. The price you pay is unchanged. Sellers cannot pay for coverage or for a favourable write-up."
+    },
+    {
+      "q": "Are these real products I can buy, or made-up listings?",
+      "a": "Real. Each item corresponds to a live Amazon listing, and the specifications shown come from that listing. If a listing is withdrawn, the page stops being useful and we remove it during the next review."
+    },
+    {
+      "q": "Are the products genuine, or counterfeit?",
+      "a": "We link to listings sold on Amazon, which enforces its own authenticity policies and accepts returns. Buying through a marketplace listing rather than an unknown third-party site is the practical protection. Check the seller name on the product page, as you would for any Amazon purchase."
+    },
+    {
+      "q": "Why does a product page list a specification as \"not stated\"?",
+      "a": "Because the listing does not state it. We would rather show a gap than guess. That gap is also useful information: a seller who does not publish water resistance usually has a reason."
+    },
+    {
+      "q": "Do you test the products yourselves?",
+      "a": "No, and we do not claim to. We read listings, interpret specifications, and say what a figure means in practice. Our editorial policy page explains exactly what that does and does not cover."
+    },
+    {
+      "q": "Do you use AI to write the site?",
+      "a": "Some drafting and structuring is assisted by software. Every page is reviewed by a person before publication and factual claims are checked against the listing. Images that are generated are labelled as generated."
+    },
+    {
+      "q": "How do I suggest a product or report an error?",
+      "a": "Use the contact page. Corrections with a source are actioned quickly; paid placement requests are declined."
+    }
+  ]
+ }
+}

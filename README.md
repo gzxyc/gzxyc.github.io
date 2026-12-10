@@ -29,9 +29,10 @@
 | 站名 | 中国深圳华强北电子产品（英文正式名：China Shenzhen Huaqiangbei Electronics；页头显示 CHINA · SHENZHEN / Huaqiangbei Electronics） |
 | 定位 | 受华强北启发的深圳电子产品选品与导购，成交在亚马逊 |
 | 商品 | 120 件，12 大品类（耳机/手表/充电/手机壳/充电器/键盘/音箱/智能家居/车载/游戏/穿戴/创意数码） |
-| 内容 | 8 篇选购指南（SEO 引流 + 建立信任） |
+| 内容 | 8 篇选购指南（600–870 词/篇，含 FAQ）+ 120 条差异化商品文案 |
+| 合规页 | 隐私政策 / 使用条款 / 联盟披露 / 编辑方针 / 联系方式 / FAQ（Amazon 审核与 E-E-A-T 必需） |
 | 功能 | 全站搜索、分类筛选、4 种排序、深浅主题、响应式 |
-| SEO | **144 个页面全部服务端预渲染成静态 HTML**（爬虫不执行 JS 也能读到全文）；干净目录式 URL；逐页唯一 title/description/canonical；Product / Article / BreadcrumbList / ItemList / Organization / WebSite 结构化数据；sitemap 含 lastmod |
+| SEO | **150 个页面全部服务端预渲染成静态 HTML**（爬虫不执行 JS 也能读到全文）；干净目录式 URL；逐页唯一 title/description/canonical；Product / Article / BreadcrumbList / ItemList / Organization / WebSite / WebPage / FAQPage 结构化数据；sitemap 含 lastmod |
 | 成交设计 | 原创规格比对、优缺点、评语、多处购买入口、联盟披露；价格/评价交给亚马逊呈现 |
 | 图片 | 亚马逊官方商品图直链（每件商品对应真实 ASIN，名/图/链接三者一致），失败时回退本地品类示意图 |
 | 佣金 | 双层追踪（商品专属 affLink + 全站 Tracking ID / tag），当前为**占位符，未配置前无佣金** |
@@ -52,7 +53,13 @@
 | `/p/{商品ID}/` | 120 个商品详情页（规格、优缺点、评语、双购买按钮、相关指南） |
 | `/guides/` | 指南列表 |
 | `/guides/{指南ID}/` | 8 篇选购指南正文 |
-| `/about/` | 关于 + 联盟披露 + 联系方式 |
+| `/about/` | 关于 + 联盟披露摘要 + 联系方式 |
+| `/faq/` | 常见问题（带 FAQPage 结构化数据，可拿问答富摘要） |
+| `/editorial/` | 编辑方针：选品标准、核实范围、AI 使用说明、更正流程 |
+| `/disclosure/` | 联盟披露（FTC / Amazon 要求的独立页面） |
+| `/privacy/` | 隐私政策（含 Amazon 联盟 Cookie 说明） |
+| `/terms/` | 使用条款 |
+| `/contact/` | 联系方式（真实可达邮箱） |
 | `/search/?q=` | 站内搜索（`noindex`，不进 sitemap） |
 | `/404.html` | 自定义 404 |
 
@@ -68,13 +75,17 @@
 | `content/site.json` | 站名、卖点、导航、联盟配置（`trackingId` / `linkTemplate` / `searchTemplate`） |
 | `content/products.json` | 120 件真实在售商品（真实 ASIN + 官方图直链 + 规格 + 优缺点 + 评语），**无价格/销量/评分字段** |
 | `content/categories.json` | 12 个品类 |
-| `content/guides.json` | 8 篇选购指南 |
+| `content/guides.json` | 8 篇选购指南（正文 + `faq` 数组，FAQ 会同时渲染成页面区块与 FAQPage 结构化数据） |
+| `content/pages.json` | 6 个合规/信任页的正文（隐私、条款、披露、编辑方针、联系、FAQ） |
 | `assets/js/app.js` | 全站渲染、搜索、排序、追踪链接生成、图片兜底。**构建期被 jsdom 调用生成静态 HTML，运行期只挂交互**（`body[data-prerendered="1"]`） |
 | `assets/css/style.css` | 全站样式（中国红主色、深浅主题） |
-| `assets/images/` | 12 张品类示意图（兜底用）+ favicon |
+| `assets/images/` | 12 张品类示意图（兜底用）+ favicon.svg + favicon-32.png + apple-touch-icon.png |
 | `tools/prerender.mjs` | **构建脚本**：预渲染 144 个页面 + 注入 SEO 标签与 JSON-LD + 生成 sitemap/robots/404/跳转桩 |
 | `tools/check_seo.mjs` | **SEO 体检**：标题唯一性、canonical 自指、JSON-LD 合法性、死链、h1 唯一、sitemap 一致性 |
 | `tools/check_data.cjs` | 数据合规校验（ASIN 格式、官方图直链、`tag=` 归因） |
+| `tools/clean_content.cjs` | **内容清洗 + 文案重写**：清脏规格、清伪品牌、从标题补真实参数、调用文案引擎重写 pros/cons/verdict |
+| `tools/copy_engine.cjs` | **文案引擎**：按「品类 → 商品类型」分流，只写可追溯的性能断言，缺什么就写「页面没写什么」 |
+| `tools/copy_context.cjs` | **品类常识句库**：真实特征不足时补版面，只写品类共性判断，不猜测具体商品能力 |
 | `tools/gen_seed.py` / `gen_guides.py` | 早期一次性脚本（**勿再运行**，会写回违规价格字段或覆盖现有文案） |
 | `SEO优化说明.md` | **关键词策略、页面关键词映射、Search Console 提交步骤** |
 | `佣金配置指南.md` | **如何注册亚马逊联盟、拿 Tracking ID、配置佣金** |
@@ -101,6 +112,22 @@ npm run check        # SEO 体检，必须全绿再推送
 3. （可选，最准）在亚马逊联盟后台用 SiteStripe 生成带 tag 的专属链接，填进 `affLink`。
 
 **不要**把价格、销量、评分、评论数字写进商品 JSON——这是亚马逊联盟的红线。
+
+### ⚠️ 三个会覆盖手写文案的脚本
+
+`tools/clean_content.cjs`、`tools/copy_engine.cjs`、`tools/copy_context.cjs` 是一套
+**批量重写商品文案**的工具链，跑一次会把 `products.json` 里全部 120 件的
+`specs` / `pros` / `cons` / `verdict` 重新生成。
+
+- 改单件商品的文案 → 直接改 `products.json`，**不要**再跑 `clean_content.cjs`；
+- 改全部商品的句式 → 改 `copy_engine.cjs` 或 `copy_context.cjs`，再重跑；
+- 跑之前先备份：`cp content/products.json /tmp/products.bak.json`；
+- 想先看结果不落盘：`node tools/clean_content.cjs --dry`。
+
+文案引擎有一条硬规则：**只允许写能从 `specs` / 商品名里核实的性能断言**，
+拿不准的一律写成「这个页面没标注 X」。新增句式时请继续遵守，
+否则会出现「20W 充电器能给笔记本满速供电」这类事实错误，
+对测评站是致命的信任损失。
 
 ---
 

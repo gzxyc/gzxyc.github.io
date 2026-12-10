@@ -248,7 +248,7 @@ button { font-family: inherit; cursor: pointer; }
 .article-body h2 { font-size: 23px; margin: 38px 0 14px; letter-spacing: -.5px; }
 .article-body p { font-size: 16px; line-height: 1.85; color: var(--text-soft); margin: 0 0 18px; }
 .article-body .callout { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 24px 0; color: var(--text); font-weight: 500; }
-.article img.cover { width: 100%; border-radius: var(--radius-lg); margin-bottom: 34px; }
+.article img.cover { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: 34px; background: var(--bg-alt); }
 
 /* ---------- About ---------- */
 .about { max-width: 760px; margin: 0 auto; padding: 56px 0 80px; }
@@ -395,7 +395,15 @@ button { font-family: inherit; cursor: pointer; }
 .crumb { padding-top: 22px; font-size: 13px; color: var(--muted); }
 .crumb a { color: var(--accent); font-weight: 600; }
 .detail-media { position: relative; }
-.detail-img { width: 100%; border-radius: var(--radius-lg); }
+.detail-img { width: 100%; aspect-ratio: 1 / 1; height: auto; object-fit: contain; border-radius: var(--radius-lg); background: var(--bg-alt); }
+.last-checked { font-size: 12px; color: var(--muted); display: block; margin-top: 6px; }
+.doc-page { max-width: 760px; }
+.faq { margin-top: 8px; }
+.faq-item { padding: 18px 0; border-top: 1px solid var(--border); }
+.faq-item:first-of-type { border-top: 0; }
+.faq-item h3 { font-size: 16px; margin: 0 0 6px; }
+.faq-item p { margin: 0; font-size: 15px; line-height: 1.75; color: var(--text-soft); }
+.doc-foot { margin-top: 36px; font-size: 14px; color: var(--muted); }
 .media-tags { position: absolute; top: 14px; left: 14px; display: flex; gap: 8px; z-index: 2; }
 .media-tags .badge { position: static; }
 .price-note { font-size: 12px; color: var(--muted); margin-top: 12px; line-height: 1.6; }
