@@ -15,7 +15,7 @@
 | 12 个分类的描述是同一个模板套出来的（`Hand-picked X inspired by Shenzhen — ...`） | 典型的重复内容，分类页几乎没有排名机会 |
 | 没有结构化数据、没有 canonical、sitemap 无 lastmod | 无法参与富媒体结果，也难判断哪一版是主版本 |
 
-**改造成果**：144 个页面全部在构建期渲染成完整 HTML 静态文件，爬虫不执行 JS 也能读到整段正文。
+**改造成果**：151 个页面全部在构建期渲染成完整 HTML 静态文件，爬虫不执行 JS 也能读到整段正文。
 
 ---
 
@@ -94,15 +94,24 @@
 - 首页：`huaqiangbei electronics` / `china shenzhen huaqiangbei electronics`（品牌词占位，避免与其他页抢词）
 - 关于页：`about huaqiangbei electronics`（信任页，同时承载联盟披露）
 
+### 3.5 新闻页（持续更新型页面）
+
+- `/news/`：`huaqiangbei news` / `shenzhen electronics news` / `huaqiangbei market update`
+- 该页主打「时效性 + 行业背景」，不是商品转化页；价值在于给整站补充与华强北主题高度相关的英文内容，
+  并为首页、指南页提供内链出口。
+- 每 6 小时由 GitHub Actions 抓取公开 RSS 并重建静态页，sitemap 标 `hourly`；
+  只存标题、来源、日期、原文链接，正文与图片一律不落地，规避版权风险。
+- 页面带 `CollectionPage + ItemList` 结构化数据；标题一律 `nofollow` 指向原媒体。
+
 ---
 
 ## 四、这次做了哪些技术优化
 
 **收录基础**
-- 144 个页面服务端预渲染成静态 HTML（`tools/prerender.mjs`）
+- 151 个页面服务端预渲染成静态 HTML（`tools/prerender.mjs`）
 - 干净目录式 URL：`/p/{id}/`、`/category/{id}/`、`/guides/{id}/`，不再用 `?p=`
 - 旧地址全部保留跳转桩 + `noindex`，无死链、无重复内容
-- `sitemap.xml` 144 条，带 `<lastmod>` 与分级 `<priority>`
+- `sitemap.xml` 151 条，带 `<lastmod>` 与分级 `<priority>`
 - `robots.txt` 屏蔽站内搜索页与所有 `?` 参数地址
 - `.nojekyll` 已加，避免 GitHub Pages 的 Jekyll 干扰
 
@@ -195,6 +204,8 @@ npm install            # 首次
 npm run build          # 改完 content/ 里的 JSON 后必须跑，否则线上还是旧 HTML
 npm run check          # SEO 体检，必须全绿再推送
 npm run verify         # 构建 + SEO 体检 + 数据合规校验，一次做完
+node tools/fetch_news.mjs --selftest   # 新闻解析器自检（不联网、不写文件）
+node tools/fetch_news.mjs              # 手动抓新闻；失败或条数过少会保留旧数据
 
 python -m http.server 8123   # 本地预览 http://127.0.0.1:8123/
 ```

@@ -1,0 +1,77 @@
+{
+ "fetchedAt": "2026-12-14T05:30:00.000Z",
+ "sourceCount": 5,
+ "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
+ "items": [
+  {
+   "id": "2026-11-19-apec-brings-a-business-boom-to-huaq",
+   "title": "APEC brings a business boom to Huaqiangbei electronics market",
+   "url": "https://www.amazingshenzhen.com.cn/content/2026-11/19/content_32218691.htm",
+   "source": "Amazing Shenzhen",
+   "sourceUrl": "https://www.amazingshenzhen.com.cn/",
+   "date": "2026-11-19",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-17-shenzhens-electronics-hub-draws-b",
+   "title": "Shenzhen's electronics hub draws buyers ahead of APEC meeting",
+   "url": "https://www.ecns.cn/cns-wire/2026-11-17/detail-ihfneuqn7425003.shtml",
+   "source": "ECNS",
+   "sourceUrl": "https://www.ecns.cn/",
+   "date": "2026-11-17",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-09-huaqiangbei-finds-new-global-audien",
+   "title": "Huaqiangbei finds new global audience ahead of APEC",
+   "url": "http://www.szdaily.com/content/2026-11/09/content_32210655.htm",
+   "source": "Shenzhen Daily",
+   "sourceUrl": "http://www.szdaily.com/",
+   "date": "2026-11-09",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-09-08-ai-powered-made-in-china-sharpens-g",
+   "title": "AI-powered 'Made in China' sharpens global appeal in tech hub",
+   "url": "https://www.china.org.cn/2026-09/08/content_118685589.shtml",
+   "source": "China.org.cn",
+   "sourceUrl": "https://www.china.org.cn/",
+   "date": "2026-09-08",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-08-21-shenzhens-huaqiangbei-a-global-gatew",
+   "title": "Shenzhen's Huaqiangbei: A global gateway for Chinese smart technology",
+   "url": "https://en.qstheory.cn/2026-08/21/c_1207328.htm",
+   "source": "People's Daily",
+   "sourceUrl": "https://en.qstheory.cn/",
+   "date": "2026-08-21",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-08-06-shenzhens-one-kilometer-supply-chain",
+   "title": "Shenzhen's 'one-kilometer' supply chain draws global buyers for AI hardware",
+   "url": "https://www.ecns.cn/cns-wire/2026-08-06/detail-ihfhziqh0063782.shtml",
+   "source": "ECNS",
+   "sourceUrl": "https://www.ecns.cn/",
+   "date": "2026-08-06",
+   "topic": "Components",
+   "note": "Component supply is the upstream signal for almost everything sold downstream."
+  },
+  {
+   "id": "2026-02-28-from-vintage-scrap-to-electronic-gol",
+   "title": "From vintage 'scrap' to 'electronic gold': Huqiangbei's latest tech craze",
+   "url": "https://www.eyeshenzhen.com/content/2026-02/28/content_31959279.htm",
+   "source": "EyeShenzhen",
+   "sourceUrl": "https://www.eyeshenzhen.com/",
+   "date": "2026-02-28",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  }
+ ]
+}

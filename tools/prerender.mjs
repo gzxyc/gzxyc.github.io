@@ -32,6 +32,7 @@ const categories = read('content/categories.json');
 const products = read('content/products.json');
 const guides = read('content/guides.json');
 const pagesData = read('content/pages.json');
+const newsData = read('content/news.json');
 
 const BASE = String(site.url || '').replace(/\/+$/, '');
 if (!BASE) throw new Error('content/site.json 缺少 url 字段（canonical / sitemap 需要绝对地址）');
@@ -329,6 +330,35 @@ for (const [id, d] of Object.entries(pagesData)) {
   });
 }
 
+/* 华强北新闻页：聚合标题 + 原创背景句，原文链接指向媒体，不复制正文 */
+const newsStamp = String(newsData.fetchedAt || '').slice(0, 10) || newestDate;
+pages.push({
+  out: 'news/index.html', root: '../', page: 'news', nav: 'news',
+  url: BASE + '/news/',
+  title: 'Huaqiangbei News — Shenzhen Electronics Market Updates',
+  desc: 'English headlines from Shenzhen’s Huaqiangbei electronics market: AI hardware, drones, chips and global buyers. Sourced, linked and updated regularly.',
+  ogType: 'website',
+  ld: (u) => breadcrumb(u, [
+    { label: 'Home', url: BASE + '/' },
+    { label: 'Huaqiangbei News' }
+  ]).concat([{
+    '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': u + '#page',
+    url: u, name: 'Huaqiangbei News', inLanguage: 'en',
+    description: 'Headlines about Shenzhen’s Huaqiangbei electronics district, linked to the original publishers.',
+    dateModified: newsStamp,
+    isPartOf: { '@id': BASE + '/#website' }, publisher: { '@id': BASE + '/#org' },
+    mainEntity: {
+      '@type': 'ItemList', name: 'Latest Huaqiangbei headlines',
+      numberOfItems: newsData.items.length,
+      itemListElement: newsData.items.map((n, i) => ({
+        '@type': 'ListItem', position: i + 1, name: n.title, url: n.url,
+        datePublished: n.date, publisher: { '@type': 'Organization', name: n.source }
+      }))
+    }
+  }]),
+  lastmod: newsStamp
+});
+
 /* ---------------- JSON-LD 片段 ---------------- */
 function breadcrumb(u, items) {
   return [{
@@ -391,7 +421,8 @@ const CONTENT_MAP = {
   'content/categories.json': categories,
   'content/products.json': products,
   'content/guides.json': guides,
-  'content/pages.json': pagesData
+  'content/pages.json': pagesData,
+  'content/news.json': newsData
 };
 
 async function render(cfg) {
@@ -615,6 +646,7 @@ function writeSitemap() {
     else if (p.out === 'guides/index.html') { pr = 0.7; }
     else if (p.out.startsWith('guides/')) { pr = 0.65; }
     else if (p.out.startsWith('p/')) { pr = 0.6; }
+    else if (p.page === 'news') { pr = 0.7; cf = 'hourly'; }
     else if (p.out.startsWith('about/')) { pr = 0.3; cf = 'yearly'; }
     else if (p.page === 'doc') { pr = DOC_PRIORITY[p.doc] || 0.3; cf = p.doc === 'faq' ? 'monthly' : 'yearly'; }
     return url(p.url, p.lastmod, pr, cf);

@@ -22,9 +22,10 @@
     categories: ROOT + 'content/categories.json',
     products: ROOT + 'content/products.json',
     guides: ROOT + 'content/guides.json',
-    pages: ROOT + 'content/pages.json'
+    pages: ROOT + 'content/pages.json',
+    news: ROOT + 'content/news.json'
   };
-  var state = { site: null, categories: [], products: [], guides: [], pages: {} };
+  var state = { site: null, categories: [], products: [], guides: [], pages: {}, news: { items: [] } };
   var THEME_KEY = 'hqb-electronics-theme';
 
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -46,6 +47,7 @@
   function uProduct(id) { return ROOT + 'p/' + encodeURIComponent(id) + '/'; }
   function uAbout() { return ROOT + 'about/'; }
   function uDoc(id) { return ROOT + encodeURIComponent(id) + '/'; }
+  function uNews() { return ROOT + 'news/'; }
   function uSearch() { return ROOT + 'search/'; }
   function rooted(u) {
     if (!u) return '';
@@ -356,6 +358,14 @@
             '<a class="link-more" href="' + uGuides() + '">All guides \u2192</a></div>' +
           '<div class="guide-grid">' + guides.map(guideCard).join('') + '</div></div></section>' +
 
+        (state.news && state.news.items && state.news.items.length
+          ? '<section class="section band"><div class="wrap">' +
+            '<div class="section-head"><div><h2>Huaqiangbei in the news</h2><p>English headlines from the Shenzhen electronics trade, refreshed automatically. We link out to the original reporting.</p></div>' +
+            '<a class="link-more" href="' + uNews() + '">All news →</a></div>' +
+            '<div class="news-grid">' + state.news.items.slice(0, 3).map(function (n) { return newsCard(n, true); }).join('') + '</div>' +
+            '</div></section>'
+          : '') +
+
         '<section class="section"><div class="wrap"><div class="cta-strip">' +
           '<div><h3>Buy with confidence</h3><p>Every product links to Amazon, where you can check the live price, shipping and returns policy before you decide. We earn a small commission at no extra cost to you.</p></div>' +
           '<a class="btn btn-primary" href="' + uAll() + '">Start exploring \u2192</a>' +
@@ -600,6 +610,45 @@
     renderHeader(); renderFooter();
   }
 
+  /* ---------------- 华强北新闻（只聚合标题，不转载正文） ---------------- */
+  function niceDate(d) {
+    var t = new Date(String(d || '') + 'T00:00:00Z');
+    if (isNaN(t.getTime())) return String(d || '');
+    return t.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+  }
+  function newsCard(n, compact) {
+    var meta = '<div class="news-meta"><time datetime="' + esc(n.date) + '">' + esc(niceDate(n.date)) + '</time>' +
+      (n.topic ? '<span class="news-topic">' + esc(n.topic) + '</span>' : '') + '</div>';
+    return '<article class="news-card' + (compact ? ' compact' : '') + '">' + meta +
+      '<h3><a href="' + esc(n.url) + '" target="_blank" rel="nofollow noopener noreferrer">' + esc(n.title) + '</a></h3>' +
+      (compact ? '' : '<p class="news-note">' + esc(n.note || '') + '</p>') +
+      '<p class="news-source">' + esc(n.source || '') + ' \u2197</p></article>';
+  }
+  function renderNews() {
+    var nd = state.news || {};
+    var items = nd.items || [];
+    document.title = 'Huaqiangbei News — Shenzhen Electronics Updates';
+    var list = items.map(function (n) { return newsCard(n, false); }).join('');
+    if (!list) list = '<div class="empty-state"><span class="big">!</span>No headlines available right now. Please check back soon.</div>';
+    $('#app').innerHTML =
+      '<header class="site-header" id="site-header"></header><main>' +
+        crumbs([{ label: 'Home', url: uHome() }, { label: 'Huaqiangbei News' }]) +
+        '<article class="article doc-page news-page">' +
+          '<h1>Huaqiangbei News</h1>' +
+          '<p class="news-lead">Huaqiangbei is Shenzhen\u2019s sprawling electronics district \u2014 a cluster of specialised markets where components, prototypes and finished gadgets change hands faster than almost anywhere else. This page collects English-language headlines about the district and the wider Shenzhen hardware trade, so you can follow what is moving before it shows up in a product listing. Headlines are grouped by theme, newest first.</p>' +
+          '<div class="callout">This is an automatic news feed. We publish headlines and source names only, then link to the original reporting. We do not reproduce article text or images. Updated several times a day.</div>' +
+          '<div class="news-list">' + list + '</div>' +
+          '<h2>Go deeper</h2>' +
+          '<p>News is useful context, not a buying decision. For spec-by-spec comparisons, start with our ' +
+            '<a href="' + uGuides() + '">buying guides</a> or browse ' +
+            '<a href="' + uCat('tws-earbuds') + '">earbuds</a>, ' +
+            '<a href="' + uCat('power-banks') + '">power banks</a> and ' +
+            '<a href="' + uCat('chargers') + '">chargers</a>.</p>' +
+          '<p class="news-disclaimer">All article titles and trademarks belong to their respective owners. If you are a publisher and want a headline removed, <a href="' + uDoc('contact') + '">contact us</a>.</p>' +
+        '</article></main><footer class="site-footer" id="site-footer"></footer>';
+    renderHeader(); renderFooter();
+  }
+
   /* ---------------- 启动 ---------------- */
   function loadJSON(url) {
     return fetch(url).then(function (r) {
@@ -618,14 +667,16 @@
     /* 预渲染页面：正文与页头页脚已在 HTML 里，只需挂交互 */
     if (PRERENDERED) { bindStatic(); return; }
     Promise.all([loadJSON(DATA.site), loadJSON(DATA.categories),
-      loadJSON(DATA.products), loadJSON(DATA.guides), loadJSON(DATA.pages)]).then(function (res) {
+      loadJSON(DATA.products), loadJSON(DATA.guides), loadJSON(DATA.pages),
+      loadJSON(DATA.news).catch(function () { return { items: [] }; })]).then(function (res) {
       state.site = res[0]; state.categories = res[1];
       state.products = res[2]; state.guides = res[3]; state.pages = res[4] || {};
+      state.news = res[5] || { items: [] };
       var page = document.body.dataset.page || 'home';
       var routes = {
         home: renderHome, category: renderCategory, search: renderSearch,
         product: renderProduct, guides: renderGuides, guide: renderGuide, about: renderAbout,
-        doc: renderDoc
+        doc: renderDoc, news: renderNews
       };
       (routes[page] || renderHome)();
     }).catch(function (err) {

@@ -30,9 +30,10 @@
 | 定位 | 受华强北启发的深圳电子产品选品与导购，成交在亚马逊 |
 | 商品 | 120 件，12 大品类（耳机/手表/充电/手机壳/充电器/键盘/音箱/智能家居/车载/游戏/穿戴/创意数码） |
 | 内容 | 8 篇选购指南（600–870 词/篇，含 FAQ）+ 120 条差异化商品文案 |
+| 新闻 | `/news/` 华强北英文新闻聚合：只存标题/来源/日期/原文链接，定时自动刷新，全静态 |
 | 合规页 | 隐私政策 / 使用条款 / 联盟披露 / 编辑方针 / 联系方式 / FAQ（Amazon 审核与 E-E-A-T 必需） |
 | 功能 | 全站搜索、分类筛选、4 种排序、深浅主题、响应式 |
-| SEO | **150 个页面全部服务端预渲染成静态 HTML**（爬虫不执行 JS 也能读到全文）；干净目录式 URL；逐页唯一 title/description/canonical；Product / Article / BreadcrumbList / ItemList / Organization / WebSite / WebPage / FAQPage 结构化数据；sitemap 含 lastmod |
+| SEO | **151 个页面全部服务端预渲染成静态 HTML**（爬虫不执行 JS 也能读到全文）；干净目录式 URL；逐页唯一 title/description/canonical；Product / Article / BreadcrumbList / ItemList / Organization / WebSite / WebPage / FAQPage 结构化数据（新闻页另带 ItemList）；sitemap 含 lastmod |
 | 成交设计 | 原创规格比对、优缺点、评语、多处购买入口、联盟披露；价格/评价交给亚马逊呈现 |
 | 图片 | 亚马逊官方商品图直链（每件商品对应真实 ASIN，名/图/链接三者一致），失败时回退本地品类示意图 |
 | 佣金 | 双层追踪（商品专属 affLink + 全站 Tracking ID / tag），当前为**占位符，未配置前无佣金** |
@@ -53,6 +54,7 @@
 | `/p/{商品ID}/` | 120 个商品详情页（规格、优缺点、评语、双购买按钮、相关指南） |
 | `/guides/` | 指南列表 |
 | `/guides/{指南ID}/` | 8 篇选购指南正文 |
+| `/news/` | 华强北英文新闻聚合页（自动更新，含 ItemList 结构化数据，sitemap `hourly`） |
 | `/about/` | 关于 + 联盟披露摘要 + 联系方式 |
 | `/faq/` | 常见问题（带 FAQPage 结构化数据，可拿问答富摘要） |
 | `/editorial/` | 编辑方针：选品标准、核实范围、AI 使用说明、更正流程 |
@@ -77,10 +79,13 @@
 | `content/categories.json` | 12 个品类 |
 | `content/guides.json` | 8 篇选购指南（正文 + `faq` 数组，FAQ 会同时渲染成页面区块与 FAQPage 结构化数据） |
 | `content/pages.json` | 6 个合规/信任页的正文（隐私、条款、披露、编辑方针、联系、FAQ） |
+| `content/news.json` | 新闻抓取产物（标题/来源/日期/原文链接/原创背景句），由 `fetch_news.mjs` 生成，**不要手改** |
 | `assets/js/app.js` | 全站渲染、搜索、排序、追踪链接生成、图片兜底。**构建期被 jsdom 调用生成静态 HTML，运行期只挂交互**（`body[data-prerendered="1"]`） |
 | `assets/css/style.css` | 全站样式（中国红主色、深浅主题） |
 | `assets/images/` | 12 张品类示意图（兜底用）+ favicon.svg + favicon-32.png + apple-touch-icon.png |
-| `tools/prerender.mjs` | **构建脚本**：预渲染 144 个页面 + 注入 SEO 标签与 JSON-LD + 生成 sitemap/robots/404/跳转桩 |
+| `tools/prerender.mjs` | **构建脚本**：预渲染 151 个页面 + 注入 SEO 标签与 JSON-LD + 生成 sitemap/robots/404/跳转桩 |
+| `tools/fetch_news.mjs` | **新闻抓取**：公开 RSS → 英文/时效/相关性/去重过滤 → `content/news.json`；源失败或条数过少时不覆盖旧数据 |
+| `.github/workflows/news.yml` | **定时更新**：每 6 小时抓新闻 → 重建静态页 → 自动提交推送；访客端始终只读静态 HTML |
 | `tools/check_seo.mjs` | **SEO 体检**：标题唯一性、canonical 自指、JSON-LD 合法性、死链、h1 唯一、sitemap 一致性 |
 | `tools/check_data.cjs` | 数据合规校验（ASIN 格式、官方图直链、`tag=` 归因） |
 | `tools/clean_content.cjs` | **内容清洗 + 文案重写**：清脏规格、清伪品牌、从标题补真实参数、调用文案引擎重写 pros/cons/verdict |
@@ -130,6 +135,25 @@ npm run check        # SEO 体检，必须全绿再推送
 对测评站是致命的信任损失。
 
 ---
+
+## 新闻模块：自动更新与版权边界
+
+`content/news.json` 由 `tools/fetch_news.mjs` 自动生成，`.github/workflows/news.yml`
+每 6 小时跑一次：抓公开 RSS → 过滤 → 重建 151 个静态页 → 提交回仓库。
+因此**访客拿到的是纯静态 HTML**，没有运行时请求、没有 API Key、没有数据库，
+换任何静态托管平台都能直接跑（只有 GitHub 上靠 Actions 定时刷新内容）。
+
+版权处理是刻意的保守设计：
+
+- 只存 RSS 里公开存在的**标题、媒体名、发布日期、原文链接**；
+- **不抓正文、不抓图片、不做镜像**，每页配的「背景提示」是本站原创句库；
+- 标题一律 `target="_blank" rel="nofollow noopener noreferrer"` 指向原媒体；
+- 中文标题直接丢弃，只保留英文，且必须真的提到华强北/深圳电子产业；
+- 页面底部声明版权归原作者，并提供移除请求入口。
+
+想手动刷新：`node tools/fetch_news.mjs && npm run build`。
+想改频率：改 `news.yml` 里的 `cron`。想停掉：把 `.github/workflows/news.yml` 删掉即可，
+站点会继续显示最后一次抓取的静态内容。
 
 ## 上线清单
 

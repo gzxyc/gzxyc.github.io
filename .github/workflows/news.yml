@@ -1,0 +1,52 @@
+name: Refresh Huaqiangbei news
+
+# 每 6 小时抓一次公开 RSS，重建静态页面后提交回仓库。
+# 访客端始终是静态 HTML：没有运行时接口、没有数据库、没有第三方 CDN。
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: huaqiangbei-news
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch headlines
+        run: node tools/fetch_news.mjs
+
+      - name: Rebuild static pages
+        run: node tools/prerender.mjs
+
+      - name: Verify SEO output
+        run: node tools/check_seo.mjs
+
+      - name: Commit refreshed pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No news changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh Huaqiangbei news [skip ci]"
+          git pull --rebase origin master
+          git push origin master
