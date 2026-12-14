@@ -65,7 +65,8 @@ function inner(block, tag) {
   return decode(stripTags(m[1].replace(/^<!\[CDATA\[/, '').replace(/\]\]>$/, '')));
 }
 
-const CJK = /[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af]/;
+/* 中文/日文/韩文及常见非拉丁字母一律不收，保证页面与来源名都是纯英文 */
+const CJK = /[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff\u0900-\u097f\u0e00-\u0e7f]/;
 /* 必须真正指向华强北/深圳电子产业，不能因为标题里有 chip / robot 就收进来。
    否则会变成泛科技新闻站，既偏离主题又拉低 E-E-A-T。 */
 const RELEVANT = /\b(huaqiangbei|shenzhen)\b|\belectronics?\s+(market|hub|district|trade|wholesale|street)\b|hardware silicon valley/i;
@@ -106,8 +107,8 @@ function parseFeed(xml, feed) {
     }
     title = title.replace(/\s+/g, ' ').trim();
 
-    /* 语言与相关性硬过滤 */
-    if (CJK.test(title)) continue;
+    /* 语言与相关性硬过滤（来源名也必须是英文，否则页面会冒出非英文媒体名） */
+    if (CJK.test(title) || CJK.test(source)) continue;
     if (title.length < 24 || title.length > 190) continue;
     if (!RELEVANT.test(title)) continue;
 
@@ -207,4 +208,5 @@ const data = {
 };
 fs.writeFileSync(OUT, JSON.stringify(data, null, 1) + '\n', 'utf8');
 console.log(`已写入 ${items.length} 条 → content/news.json（旧数据 ${(previous.items || []).length} 条）`);
-console.log('最新：' + items[0].date + ' · ' + items[0].source + ' · ' + items[0].title.slice(0, 78));
+console.log('样本（前 5 条）：');
+items.slice(0, 5).forEach((n, i) => console.log('  ' + (i + 1) + '. ' + n.date + ' · ' + n.source + ' · ' + n.title.slice(0, 78)));
