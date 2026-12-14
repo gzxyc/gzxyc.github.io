@@ -1,18 +1,8 @@
 {
- "fetchedAt": "2026-12-14T05:38:26.621Z",
+ "fetchedAt": "2026-12-14T05:44:35.734Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
-  {
-   "id": "2026-12-09-2026-global-ai-conference-gaic-to-take-pla",
-   "title": "2026 Global AI Conference (GAIC) to Take Place in Shenzhen on December 22",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVS1GY090eWNWdWF5OWxKZWwweGY0N1BsRG9PcFA5QnFPTXUyU3FSV00zUzhxRWtXZ293Z2FYekZUNVdmQ1U4aGFYbVJpR1JIckNDOUlTVGVNcTBIcUY2dkJZLVViWkxqTXh1d3AxUGRyLV9qaTdNaEx6YXE4SUxMbkNwRTlxdktHS1ExZ2N5VnBneGY5T0VOTVFkNmFETTJGdUdBaUhWTUVtbFJ3Q090T19ZcTlDNWYta19YV1poNHBWcDYtOGM5RkFNNmNVZ2lTQVdnMlVacmxMS00?oc=5",
-   "source": "GlobeNewswire",
-   "sourceUrl": "https://www.globenewswire.com",
-   "date": "2026-12-09",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
   {
    "id": "2026-12-07-company-proposes-shenzhen-electronic-produ",
    "title": "Company Proposes Shenzhen Electronic Products Supply Chain Subsidiary",
@@ -22,26 +12,6 @@
    "date": "2026-12-07",
    "topic": "Components",
    "note": "Component supply is the upstream signal for almost everything sold downstream."
-  },
-  {
-   "id": "2026-12-02-i-want-to-make-translating-glasses-from-or",
-   "title": "\"I Want to Make Translating Glasses\": From Order to Prototype in Shenzhen's Component District, Huaqiangbei",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f80d26b674228bc91442e9a75a82f&url=https%3a%2f%2fnote.com%2fgiver_yuta%2fn%2fn99640b001270%3fhl%3den&c=184391483608621435&mkt=en-us",
-   "source": "News outlet",
-   "sourceUrl": "",
-   "date": "2026-12-02",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
-   "id": "2026-12-01-global-innovators-gather-in-shenzhen-beyon",
-   "title": "Global Innovators Gather in Shenzhen | BEYOND × muShenzhen Event Turns Overseas Chinese Town Into a Viral Hotspot",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93ZW5wR1E2LVBpRWR4TVBQWDBQTk1Qc2JIRmNDcExtLWROcm05aE9iSjhldjB4RjZVNEVoTXkzRk5iZDl6RlFuWjJITThHREpJZFI4?oc=5",
-   "source": "36Kr",
-   "sourceUrl": "https://eu.36kr.com",
-   "date": "2026-12-01",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
@@ -74,16 +44,6 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-26-why-more-american-tech-startups-are-ditchi",
-   "title": "Why more American tech startups are ditching Silicon Valley for China’s Shenzhen",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDBTakxSOWVQYjJrekllWDlST0E4X1d0aFpwMURLZU81YlZXdk9xOHRSQXdyYnlPYUI3NmV6aEZLYU5KRDNIdlViaGRxcndYcF9lY2xRSGxCajlQbWE0WlNCMVU5cVI4X1FmQlZXa25QOU84SHRzcTlLcjVweVBsLTdZOA?oc=5",
-   "source": "AOL.co.uk",
-   "sourceUrl": "https://www.aol.co.uk",
-   "date": "2026-11-26",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
    "id": "2026-11-25-blackwell-b300-in-china-huaqiangbei-prices",
    "title": "Blackwell B300 in China: Huaqiangbei Prices Hit $3M+",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHB2RUt1LUt5TFBLblNCN29TNVp5MTJKcUtWRUxueDdPNWhOb1JFZXZncmczWFdqNWJlS09kc1BZT3J1V25LM1BQRC1INjkwTXAyNUlKZlJlMDVrTEdZclE3OUsweUFkMXVDeDlaLXFaeWliZm91bkVyMU15RVdCdTdFdlpBay01YzZUUTA2SzFNbjBIRFA0Zkw0LUZpWVBLR0E?oc=5",
@@ -114,16 +74,6 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-21-shenzhen-captivates-global-visitors-amid-a",
-   "title": "Shenzhen captivates global visitors amid APEC week",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0djdteUR6WUhfdEl0bFFJaVVqd0ZrLWpJaVVfT2ZaVk16Q2s4Y1pxcnB6RjhpcmVOYkgtem9RYXFSdUgzYnkxYkNoSFg2SUlCLUQzNFdOekNMQQ?oc=5",
-   "source": "chinadailyhk",
-   "sourceUrl": "https://www.chinadailyhk.com",
-   "date": "2026-11-21",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
    "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
    "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
@@ -132,16 +82,6 @@
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
-   "id": "2026-11-20-2026-apec-leaders-shenzhen-outlook-buildin",
-   "title": "2026 APEC Leaders’ Shenzhen Outlook: Building an Asia-Pacific community to prosper together",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUJiSWpGOGdNc1V1YXY1VTZHSExBWnVuSnliaEFhMll0TW1BT1FMYnpTSFA0RnV6Vm9VSmVVODlxNmszbmpST1UtRlpUaFM0TXJmTndEWkRTTXRSZ3h5S19nMXlDdTZXd25aMkNVVEdhMEVJd2xRalllekZPZ244aWxxNTFrWXp1UzNyNzJ4cm84UDVocWs1a0RzQk44OVNrbTBMTjJ5aVk5QmFE?oc=5",
-   "source": "The Sun Nigeria",
-   "sourceUrl": "https://thesun.ng",
-   "date": "2026-11-20",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-20-apec-shenzhen-venue-turns-into-a-showcase-",
@@ -174,26 +114,6 @@
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
   },
   {
-   "id": "2026-11-19-shenzhen-driving-forward-manufacturing",
-   "title": "Shenzhen driving forward manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vVlMwZTFqTHBEY0hpRTROLXpqMlZyMW1WdktzNjBKanZmVC1HUTNRd0Z1VGQwQkpkNE84ZmhnalJvcUlNQUZCc3VMQTZodWQ2YV8yTklxR1k4cUhMdGNNSHN2Z2hhUktOTXBNV3RybXlsSU4yR1NMSm90bkRTZw?oc=5",
-   "source": "China Daily",
-   "sourceUrl": "https://www.chinadaily.com.cn",
-   "date": "2026-11-19",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-19-shenzhen-s-longgang-district-builds-an-asi",
-   "title": "Shenzhen's Longgang District Builds an Asia-Pacific \"Super Proving Ground\" for AI Innovation",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeGJWSk11Rk53dWpCUlRWU3JCb0Fhd3N6RXhJempubXVpVUxwYTY5TE1ScENHT0p6b1VadkZFSnpSbUdXYkd2bXFVcjNXT3daTkZDak96RGQ0MWtoc3BzN2E5d3RINXUtX1psa2tRZUhjVG9udXBZcWpMZ1VoSXEyV2U4WVRxVmJQOGtzdWc1dHlrTGhQdHlyUll6M1dQMGRPcDhZWVJiR0JzUVV5OEdMSXhGRmRaazVCWUdxLWd6WDdlLUt3YUo0YmZxbzFrazV5d0VoZHZhbTgyaG8xbk5FdmxxemVScE1haV84VmozbmpIdk9OUHAyaXpKYVl5RnVCM0NKZXBoY1pvNmxwcmEwVC0xblZqZWhIRDZF?oc=5",
-   "source": "WBOC TV",
-   "sourceUrl": "https://www.wboc.com",
-   "date": "2026-11-19",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
    "id": "2026-11-18-meet-the-world-in-huaqiangbei-global-buyer",
    "title": "Meet the World in Huaqiangbei: Global Buyers Talk About 'China Opportunity'",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWEpsVjJSRHNfUGxzcHkzdGNlOFRBSVNibWR1NDcyVlpubzJQSUljal9IcG9VYjdiVGJaN0tISzZDTkxLT3EyNGdfMW5wNExPdnhZQ0N5ZTM0Q1FKY0ZfNFZmX3FMSUpIa0I3YlROWXc5YWtrZEpISXpXaUQ?oc=5",
@@ -204,51 +124,11 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-18-shenzhen-s-tech-sector-takes-centre-stage-",
-   "title": "Shenzhen’s tech sector takes centre stage as city preps for Apec spotlight",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkc2ajVlcVNvWjRBMC1oT1piZzhncEwteWZtNkp3Z0MwOUtBT2RqUEN2NVhzaWpoUmpiYkF1V1F5bWplSXMzOGVROTd0SlVPekNOMHVMNFYyRVl3VU9vM3poM1IxMnh5S09URVg3bjFMYjBSNnRLTjN5YnR3VW5hZlA5UjVNZUU5MjNCaF9zMU13Uk5XZ1V3SEZvdlVzYlpMdmNVY24yazhEVE0zSEVGT0VDV1dIZzhlS1cwa2trLTc5QdIBwgFBVV95cUxQenZPRXZhaW9pMnRxUUlZZ1BCTVhHNndUdFgyVE03d1pSQV92SmNzbnktZFNoa0M3ZVRqSE1yYllVT1o3c0RMaXlXVHBBY2ZEM0JxSi1ZNkowdllmVjRfNlJ1U1JIelhhRlM3bFAyeG0zV1dKZzBJQlpkQXJ3dGh1cFNnMGRxZEpFUUQ3Sll2TUc2ZDNsVkotb0swSF9yazZZV2JpWmVIRzc0YnJkamNhN29ybmFZOUhCXzFPUFZtV0UzQQ?oc=5",
-   "source": "South China Morning Post",
-   "sourceUrl": "https://www.scmp.com",
-   "date": "2026-11-18",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-18-practitioners-insights-from-blueprints-to-",
-   "title": "Practitioners' Insights: From blueprints to the Asia-Pacific stage: How Shenzhen’s innovators turn ideas into reality",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wemtOc0J1cWdxUzB1Vmtfa0ZZbkNybkpJTGhQV1l1THR6dmc3cXYwSUpsanl4WjBXNHFFcFFXWVZvVXctZk8wU1prUFZodDF2Ukx5c20zb2paeV9JYzZTdE1n?oc=5",
-   "source": "Global Times",
-   "sourceUrl": "https://www.globaltimes.cn",
-   "date": "2026-11-18",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-18-at-apec-in-shenzhen-tcl-china-star-s-singl",
-   "title": "At APEC in Shenzhen: TCL China Star's single screen drives 300 billion yuan in investment as printed OLED enters mass production first",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PVjJjak1oYTZ3VmlBLUtkcDI4c2NZeUQ0eFd1dUVzWkxSMUxfblZTRXBNZmJreVJjZzg3UkQ4b3c0Z2JJYVFuSkI2ZE14cUo0VWM0dHk4RjFVWUlJd29SMFhhUkRNTDFNQVFUVTdMTzVqaElpSUE?oc=5",
-   "source": "BigGo Finance",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-11-18",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
    "id": "2026-11-17-with-apec-summit-looming-shenzhen-s-huaqia",
    "title": "With APEC Summit Looming, Shenzhen's Huaqiangbei Sees International Orders Jump 30%, Merchants Seek Mutual Recognition of Rules",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IVG9xQkswWkRUelIyTUt3TEhkWVVpN1RGcm53ZWc0WXVDbk5xb1owZW04LVhPSzFkVDJZZWtUeW5wZF91c0hpYk9QRHhoU0hlaVZrbUpNWHFleVpfV3Zyel9WMVo2TE80QnBXWXgtYndwLW44aUE?oc=5",
    "source": "BigGo Finance",
    "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-11-17",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-17-apec-meeting-2026-digital-signage-in-shenz",
-   "title": "APEC Meeting 2026: Digital Signage in Shenzhen",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX1BJbnJpVDd4WEpWMldhbXhuaWVSdkZpd0NHdi1pN0wwbUQ1S0lrWHU4OW40SVJvWVFFbGFQYXlNS2RreGktTjJheXpqb09BNVNERWk2SjZxY3V5eWdzNFp4MThld2FzejlSOFM4TEc1OExyYXl3SkRZX21va05YQWhRZWpRblZSSmt1Ml93cnVsbVYtekE?oc=5",
-   "source": "Sixteen:Nine",
-   "sourceUrl": "https://invidis.com",
    "date": "2026-11-17",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
@@ -274,26 +154,6 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-16-isle-2026-1-000-exhibitors-80-000-m-in-she",
-   "title": "ISLE 2026: 1,000+ Exhibitors, 80,000 m² in Shenzhen",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWXNjd0cxRElpLXh6RkpDSV9NbVJjOF9udnNaTVVJMkh1bFRaZG1ZRk5aV3VpZ1JMMlNBUi16ZjktVWhFZUVjSVlSX0JPa00xMUE1UXJ2ZjZJUElSUDdxVmpaWnhmWENLUVA2U19KMXZXYVd6YXpNbk5uSnpBSG1iMmx4a1U0aGVTd28zWg?oc=5",
-   "source": "shattered.io",
-   "sourceUrl": "https://shattered.io",
-   "date": "2026-11-16",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-16-apec-2026-in-shenzhen-what-to-expect-from-",
-   "title": "APEC 2026 in Shenzhen: What to Expect From the Leaders’ Summit",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzZ4OFNDZk42STBuSktkOHc5ZDNSVGhnRWpVMGVDSWZTZjc4aXBERVdKbkI5MGRIbEJrYXRKMWZxSnk4a3JVazRtUnR4SGhnejczcUZyV2ltUUpTQUwtMDl4ZDFlcTNlQ211T3I3cVpMMGNpVEdsNG1vMVc5MmxFUGw2cE1WT3I1MnM4Z05ENzhrd1hCU1kyM2hKendIbzRT?oc=5",
-   "source": "Modern Diplomacy",
-   "sourceUrl": "https://moderndiplomacy.eu",
-   "date": "2026-11-16",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
    "id": "2026-11-15-shared-future-for-asia-pacific-shenzhen-s-",
    "title": "Shared Future for Asia Pacific: Shenzhen's comprehensive supply chain helps tech entrepreneurs turn ideas into reality",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aam82bks1ZmNucl9wbjFkSFluTmplb01vV256dUI5S2JwUW5EdnJUWnF2QVN4VzhDT3dfYkJic1p3ZDFNZzJkTUowb3lNSHJ5eUdnRVBlem1qRDM0V09NeWFnQzB3M3FXVGFUMGtBLVRYTXFxd0tsRg?oc=5",
@@ -302,6 +162,96 @@
    "date": "2026-11-15",
    "topic": "Components",
    "note": "Component supply is the upstream signal for almost everything sold downstream."
+  },
+  {
+   "id": "2026-11-13-apec-in-shenzhen-intl-visitors-hunt-for-cu",
+   "title": "APEC in Shenzhen: Intl visitors hunt for cutting-edge tech in Huaqiangbei's 'China Haul'",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUFIzMTQxUmFzOXYwN3hHZ2hHUTkyaVZHdThOMjJUZGFfdWpzZVJ6NDB1OExTWkZRQmo1SUFqbS1ZM3ZseGlDdk5xMS1leGIxOWczbVdKby0xeXFZakZhNmU2OTVJSU8zSHBQcy1ISzVxWnZqREdfWWliUmNnZjlyc3Bn?oc=5",
+   "source": "China Daily Global Edition",
+   "sourceUrl": "https://global.chinadaily.com.cn",
+   "date": "2026-11-13",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-13-pantera-partner-s-shenzhen-field-research-",
+   "title": "Pantera Partner's Shenzhen Field Research: China Accounts for 90% of Global Humanoid Robot Output, With Software Weakness the Biggest Hidden Concern",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WZVFIanVicTRxb3pyYmtvdmQ2cHZWdFZLZ082RWpJVnpfQTBSS25NUVZOTzRkaTVzMWFDNXR5UVQ0ZjNBVHpJLU5mbUtoUVhfX3RfSEVMQkRpVmR0d1FrYjcxQ1lRNUEwZVVWUTE4RDVtMXI3V2c?oc=5",
+   "source": "BigGo Finance",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-11-13",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-11-tracing-apec-s-imprint-in-shenzhen-china-s",
+   "title": "Tracing APEC's imprint in Shenzhen: China's No. 1 electronics street",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kWDA5ZS1MU29lR2x2TUJxWWIxSGZxTmJEX3B5X2o0ZkUtaXlXSk8xc0VDa0hfNW92WTdoQ0loQWdfUlFKVURVSHVjWDRFNHMxMjVnd1NaVlktRUZleHBFa3BpYy1SRGNSekh5STdDRHZHMkZhc0g2X2NMMzE?oc=5",
+   "source": "Xinhua",
+   "sourceUrl": "https://english.news.cn",
+   "date": "2026-11-11",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-10-31-shenzhen-s-electronics-hub-finds-new-globa",
+   "title": "Shenzhen's electronics hub finds new global audience ahead of APEC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VSVFCTExpbWF3STJtd3NPcV8xS2xTeWVMbXlyVFNhUVZnWGg4QkpjSXJZdk5Ia3hiZm5nYVNudDloc2FiTDZPRGNBQWJHRVlVRk9QbXBxRjAtU3lBZUVEV1hLNnpxOE44b2RjSkRoUUI1dTFoZ2pDNDgxWXo?oc=5",
+   "source": "Xinhua",
+   "sourceUrl": "https://english.news.cn",
+   "date": "2026-10-31",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-10-27-desktop-robot-startup-cybopal-secures-inve",
+   "title": "Desktop robot startup CyboPal secures investment from TCL and Shenzhen Capital Group",
+   "url": "https://technode.com/2026/10/27/desktop-robot-startup-cybopal-secures-investment-from-tcl-and-shenzhen-capital-group/",
+   "source": "TechNode",
+   "sourceUrl": "",
+   "date": "2026-10-27",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-10-26-china-s-huaqiangbei-graphics-card-prices-s",
+   "title": "China's Huaqiangbei graphics card prices shift daily: RTX 5090 tops 50,000 yuan as AI chip scramble drives up PC build costs",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ckh2M1BnT21iUHpSaHZUbHVKVnlzWklubDc3aFpVMzFITXF0SjJmQUhyY1hxVXJMRWtmazlzVFp0b3RLUldidDh5Y1FEZ1pjcW1FNGZFN1J2WjZ6bUZKZTA1V0hMdVNaLXo5Mlhtb1ZGVjFrOUE?oc=5",
+   "source": "BigGo Finance",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-10-26",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-10-24-nvidia-rtx-5090-gpu-exceeds-rmb-60-000-in-",
+   "title": "NVIDIA RTX 5090 GPU Exceeds RMB 60,000 in Huaqiangbei Amid Production Rumors",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5adUlJVEQ2N2RyVmJ4ZTl0WFJGejc5N3hJNWpmSlhURUtHS0RTNm0zalo5N1RyUGQyVy15QmxmVlJfaXdtbzVEQmJSSE5HTU1tWTZaNkE2X2VvUlpLMHFfMENSdWM0dGEtVnJLci1DVUZ2alFRSkNpYmoxVTlpQWhwSElkUFFGcGRad2JhUXI4ZllhV0VxVEk5b01QdWpCZnpDU0VjRDJNSGlxbDFEaFRB?oc=5",
+   "source": "KuCoin",
+   "sourceUrl": "https://www.kucoin.com",
+   "date": "2026-10-24",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
+   "id": "2026-09-23-why-shenzhen-s-huaqiangbei-is-attracting-g",
+   "title": "Why Shenzhen's Huaqiangbei is attracting global tech makers?",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkxFVlFDa2s4Q0I0OGw3ck1YYk9sUE5TekZ1ZnBQYWhYTjl2MnJxTGJNc2cycTA5ckF5b2ktMzhZemMwVzBvdlFkai1zUk9Hc0tKQ1IzeXc1NVJpbkxlcU5WZWZXWG1Rbmp1T0pTa3FlVlk3cE1jYVVtXzJZS0ktQks5Q1E1UlNKbUlIUm1GSk1PbGpnYUc4RF9heWg0Rmd1M1Y4Ym9tQjFBc1dBeHFiR3lqZDlNTXJX?oc=5",
+   "source": "CGTN",
+   "sourceUrl": "https://news.cgtn.com",
+   "date": "2026-09-23",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-09-19-china-s-shenzhen-futian-launches-greater-b",
+   "title": "China's Shenzhen Futian Launches Greater Bay Area Smart Hardware Innovation Center; Spark Conference Draws 400+ Projects Across Two Tracks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZG1Vc2wzdjM2anRwYXRZUDJXZjFkNzRQTmlTdFNVZjA4QlhCeUN0WkZVMVRfbWFhSkp0M2VZVzhnek04Nmk5T05CWHlyVW5sWlZtcFhrWVkyUlFOTEJ5Tmx2MFB5Zlc3RXNMa3RaSElzVGVEUmc?oc=5",
+   "source": "finance.biggo.com",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-09-19",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
   }
  ]
 }
