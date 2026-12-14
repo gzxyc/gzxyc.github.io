@@ -70,6 +70,10 @@ const CJK = /[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff\
 /* 必须真正指向华强北/深圳电子产业，不能因为标题里有 chip / robot 就收进来。
    否则会变成泛科技新闻站，既偏离主题又拉低 E-E-A-T。 */
 const RELEVANT = /\b(huaqiangbei|shenzhen)\b|\belectronics?\s+(market|hub|district|trade|wholesale|street)\b|hardware silicon valley/i;
+/* 只写「深圳 + 电子/硬件」才算华强北相关新闻；纯城市活动、会议预告不算 */
+const TECH = /electronics?|huaqiangbei|hardware|chips?|semiconductors?|components?|drones?|robots?|gadgets?|devices?|smartphones?|supply chain|consumer tech/i;
+/* 抓取来源不明的条目不收：无法给出可核查的署名，版权链也不清楚 */
+const NO_SOURCE = /^(news outlet|unknown|n\/a)$/i;
 
 function topicOf(title) {
   return TOPICS.find((t) => t.re.test(title)) || DEFAULT_TOPIC;
@@ -109,8 +113,9 @@ function parseFeed(xml, feed) {
 
     /* 语言与相关性硬过滤（来源名也必须是英文，否则页面会冒出非英文媒体名） */
     if (CJK.test(title) || CJK.test(source)) continue;
+    if (NO_SOURCE.test(source) || source === 'News outlet') continue;
     if (title.length < 24 || title.length > 190) continue;
-    if (!RELEVANT.test(title)) continue;
+    if (!RELEVANT.test(title) || !TECH.test(title)) continue;
 
     const d = new Date(pubDate);
     if (Number.isNaN(d.getTime())) continue;
