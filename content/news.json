@@ -1,8 +1,18 @@
 {
- "fetchedAt": "2026-12-15T00:17:24.974Z",
+ "fetchedAt": "2026-12-16T01:50:25.299Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
+  {
+   "id": "2026-12-15-research-on-the-huaqiangbei-shanzhai-knock",
+   "title": "Research on the \"Huaqiangbei Shanzhai (knockoff) Mobile Phone\"",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWxMbDJVSlFaMjhveUFTRnlLRjBGUF9CMmZQQXBfeGZBVWRaR2FlazNkMEQ2TDNhYk85cEpCWWl4X19jR3N2X1VMMUlUc3lFRnVpSElfWXlIM2hpQm16NnNfb0haOEszeDY5N0hsRnpNOHFlTWtCd0pIaEFrVkN1Wm1BZmxncEZxeER3?oc=5",
+   "source": "EE Times",
+   "sourceUrl": "https://www.eetimes.com",
+   "date": "2026-12-15",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
   {
    "id": "2026-12-14-is-shenzhen-s-huaqiangbei-gadget-mecca-wor",
    "title": "Is Shenzhen’s Huaqiangbei gadget mecca worth the trip? We pay it a visit",
@@ -24,9 +34,19 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
+   "id": "2026-11-28-uae-tourist-s-huaqiangbei-haul-six-tech-gi",
+   "title": "UAE tourist's Huaqiangbei haul: Six tech gifts for just 1,200 yuan",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuLWxXUkd6ajU4SEEtcVFzcl9iNThPTFF1VGRfSXV6bVNUTGl6U3ZLQW5qYl9zRUpadk5KcUhnNGc3YjNWX1ZyWU4wZmNzeU1heFdMaEU0UzhDTGRmWEtYRzFXc1k5UQ?oc=5",
+   "source": "Guangdong News",
+   "sourceUrl": "https://www.newsgd.com",
+   "date": "2026-11-28",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
    "title": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR?oc=5",
    "source": "South China Morning Post",
    "sourceUrl": "https://www.scmp.com",
    "date": "2026-11-27",
@@ -64,6 +84,16 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
+   "id": "2026-11-25-licensable-video-china-foreign-visitors-sn",
+   "title": "Licensable video: China: Foreign visitors snap up hardware products at S China's electronics hub",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPc3NUUjNaTzlmMlBhV3cydFZneUNvQ1RIa1REQ3JsWVVMbEkzU2tUbE4zQkNsb2NlRVlramQtVVJudFBlc2dmMGdnNEZ2bkNfRjNpSHFLVUZ0X21OMWtEaXhKWEdvOFBnMGxIQ3hlQm16N0RoaExuSC0xcXl0ckU1ZTdoTU5wM1Q2TXhjQ1RpTzdRWTJheE1iQzhFbUt2a2ZZRjhtUmdIU0xMYldoaElYQWQ3TnVkN1l6TlpMel9oeFdqV2JGR2pYOThuVEhadGctVUpXdXdnTVBleUVZM0FscWpjbmN5YVcza2hwQnkyTXQ5NXg1anQ3UnFMMWs?oc=5",
+   "source": "Reuters Connect",
+   "sourceUrl": "https://www.reutersconnect.com",
+   "date": "2026-11-25",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
    "id": "2026-11-24-show-me-china-my-shenzhen-diaries-ep-2-hua",
    "title": "Show Me China | My Shenzhen Diaries (Ep.2): Huaqiangbei: No. 1 electronics street in China",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42NXplaTBsa2tFOE01LUNSSGtmVGlwb0pkTlRGMXZqMlVrMks2Z21fTnRXWEZYbDJMRjZBTF8tQ25FZS0wSnVPNWxSRUFwWk1wLUhCeTZ2MzZFLXdqMFB0Z3NBZUdMVHppNld6WC1TRXNrQTlJSUhsUTBrSks?oc=5",
@@ -94,29 +124,9 @@
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
   },
   {
-   "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
-   "title": "Shenzhen's Longgang Showcases AI And Robotics Development",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
-   "source": "BernamaBiz",
-   "sourceUrl": "https://bernamabiz.com",
-   "date": "2026-11-20",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
-   "id": "2026-11-20-apec-shenzhen-venue-turns-into-a-showcase-",
-   "title": "APEC Shenzhen Venue Turns Into a Showcase for Chinese-Made Hard Tech: Robots Brew Coffee, Laptops Weigh Just 980 Grams",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aX2NjSmxYU0tlQWNPWjdqM0RrcERVOGFJM05UZHBHRFY3MGl3WTl1NVJYcklTY05hYjRWeV83amN2UGQ3TW9tT3E3R29NQ3RGbGcwUkhnU01QczJQT0lTcjV4SU45S2ZDME1wN0FPM01ET2tWUkE?oc=5",
-   "source": "BigGo Finance",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-11-20",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
    "id": "2026-11-19-global-visitors-go-on-a-shopping-spree-in-",
    "title": "Global visitors go on a shopping spree in Huaqiangbei during APEC",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NDFBV1ZlWFdUTHoweU1DeXhpYjJEa19zLWp5M05mQUcyVnp5OHdSRnd3aUJTcFJ1ZGJoc1NUSzFoelQyZVEtSU5mQnp2TTZ5UEJzbmRIOHY4TFJyMDQ3NdIBXEFVX3lxTFBDMTRJVjhWX2JPRUR1ZzJROFJUTUtNLVRUVko0Y2pLaU02MlZDUTZyZDJYUEo3SERvU2VLZVVrQjdYX3E3NzJ4U1U4SHlydkY1Q01rNGcyYVVOcG1k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5U3FTUjNoZmpqellKVy0ySVNucnNHZlN1aU5nNUk3Wnk5MmJSM2E0UFlPVjNiZlFkM1h1OWJsQl9Ickl2S2hpVEVHZWgyZlNnYjRfYmtfMnhXQjljQ1prS9IBXEFVX3lxTFBDMTRJVjhWX2JPRUR1ZzJROFJUTUtNLVRUVko0Y2pLaU02MlZDUTZyZDJYUEo3SERvU2VLZVVrQjdYX3E3NzJ4U1U4SHlydkY1Q01rNGcyYVVOcG1k?oc=5",
    "source": "Modern Ghana",
    "sourceUrl": "https://www.modernghana.com",
    "date": "2026-11-19",
@@ -184,12 +194,12 @@
    "note": "Component supply is the upstream signal for almost everything sold downstream."
   },
   {
-   "id": "2026-11-13-apec-in-shenzhen-intl-visitors-hunt-for-cu",
+   "id": "2026-11-14-apec-in-shenzhen-intl-visitors-hunt-for-cu",
    "title": "APEC in Shenzhen: Intl visitors hunt for cutting-edge tech in Huaqiangbei's 'China Haul'",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUFIzMTQxUmFzOXYwN3hHZ2hHUTkyaVZHdThOMjJUZGFfdWpzZVJ6NDB1OExTWkZRQmo1SUFqbS1ZM3ZseGlDdk5xMS1leGIxOWczbVdKby0xeXFZakZhNmU2OTVJSU8zSHBQcy1ISzVxWnZqREdfWWliUmNnZjlyc3Bn?oc=5",
-   "source": "China Daily Global Edition",
-   "sourceUrl": "https://global.chinadaily.com.cn",
-   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xVnRscnR1RnFpM2pIWUlRYzdseFpBVjI3WlBMY3ZrOVZBV1lUMjBiWTdTOGxFNUROVDV4c2JiY3dVbHhlSk5tQlVsUFlESmdEb1lhSVM3QVlaQWxTckNDVDJLSnBzal9nSzE3ck5fWml0cWpZREZBb2ZCZkFPdw?oc=5",
+   "source": "China Daily",
+   "sourceUrl": "https://www.chinadaily.com.cn",
+   "date": "2026-11-14",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
@@ -252,6 +262,16 @@
    "date": "2026-10-24",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
+   "id": "2026-09-24-global-makers-in-shenzhen-huaqiangbei-mark",
+   "title": "Global Makers in Shenzhen: Huaqiangbei market links international ideas with China's tech ecosystem",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMblcwcDRFZDctcmczN1JMNWk0OXhDQWt4Vl9GbDZqTXhTcjc0N3ZPMVpNcUFIdHBRX2pyS1V3NXNVaWV0MGlvbnFoRkY0VE5vVXFncjBnaVpxZW0wa1gtcWp5NktyS0VwZ19XZi1wZnZ3VmxsM2FQag?oc=5",
+   "source": "CGTN",
+   "sourceUrl": "https://news.cgtn.com",
+   "date": "2026-09-24",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-09-23-why-shenzhen-s-huaqiangbei-is-attracting-g",
