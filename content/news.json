@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T23:43:45.951Z",
+ "fetchedAt": "2026-12-17T04:24:49.075Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -17,7 +17,7 @@
    "id": "2026-12-14-is-shenzhen-s-huaqiangbei-gadget-mecca-wor",
    "title": "Is Shenzhen’s Huaqiangbei gadget mecca worth the trip? We pay it a visit",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2I3NnNjSXFlQllhdEJZQjk5Uk45Zjh3ZUszWXhyMDdxNXVzTVVraTVGYTZIZWl1WDl6eTFzbkIzWEVTMWJ5NUdNVzlQM3VEUWlOeVVSdElqZGphSVUtWklmY3hMaVoybUZwOUZXb1djY0pJTXZVV2ltMFFDbzA0MTByamhsV2pNcEFkRFBvRk5MLXNfRk9rVHVTNUpmYndpcS1WLU83YmlvRFp4YTdxVURZX2dMMUVvRTJfbkJxM3rSAcABQVVfeXFMUHd6amtRVVc4a2Y0ai1tOERMLW1wNk5lbmJzWFFTRk1iNFRYQ3ZDM082RU1MdUZmMFJqTGJmbXhoMVNHby1uZ09Seks1dFVOWmNmSlpzZlBBRTJZUExpdkY1MmZpOHVOYnJnSmowanhVR3J6c2ZTcU04RzI0aFZiWkhna3hDUmZHOGNCWUNpdndMVm5wWUpfRFJKdHBrMUJEUkVyMmJWT0VxZXdvRjVQdkVnMTZ3cTZQdVp1R18tQVdq?oc=5",
-   "source": "South China Morning Post",
+   "source": "SCMP",
    "sourceUrl": "https://www.scmp.com",
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
@@ -47,7 +47,7 @@
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
    "title": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
-   "source": "South China Morning Post",
+   "source": "SCMP",
    "sourceUrl": "https://www.scmp.com",
    "date": "2026-11-27",
    "topic": "Shenzhen tech",
@@ -252,16 +252,6 @@
    "date": "2026-10-26",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
-   "id": "2026-10-24-nvidia-rtx-5090-gpu-exceeds-rmb-60-000-in-",
-   "title": "NVIDIA RTX 5090 GPU Exceeds RMB 60,000 in Huaqiangbei Amid Production Rumors",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5adUlJVEQ2N2RyVmJ4ZTl0WFJGejc5N3hJNWpmSlhURUtHS0RTNm0zalo5N1RyUGQyVy15QmxmVlJfaXdtbzVEQmJSSE5HTU1tWTZaNkE2X2VvUlpLMHFfMENSdWM0dGEtVnJLci1DVUZ2alFRSkNpYmoxVTlpQWhwSElkUFFGcGRad2JhUXI4ZllhV0VxVEk5b01QdWpCZnpDU0VjRDJNSGlxbDFEaFRB?oc=5",
-   "source": "KuCoin",
-   "sourceUrl": "https://www.kucoin.com",
-   "date": "2026-10-24",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
    "id": "2026-09-24-global-makers-in-shenzhen-huaqiangbei-mark",
