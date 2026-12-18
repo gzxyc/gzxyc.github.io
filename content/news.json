@@ -1,8 +1,18 @@
 {
- "fetchedAt": "2026-12-18T03:43:10.367Z",
+ "fetchedAt": "2026-12-18T11:54:51.572Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
+  {
+   "id": "2026-12-18-global-scaler-leader-shenzhen-cva-innovati",
+   "title": "Global Scaler Leader Shenzhen CVA Innovation Passes HKEX Listing Hearing: Embodied Intelligence and Automotive-Grade Chips Open a New Chapter for Edge AI",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ1lIalVlQXE0a1BLY0lIcEtqM1hVVi1fa3NRTVYxT0RzbVl2TDB5eDJyRlM3cGdyZFdIQndPVFZpUElyT2l3WVdkMG9NNjAyYnFUbEtZMUhWX1JyU0NyaTU3TmlVU1l1S0pxVlA5WnhUMy1MMnVvajNrSUV6ckpjVUNCeVBWVjQ4NVNyNWlJSHNmbDN6NlJHV2IzOFItZm9vQ0p0aExjTVBDNGZVR1ZnQ2xGcy01Ri1Tb0Z2OEpzOTFXMnFRVGQ3bFJoVHA5UmdRR2dJakxocEQzeXU3WmhZT0E0SDNrb3VrcXJCck96eV91bF8tQVNaUmV4UU4xRkktZ0s0blVjbFlaeEVUdWFwZWx0TEdMdGNH?oc=5",
+   "source": "Kosmo Online",
+   "sourceUrl": "https://www.kosmo.com.my",
+   "date": "2026-12-18",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
   {
    "id": "2026-12-16-global-visitors-go-on-a-shopping-spree-in-",
    "title": "Global visitors go on a shopping spree in Huaqiangbei during APEC",
@@ -46,7 +56,7 @@
   {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
    "title": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR?oc=5",
    "source": "South China Morning Post",
    "sourceUrl": "https://www.scmp.com",
    "date": "2026-11-27",
@@ -282,16 +292,6 @@
    "date": "2026-09-23",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-09-19-china-s-shenzhen-futian-launches-greater-b",
-   "title": "China's Shenzhen Futian Launches Greater Bay Area Smart Hardware Innovation Center; Spark Conference Draws 400+ Projects Across Two Tracks",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZG1Vc2wzdjM2anRwYXRZUDJXZjFkNzRQTmlTdFNVZjA4QlhCeUN0WkZVMVRfbWFhSkp0M2VZVzhnek04Nmk5T05CWHlyVW5sWlZtcFhrWVkyUlFOTEJ5Tmx2MFB5Zlc3RXNMa3RaSElzVGVEUmc?oc=5",
-   "source": "finance.biggo.com",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-09-19",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
   }
  ]
 }
