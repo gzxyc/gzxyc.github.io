@@ -1,18 +1,8 @@
 {
- "fetchedAt": "2026-12-19T03:39:11.178Z",
+ "fetchedAt": "2026-12-19T11:24:56.414Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
-  {
-   "id": "2026-12-18-global-scaler-leader-shenzhen-cva-innovati",
-   "title": "Global Scaler Leader Shenzhen CVA Innovation Passes HKEX Listing Hearing: Embodied Intelligence and Automotive-Grade Chips Open a New Chapter for Edge AI",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ1lIalVlQXE0a1BLY0lIcEtqM1hVVi1fa3NRTVYxT0RzbVl2TDB5eDJyRlM3cGdyZFdIQndPVFZpUElyT2l3WVdkMG9NNjAyYnFUbEtZMUhWX1JyU0NyaTU3TmlVU1l1S0pxVlA5WnhUMy1MMnVvajNrSUV6ckpjVUNCeVBWVjQ4NVNyNWlJSHNmbDN6NlJHV2IzOFItZm9vQ0p0aExjTVBDNGZVR1ZnQ2xGcy01Ri1Tb0Z2OEpzOTFXMnFRVGQ3bFJoVHA5UmdRR2dJakxocEQzeXU3WmhZT0E0SDNrb3VrcXJCck96eV91bF8tQVNaUmV4UU4xRkktZ0s0blVjbFlaeEVUdWFwZWx0TEdMdGNH?oc=5",
-   "source": "Kosmo Online",
-   "sourceUrl": "https://www.kosmo.com.my",
-   "date": "2026-12-18",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
   {
    "id": "2026-12-16-global-visitors-go-on-a-shopping-spree-in-",
    "title": "Global visitors go on a shopping spree in Huaqiangbei during APEC",
@@ -72,16 +62,6 @@
    "date": "2026-11-27",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-27-huaqiangbei-the-global-ai-hardware-hub",
-   "title": "Huaqiangbei: The global AI hardware hub",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzaWN4VnZXUktnR2ppanpoWmdwaW9Jb3pKYm9oWVh0bk5mVkdLM1JhenItR1JvNWJVNlRkZDFHVDdva1NOR1h6bVdYZmtRRUowWko5dE1ERmUyU2M0TDdzRjB4cUpldw?oc=5",
-   "source": "Guangdong News",
-   "sourceUrl": "https://www.newsgd.com",
-   "date": "2026-11-27",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
   },
   {
    "id": "2026-11-26-memory-semiconductor-price-surge-global-el",
