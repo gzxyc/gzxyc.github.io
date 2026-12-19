@@ -1,18 +1,8 @@
 {
- "fetchedAt": "2026-12-19T16:26:39.422Z",
+ "fetchedAt": "2026-12-19T20:49:51.408Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
-  {
-   "id": "2026-12-16-global-visitors-go-on-a-shopping-spree-in-",
-   "title": "Global visitors go on a shopping spree in Huaqiangbei during APEC",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnN2hwQnA4NjdaeUJGTzlfWDNfWExVb2lmNGs3RmdpNm9IOVpZbjhzRU5IdkEyeEp3ZFV6RXUtYXBSU01EN3JlUFhTbVBLNnJnVFZEZkprcWZxZVBuOTZDSNIBXEFVX3lxTFBDMTRJVjhWX2JPRUR1ZzJROFJUTUtNLVRUVko0Y2pLaU02MlZDUTZyZDJYUEo3SERvU2VLZVVrQjdYX3E3NzJ4U1U4SHlydkY1Q01rNGcyYVVOcG1k?oc=5",
-   "source": "Modern Ghana",
-   "sourceUrl": "https://www.modernghana.com",
-   "date": "2026-12-16",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
   {
    "id": "2026-12-15-research-on-the-huaqiangbei-shanzhai-knock",
    "title": "Research on the \"Huaqiangbei Shanzhai (knockoff) Mobile Phone\"",
@@ -42,6 +32,16 @@
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
+   "id": "2026-11-28-uae-tourist-s-huaqiangbei-haul-six-tech-gi",
+   "title": "UAE tourist's Huaqiangbei haul: Six tech gifts for just 1,200 yuan",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuLWxXUkd6ajU4SEEtcVFzcl9iNThPTFF1VGRfSXV6bVNUTGl6U3ZLQW5qYl9zRUpadk5KcUhnNGc3YjNWX1ZyWU4wZmNzeU1heFdMaEU0UzhDTGRmWEtYRzFXc1k5UQ?oc=5",
+   "source": "Guangdong News",
+   "sourceUrl": "https://www.newsgd.com",
+   "date": "2026-11-28",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
@@ -94,6 +94,16 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
+   "id": "2026-11-23-apec-leaders-adopt-shenzhen-outlook-to-acc",
+   "title": "APEC leaders adopt Shenzhen Outlook to accelerate digital trade and strengthen Asia-Pacific supply chains",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1pGODFMakJ3OEF5a0FEQ1pDanZfY0JRMkwwR0JPNkN5SEk1emNNRkdISGpBTjNUUmhsVENmNVFuUkprSW8xNGVpMzN1VU1oYVg4MXJxdnA4QkxSaTlhbFl3WUhMZ1BPbTFTcWZQbk9ueEp0cUJuazBMTi1LRGFRelhNZWkzOExDWE5jeUxKRV8zdzFMcXY0R3Z2M1NpLVF0dzdEWjBzUjFQZE5ZTXpYR0VCU1A2WjRTRXowNmh2Tmh4TTRCVVhTUmo5ZkRHdG1BX2t4eWo1ZkJfUnhqNDFPY0VqcmtPUEgybmxjV1dNY19LUQ?oc=5",
+   "source": "Thailand Business News",
+   "sourceUrl": "https://www.thailand-business-news.com",
+   "date": "2026-11-23",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
    "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
    "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
@@ -112,6 +122,16 @@
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-19-global-visitors-go-on-a-shopping-spree-in-",
+   "title": "Global visitors go on a shopping spree in Huaqiangbei during APEC",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtVVBSNDc5MUVveTlScWNsMXlNMFhxMGUyVFhHRkRmSEtVWERObFRtSWRIcGtDQUlKOXF4d1VJakZBQlpCR1FyWFFlSExhb3Y2X2xLbjlGOGc0VnhxcFo5RtIBXEFVX3lxTFBDMTRJVjhWX2JPRUR1ZzJROFJUTUtNLVRUVko0Y2pLaU02MlZDUTZyZDJYUEo3SERvU2VLZVVrQjdYX3E3NzJ4U1U4SHlydkY1Q01rNGcyYVVOcG1k?oc=5",
+   "source": "Modern Ghana",
+   "sourceUrl": "https://www.modernghana.com",
+   "date": "2026-11-19",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-19-shenzhen-and-apec-shenzhen-s-high-tech-ind",
