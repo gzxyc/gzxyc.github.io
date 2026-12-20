@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T03:22:53.207Z",
+ "fetchedAt": "2026-12-20T11:31:37.930Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -52,16 +52,6 @@
    "date": "2026-11-27",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-26-memory-semiconductor-price-surge-global-el",
-   "title": "memory semiconductor price surge — Global Electronics Market Hit Hard by Rising Chip Costs",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WRVBMLWd5cWVXdXNwdHRQSDNMRmxzV0RHN1ZobTBLMXdMX3FrVVhyZjllSFBKQ01DSWwxZnpHa3A1endIb1M5TEo3TEpfNnRkYVpaOVJMQUJqTHFaT2g0eDBpeDFYZlNnbEJV?oc=5",
-   "source": "The Korea Daily",
-   "sourceUrl": "https://en.koreadaily.com",
-   "date": "2026-11-26",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-25-blackwell-b300-in-china-huaqiangbei-prices",
@@ -200,16 +190,6 @@
    "source": "China Daily",
    "sourceUrl": "https://www.chinadaily.com.cn",
    "date": "2026-11-14",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-11-tracing-apec-s-imprint-in-shenzhen-china-s",
-   "title": "Tracing APEC's imprint in Shenzhen: China's No. 1 electronics street",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kWDA5ZS1MU29lR2x2TUJxWWIxSGZxTmJEX3B5X2o0ZkUtaXlXSk8xc0VDa0hfNW92WTdoQ0loQWdfUlFKVURVSHVjWDRFNHMxMjVnd1NaVlktRUZleHBFa3BpYy1SRGNSekh5STdDRHZHMkZhc0g2X2NMMzE?oc=5",
-   "source": "Xinhua",
-   "sourceUrl": "https://english.news.cn",
-   "date": "2026-11-11",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
