@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T21:00:23.674Z",
+ "fetchedAt": "2026-12-21T03:43:29.693Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -242,6 +242,16 @@
    "date": "2026-10-26",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-10-24-nvidia-rtx-5090-gpu-exceeds-rmb-60-000-in-",
+   "title": "NVIDIA RTX 5090 GPU Exceeds RMB 60,000 in Huaqiangbei Amid Production Rumors",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5adUlJVEQ2N2RyVmJ4ZTl0WFJGejc5N3hJNWpmSlhURUtHS0RTNm0zalo5N1RyUGQyVy15QmxmVlJfaXdtbzVEQmJSSE5HTU1tWTZaNkE2X2VvUlpLMHFfMENSdWM0dGEtVnJLci1DVUZ2alFRSkNpYmoxVTlpQWhwSElkUFFGcGRad2JhUXI4ZllhV0VxVEk5b01QdWpCZnpDU0VjRDJNSGlxbDFEaFRB?oc=5",
+   "source": "KuCoin",
+   "sourceUrl": "https://www.kucoin.com",
+   "date": "2026-10-24",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
    "id": "2026-09-24-global-makers-in-shenzhen-huaqiangbei-mark",
