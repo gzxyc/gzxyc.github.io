@@ -1,8 +1,18 @@
 {
- "fetchedAt": "2026-12-21T03:43:29.693Z",
+ "fetchedAt": "2026-12-21T14:02:11.138Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
+  {
+   "id": "2026-12-21-the-home-fragrance-industry-is-currently-e",
+   "title": "The Home Fragrance Industry Is Currently Entering Its \"Huaqiangbei\" Era",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55Z2duSktTTlo4SDlUNndvVXZQUFJ0VWpoUmRJbFVORWZMSHlXenN4X090bzZ3SHN5SlM0OWo4SWIydXhmeWViVFh6cC1ZSVRLdkQ0?oc=5",
+   "source": "36Kr",
+   "sourceUrl": "https://eu.36kr.com",
+   "date": "2026-12-21",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
   {
    "id": "2026-12-15-research-on-the-huaqiangbei-shanzhai-knock",
    "title": "Research on the \"Huaqiangbei Shanzhai (knockoff) Mobile Phone\"",
@@ -44,6 +54,16 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
+   "id": "2026-12-14-huaqiangbei-shanzhai-phone-research-by-son",
+   "title": "Huaqiangbei Shanzhai Phone Research by Song Shiqiang.",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb3ctSDE3Rm1HRVItenF1X2tGcXVfOUdtWC1NaDNOeGJncmUyVS1yZF9YTVJKRTNpQ1ZfQVU5VkFDSEFXYzV2cjNraDVCWWRzcm9xbUo4QUtlMlJuRzluNHFsdy0yclJIMExDdkJsVERoeE5OTjBFSm5zeG8xaFg4cC1oOG8xTmFoZUQ0b01yanZ5dUdMWWxRSW5qVlAyOXdsTXhueTNoSGFzeDlUdlp6bTFmaDZoWDI3V29odTFuYWNpamJNeGktZk5hT3JnQnJoUkhZQ1RHRnBpd0dRT243MHVCNEk?oc=5",
+   "source": "ACCESS Newswire",
+   "sourceUrl": "https://www.accessnewswire.com",
+   "date": "2026-12-14",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
    "title": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
@@ -62,16 +82,6 @@
    "date": "2026-11-27",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-26-memory-semiconductor-price-surge-global-el",
-   "title": "memory semiconductor price surge — Global Electronics Market Hit Hard by Rising Chip Costs",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WRVBMLWd5cWVXdXNwdHRQSDNMRmxzV0RHN1ZobTBLMXdMX3FrVVhyZjllSFBKQ01DSWwxZnpHa3A1endIb1M5TEo3TEpfNnRkYVpaOVJMQUJqTHFaT2g0eDBpeDFYZlNnbEJV?oc=5",
-   "source": "The Korea Daily",
-   "sourceUrl": "https://en.koreadaily.com",
-   "date": "2026-11-26",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-25-blackwell-b300-in-china-huaqiangbei-prices",
@@ -104,21 +114,21 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
-   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
-   "source": "www.citynewsservice.cn",
-   "sourceUrl": "https://www.citynewsservice.cn",
-   "date": "2026-11-20",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
    "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
    "title": "Shenzhen's Longgang Showcases AI And Robotics Development",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
    "source": "BernamaBiz",
    "sourceUrl": "https://bernamabiz.com",
+   "date": "2026-11-20",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
+   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
+   "source": "www.citynewsservice.cn",
+   "sourceUrl": "https://www.citynewsservice.cn",
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
@@ -200,16 +210,6 @@
    "source": "China Daily",
    "sourceUrl": "https://www.chinadaily.com.cn",
    "date": "2026-11-14",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-11-tracing-apec-s-imprint-in-shenzhen-china-s",
-   "title": "Tracing APEC's imprint in Shenzhen: China's No. 1 electronics street",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kWDA5ZS1MU29lR2x2TUJxWWIxSGZxTmJEX3B5X2o0ZkUtaXlXSk8xc0VDa0hfNW92WTdoQ0loQWdfUlFKVURVSHVjWDRFNHMxMjVnd1NaVlktRUZleHBFa3BpYy1SRGNSekh5STdDRHZHMkZhc0g2X2NMMzE?oc=5",
-   "source": "Xinhua",
-   "sourceUrl": "https://english.news.cn",
-   "date": "2026-11-11",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
