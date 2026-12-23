@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T04:33:23.985Z",
+ "fetchedAt": "2026-12-23T12:59:51.959Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -164,6 +164,16 @@
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
   },
   {
+   "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
+   "title": "Shenzhen's Longgang Showcases AI And Robotics Development",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
+   "source": "BernamaBiz",
+   "sourceUrl": "https://bernamabiz.com",
+   "date": "2026-11-20",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
    "id": "2026-11-20-apec-shenzhen-venue-turns-into-a-showcase-",
    "title": "APEC Shenzhen Venue Turns Into a Showcase for Chinese-Made Hard Tech: Robots Brew Coffee, Laptops Weigh Just 980 Grams",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aX2NjSmxYU0tlQWNPWjdqM0RrcERVOGFJM05UZHBHRFY3MGl3WTl1NVJYcklTY05hYjRWeV83amN2UGQ3TW9tT3E3R29NQ3RGbGcwUkhnU01QczJQT0lTcjV4SU45S2ZDME1wN0FPM01ET2tWUkE?oc=5",
@@ -264,6 +274,16 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
+   "id": "2026-10-27-high-end-graphics-card-prices-soar-in-shen",
+   "title": "High-End Graphics Card Prices Soar in Shenzhen Electronics Market, World’s Biggest",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzl0M2FMSDVyV2tVdldWR3o5aTNnMGQ0ekRhUU5yNU1LQjdzaUVQSTVtaGJEbjkxMm00Rk1JWW0zUkhHMngyZFBPZk9HQ29sZ0VGWE9kc1MtVmNBNlRoRHZ5UVJSZ0U3T1FheXN6bFNPUERsY0htT0ZyMjF1VnhUWmFzY1hBT2lpWHdBU1ZSNHNOUEllbE5sUU9iaVE4U09pcFI0cjl1dVEzdURZOGdFUkJ6NzRoSXVCdkZ1Ti0za1FDN3k2?oc=5",
+   "source": "Yicai Global",
+   "sourceUrl": "https://www.yicaiglobal.com",
+   "date": "2026-10-27",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
    "id": "2026-10-27-desktop-robot-startup-cybopal-secures-inve",
    "title": "Desktop robot startup CyboPal secures investment from TCL and Shenzhen Capital Group",
    "url": "https://technode.com/2026/10/27/desktop-robot-startup-cybopal-secures-investment-from-tcl-and-shenzhen-capital-group/",
@@ -282,26 +302,6 @@
    "date": "2026-10-26",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
-   "id": "2026-10-24-nvidia-rtx-5090-gpu-exceeds-rmb-60-000-in-",
-   "title": "NVIDIA RTX 5090 GPU Exceeds RMB 60,000 in Huaqiangbei Amid Production Rumors",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5adUlJVEQ2N2RyVmJ4ZTl0WFJGejc5N3hJNWpmSlhURUtHS0RTNm0zalo5N1RyUGQyVy15QmxmVlJfaXdtbzVEQmJSSE5HTU1tWTZaNkE2X2VvUlpLMHFfMENSdWM0dGEtVnJLci1DVUZ2alFRSkNpYmoxVTlpQWhwSElkUFFGcGRad2JhUXI4ZllhV0VxVEk5b01QdWpCZnpDU0VjRDJNSGlxbDFEaFRB?oc=5",
-   "source": "KuCoin",
-   "sourceUrl": "https://www.kucoin.com",
-   "date": "2026-10-24",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-09-24-global-makers-in-shenzhen-huaqiangbei-mark",
-   "title": "Global Makers in Shenzhen: Huaqiangbei market links international ideas with China's tech ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMblcwcDRFZDctcmczN1JMNWk0OXhDQWt4Vl9GbDZqTXhTcjc0N3ZPMVpNcUFIdHBRX2pyS1V3NXNVaWV0MGlvbnFoRkY0VE5vVXFncjBnaVpxZW0wa1gtcWp5NktyS0VwZ19XZi1wZnZ3VmxsM2FQag?oc=5",
-   "source": "CGTN",
-   "sourceUrl": "https://news.cgtn.com",
-   "date": "2026-09-24",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
  ]
 }
