@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T18:39:54.651Z",
+ "fetchedAt": "2026-12-23T04:33:23.985Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -14,9 +14,9 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
-   "id": "2026-12-22-shenzhen-minde-electronics-technology-ltd-",
-   "title": "Shenzhen Minde Electronics Technology Ltd. Class A Market Cap – SZSE:300656",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pb0tJenVFZzd1WGNMc2NTVG5Icmh2cTFQRUJJMjZtWnhSQmtXel9Oblp3S1VzRThEUENXM1BfR3VTNE9BNkVaVUJ0T1U3anFPWHJvWjN5am5oMURtZFY1TXhaYy1nY1U0RXdRU25iVGFoRGJhV3JXelVB?oc=5",
+   "id": "2026-12-22-shenzhen-jingquanhua-electronics-co-ltd-cl",
+   "title": "Shenzhen Jingquanhua Electronics Co. Ltd. Class A Market Cap – SZSE:002885",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZXFqWGl5T01TS3dTZU5FQ25QVjRMS3ZTel9QQ0dEZ0FGZHNDdXItc0owVUl4T0YxcUtsNGVDYWtLd0VQeE4zTmNEOTh2RmRtRjlXRWNQY2R3UmI2YUpKVV9QaXFvNDl2RTh2TXZtZTRHNlp1akNnQWF3?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-22",
@@ -162,6 +162,16 @@
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-20-apec-shenzhen-venue-turns-into-a-showcase-",
+   "title": "APEC Shenzhen Venue Turns Into a Showcase for Chinese-Made Hard Tech: Robots Brew Coffee, Laptops Weigh Just 980 Grams",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aX2NjSmxYU0tlQWNPWjdqM0RrcERVOGFJM05UZHBHRFY3MGl3WTl1NVJYcklTY05hYjRWeV83amN2UGQ3TW9tT3E3R29NQ3RGbGcwUkhnU01QczJQT0lTcjV4SU45S2ZDME1wN0FPM01ET2tWUkE?oc=5",
+   "source": "finance.biggo.com",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-11-20",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-19-shenzhen-and-apec-shenzhen-s-high-tech-ind",
