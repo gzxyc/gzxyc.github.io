@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T22:30:11.186Z",
+ "fetchedAt": "2026-12-24T04:39:51.620Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -94,16 +94,6 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
-   "id": "2026-11-28-uae-tourist-s-huaqiangbei-haul-six-tech-gi",
-   "title": "UAE tourist's Huaqiangbei haul: Six tech gifts for just 1,200 yuan",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuLWxXUkd6ajU4SEEtcVFzcl9iNThPTFF1VGRfSXV6bVNUTGl6U3ZLQW5qYl9zRUpadk5KcUhnNGc3YjNWX1ZyWU4wZmNzeU1heFdMaEU0UzhDTGRmWEtYRzFXc1k5UQ?oc=5",
-   "source": "Guangdong News",
-   "sourceUrl": "https://www.newsgd.com",
-   "date": "2026-11-28",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
    "title": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
@@ -169,6 +159,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
    "source": "BernamaBiz",
    "sourceUrl": "https://bernamabiz.com",
+   "date": "2026-11-20",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
+   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
+   "source": "www.citynewsservice.cn",
+   "sourceUrl": "https://www.citynewsservice.cn",
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
