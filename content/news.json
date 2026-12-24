@@ -1,12 +1,32 @@
 {
- "fetchedAt": "2026-12-24T13:07:52.651Z",
+ "fetchedAt": "2026-12-24T22:26:57.925Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
   {
+   "id": "2026-12-24-shenzhen-jpt-opto-electronics-co-ltd-class",
+   "title": "Shenzhen Jpt Opto-Electronics Co. Ltd. Class A Market Cap – SSE:688025",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RMmcwREdNWHZaUWRTbC1PTWMxZ0d2Ukk3ODFINVc3czVBOEVjcUJtN1JaWkRHQmdPVjN6ZHNBY0hiZDh6MmZTSVRnNGoyakNmRVYzbFdxM2lFdHJ1RkZRX2taQlZoRjltVTZKWWxMWE9TMVhLSVhjaA?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
    "id": "2026-12-24-shenzhen-coship-electronics-co-ltd-class-a",
    "title": "Shenzhen Coship Electronics Co., Ltd. Class A Market Cap – SZSE:002052",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QnhaZklUUElpNE5lMmVDU0Z3WDgtcUQxeGVQTzJwdzE5Vl9RNUwxU2R5OUlBWkRqMXZaSVhKeFVUakszdURpU0hieGdIMjA2Rmc1ZzRQZTFBVWgyRTNBdFo2YWs5dzk2RHMxTzNBNEw5MmYzNUJxZGhn?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-24-shenzhen-zhaowei-machinery-electronics-co-",
+   "title": "Shenzhen Zhaowei Machinery & Electronics Co., Ltd. Class A Market Cap – SZSE:003021",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDWEFjUVI4dy0xRkJ4ZGIyMk01OHJLQWJvUGM1eWV6cmp0MDgtb3JOYTVCeEF6b3c3WXhHbnY4WGVGOExZSTltc0hrVU1uWmhFQ2pXcTdFc2xHVUJBa19nNGdMMkRGLVRiZzFuNmZhOEhlU2Jxa0pZdUtR?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-24",
@@ -104,12 +124,12 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
-   "id": "2026-12-14-is-shenzhen-s-huaqiangbei-gadget-mecca-wor",
+   "id": "2026-12-15-is-shenzhen-s-huaqiangbei-gadget-mecca-wor",
    "title": "Is Shenzhen’s Huaqiangbei gadget mecca worth the trip? We pay it a visit",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2I3NnNjSXFlQllhdEJZQjk5Uk45Zjh3ZUszWXhyMDdxNXVzTVVraTVGYTZIZWl1WDl6eTFzbkIzWEVTMWJ5NUdNVzlQM3VEUWlOeVVSdElqZGphSVUtWklmY3hMaVoybUZwOUZXb1djY0pJTXZVV2ltMFFDbzA0MTByamhsV2pNcEFkRFBvRk5MLXNfRk9rVHVTNUpmYndpcS1WLU83YmlvRFp4YTdxVURZX2dMMUVvRTJfbkJxM3rSAcABQVVfeXFMUHd6amtRVVc4a2Y0ai1tOERMLW1wNk5lbmJzWFFTRk1iNFRYQ3ZDM082RU1MdUZmMFJqTGJmbXhoMVNHby1uZ09Seks1dFVOWmNmSlpzZlBBRTJZUExpdkY1MmZpOHVOYnJnSmowanhVR3J6c2ZTcU04RzI0aFZiWkhna3hDUmZHOGNCWUNpdndMVm5wWUpfRFJKdHBrMUJEUkVyMmJWT0VxZXdvRjVQdkVnMTZ3cTZQdVp1R18tQVdq?oc=5",
    "source": "South China Morning Post",
    "sourceUrl": "https://www.scmp.com",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
@@ -132,16 +152,6 @@
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-11-28-uae-tourist-s-huaqiangbei-haul-six-tech-gi",
-   "title": "UAE tourist's Huaqiangbei haul: Six tech gifts for just 1,200 yuan",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuLWxXUkd6ajU4SEEtcVFzcl9iNThPTFF1VGRfSXV6bVNUTGl6U3ZLQW5qYl9zRUpadk5KcUhnNGc3YjNWX1ZyWU4wZmNzeU1heFdMaEU0UzhDTGRmWEtYRzFXc1k5UQ?oc=5",
-   "source": "Guangdong News",
-   "sourceUrl": "https://www.newsgd.com",
-   "date": "2026-11-28",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
@@ -202,16 +212,6 @@
    "date": "2026-11-23",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
-   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
-   "source": "www.citynewsservice.cn",
-   "sourceUrl": "https://www.citynewsservice.cn",
-   "date": "2026-11-20",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
   },
   {
    "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
