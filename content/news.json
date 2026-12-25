@@ -1,37 +1,37 @@
 {
- "fetchedAt": "2026-12-25T12:58:25.709Z",
+ "fetchedAt": "2026-12-25T22:25:39.084Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
   {
-   "id": "2026-12-25-china-s-huaqiangbei-memory-prices-swing-at",
+   "id": "2026-12-25-shenzhen-success-electronics-co-ltd-class-",
+   "title": "Shenzhen Success Electronics Co. Ltd. Class A Market Cap – SZSE:002289",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yY1c0OHBEVFNBMHdKRnZyWXZHSGRMa1ZFRmpJbE4zMldDYno5X3EyNmhwdzZaRWxlYWlMd0ljNHpEWE5zV2tPQ1lwREFpcVE5OGtucWVKQ1pjZjM4d05lNDY2VW1QekpPQVZ0Ynh6bVVsdk1JeldmVFh3?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-25",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-25-shenzhen-gongjin-electronics-co-ltd-class-",
+   "title": "Shenzhen Gongjin Electronics Co., Ltd. Class A Market Cap – SSE:603118",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YcUVIanREM1BkTG5PT00yX3VldFRSUHJYN2hncXJvS0FlX2x5TXBWckpLZFFDS3hUSTVNeWFLQWY4TTRFa3FfR29Zd181RHk5TDlHV2cwSjFuYkxvX2hwSkpiS1pNTFM3UnpZdlRLckNjVTBEVXFNUw?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-25",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-24-china-s-huaqiangbei-memory-prices-swing-at",
    "title": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5",
    "source": "BigGo Finance",
    "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-12-25-shenzhen-sosen-electronics-co-ltd-class-a-",
-   "title": "Shenzhen SOSEN Electronics Co. Ltd. Class A Market Cap – SZSE:301002",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ldHR5dThSZXA2THdPY1k0WnhqVU1WVjNSQjBwZHlUR2Z1dTVnelVXX1dZMGVURDRISWY4ZnhndlBvMjZOajhqMk56TFQwV1ZKUmJGd0l1T1NHeDJvdVFQQ2RrMEFYYjdqSnVVWktuSktjWTFweGhWWUV3?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-25",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
-   "id": "2026-12-24-shenzhen-mindray-bio-medical-electronics-c",
-   "title": "Shenzhen Mindray Bio-Medical Electronics Co., Ltd. Class A Market Cap – SZSE:300760",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44aVJHZ3RZcndoZk1za3lKOXpXVTdldlhpOFF2YzVBX3ZSU19ncmpoaHplRjd1WDNTM3ZZcXh1ZzhscHdKRVUxUUhBdzFadnNNbXBGQ0xZUFVPSndoN3NSRXBMeEFUb2Y4NU5GVGZCaFNkMklqaS1DalNB?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-24",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
    "id": "2026-12-24-shenzhen-jpt-opto-electronics-co-ltd-class",
@@ -47,6 +47,16 @@
    "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
    "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-24-shenzhen-mindray-bio-medical-electronics-c",
+   "title": "Shenzhen Mindray Bio-Medical Electronics Co., Ltd. Class A Market Cap – SZSE:300760",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44aVJHZ3RZcndoZk1za3lKOXpXVTdldlhpOFF2YzVBX3ZSU19ncmpoaHplRjd1WDNTM3ZZcXh1ZzhscHdKRVUxUUhBdzFadnNNbXBGQ0xZUFVPSndoN3NSRXBMeEFUb2Y4NU5GVGZCaFNkMklqaS1DalNB?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-24",
@@ -187,7 +197,7 @@
    "id": "2026-11-27-huaqiangbei-vendors-in-shenzhen-quote-cny-",
    "title": "Huaqiangbei Vendors in Shenzhen Quote CNY 20 Million for B300 Servers; US Reporter Criticized for \"Sting That Backfired\" After Failing to Inspect Goods",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5bjhBQWVWWXh2aEhXVUR4R0t6Rm5mV0JoOGo2WTJWSEpXaFRfX2d2LWJham1DeU9UVnNabjlCSjV4Z2tCc0ZQUFExZVViZXlIQVA2c3E1cnVRaEVEblFwSlpELTdUcFRDZjRpZ21XNmxNLU81MkE?oc=5",
-   "source": "BigGo Finance",
+   "source": "finance.biggo.com",
    "sourceUrl": "https://finance.biggo.com",
    "date": "2026-11-27",
    "topic": "Shenzhen tech",
@@ -292,16 +302,6 @@
    "date": "2026-11-17",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-16-bizpodcast-first-impressions-of-shenzhen-l",
-   "title": "BizPodcast: First impressions of Shenzhen: Love for Huaqiangbei at first sight",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPci02XzB5VC0tVERseTJpbnBJU1lXeWxrZHN6bF9NbnM4RHgwZjM0c1FoVmdZZTNZMGpIQk8xZEFaOVk2ekw5OVlsMjBxQmlpRnJVWW9SNkVDYjllSzZ5bXpfLWI3M05qMnkyeWFLdmEzTnZNOXhYdXNERFRybEpleTM2eWJzQXkyMTNaMTJ0SENBQ0NybUljcVpHSUtCVGZlaWtZVFVFTkVHNWdvT3JJQw?oc=5",
-   "source": "CGTN",
-   "sourceUrl": "https://news.cgtn.com",
-   "date": "2026-11-16",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
   }
  ]
 }
