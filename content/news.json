@@ -1,8 +1,18 @@
 {
- "fetchedAt": "2026-12-26T04:19:16.397Z",
+ "fetchedAt": "2026-12-26T12:19:42.759Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
+  {
+   "id": "2026-12-25-china-s-huaqiangbei-memory-prices-swing-at",
+   "title": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5",
+   "source": "BigGo Finance",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-12-25",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
   {
    "id": "2026-12-25-shenzhen-success-electronics-co-ltd-class-",
    "title": "Shenzhen Success Electronics Co. Ltd. Class A Market Cap – SZSE:002289",
@@ -24,19 +34,19 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-china-s-huaqiangbei-memory-prices-swing-at",
-   "title": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5",
-   "source": "BigGo Finance",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-12-24",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
    "id": "2026-12-24-shenzhen-jpt-opto-electronics-co-ltd-class",
    "title": "Shenzhen Jpt Opto-Electronics Co. Ltd. Class A Market Cap – SSE:688025",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RMmcwREdNWHZaUWRTbC1PTWMxZ0d2Ukk3ODFINVc3czVBOEVjcUJtN1JaWkRHQmdPVjN6ZHNBY0hiZDh6MmZTSVRnNGoyakNmRVYzbFdxM2lFdHJ1RkZRX2taQlZoRjltVTZKWWxMWE9TMVhLSVhjaA?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
+   "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-24",
@@ -64,12 +74,22 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
-   "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
+   "id": "2026-12-23-shenzhen-clou-electronics-co-ltd-class-a-m",
+   "title": "Shenzhen Clou Electronics Co., Ltd. Class A Market Cap – SZSE:002121",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWGFya3FkcjNMOFlwQW9NcVZUTnVkbDd6bmp6am1IZDhOOUQ4WndYWm0yekQzcDRVdXVkZk9sdC0teHFhTk9TR0NqczhiaDcyVi1tMURzWDdfekJyXzdnX0V5UmRSRUltWnh0NHJnd0ZMZGhtcjFEQzdn?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-24",
+   "date": "2026-12-23",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-23-shenzhen-longsys-electronics-co-ltd-class-",
+   "title": "Shenzhen Longsys Electronics Co., Ltd. Class A Market Cap – SZSE:301308",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kS1JiMXloUk9mY2NlX0lPd0RsLXBqd2tkMFBoRXRldHBqUHFzbWtjMUxITzlrQnlzSV9aNk5vcFlwLWxTaWpTLWV3Y2FXaURfa2lhUzhIWm9hSW01azdyaHFmQTQ0TU51Q1JnWXc4Q0JDWFhtakdCRDRB?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-23",
    "topic": "Market",
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
@@ -124,16 +144,6 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-12-15-research-on-the-huaqiangbei-shanzhai-knock",
-   "title": "Research on the \"Huaqiangbei Shanzhai (knockoff) Mobile Phone\"",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWxMbDJVSlFaMjhveUFTRnlLRjBGUF9CMmZQQXBfeGZBVWRaR2FlazNkMEQ2TDNhYk85cEpCWWl4X19jR3N2X1VMMUlUc3lFRnVpSElfWXlIM2hpQm16NnNfb0haOEszeDY5N0hsRnpNOHFlTWtCd0pIaEFrVkN1Wm1BZmxncEZxeER3?oc=5",
-   "source": "EE Times",
-   "sourceUrl": "https://www.eetimes.com",
-   "date": "2026-12-15",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
    "id": "2026-12-15-is-shenzhen-s-huaqiangbei-gadget-mecca-wor",
    "title": "Is Shenzhen’s Huaqiangbei gadget mecca worth the trip? We pay it a visit",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2I3NnNjSXFlQllhdEJZQjk5Uk45Zjh3ZUszWXhyMDdxNXVzTVVraTVGYTZIZWl1WDl6eTFzbkIzWEVTMWJ5NUdNVzlQM3VEUWlOeVVSdElqZGphSVUtWklmY3hMaVoybUZwOUZXb1djY0pJTXZVV2ltMFFDbzA0MTByamhsV2pNcEFkRFBvRk5MLXNfRk9rVHVTNUpmYndpcS1WLU83YmlvRFp4YTdxVURZX2dMMUVvRTJfbkJxM3rSAcABQVVfeXFMUHd6amtRVVc4a2Y0ai1tOERMLW1wNk5lbmJzWFFTRk1iNFRYQ3ZDM082RU1MdUZmMFJqTGJmbXhoMVNHby1uZ09Seks1dFVOWmNmSlpzZlBBRTJZUExpdkY1MmZpOHVOYnJnSmowanhVR3J6c2ZTcU04RzI0aFZiWkhna3hDUmZHOGNCWUNpdndMVm5wWUpfRFJKdHBrMUJEUkVyMmJWT0VxZXdvRjVQdkVnMTZ3cTZQdVp1R18tQVdq?oc=5",
@@ -144,21 +154,21 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
+   "id": "2026-12-15-research-on-the-huaqiangbei-shanzhai-knock",
+   "title": "Research on the \"Huaqiangbei Shanzhai (knockoff) Mobile Phone\"",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWxMbDJVSlFaMjhveUFTRnlLRjBGUF9CMmZQQXBfeGZBVWRaR2FlazNkMEQ2TDNhYk85cEpCWWl4X19jR3N2X1VMMUlUc3lFRnVpSElfWXlIM2hpQm16NnNfb0haOEszeDY5N0hsRnpNOHFlTWtCd0pIaEFrVkN1Wm1BZmxncEZxeER3?oc=5",
+   "source": "EE Times",
+   "sourceUrl": "https://www.eetimes.com",
+   "date": "2026-12-15",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
    "id": "2026-12-14-kinghelm-electronics-general-manager-song-",
    "title": "Kinghelm Electronics General Manager Song Shiqiang Examines the Evolution of Huaqiangbei's Mobile Ecosystem",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2FQRnJjU1lIYjVQOU16d29NYl83bkl6NGVqbEVseGRjNEZzS0RjWTgzRGpfQzBFU01TZ0FEbnN3MGJsZml4OU5uODRiQlA2NFlXckcwWFpHQUtQMngxaVFjYnNYX3ZZN2JtLWM2cjVvZjdPamtLRTNBa3VZdEpxREVaU0d3dFgxbFMzWHpMNW56YkhUdlZtYlJ3RHlSNkphQU9YeA?oc=5",
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com",
-   "date": "2026-12-14",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-12-14-huaqiangbei-shanzhai-phone-research-by-son",
-   "title": "Huaqiangbei Shanzhai Phone Research by Song Shiqiang.",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb3ctSDE3Rm1HRVItenF1X2tGcXVfOUdtWC1NaDNOeGJncmUyVS1yZF9YTVJKRTNpQ1ZfQVU5VkFDSEFXYzV2cjNraDVCWWRzcm9xbUo4QUtlMlJuRzluNHFsdy0yclJIMExDdkJsVERoeE5OTjBFSm5zeG8xaFg4cC1oOG8xTmFoZUQ0b01yanZ5dUdMWWxRSW5qVlAyOXdsTXhueTNoSGFzeDlUdlp6bTFmaDZoWDI3V29odTFuYWNpamJNeGktZk5hT3JnQnJoUkhZQ1RHRnBpd0dRT243MHVCNEk?oc=5",
-   "source": "ACCESS Newswire",
-   "sourceUrl": "https://www.accessnewswire.com",
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
@@ -282,16 +292,6 @@
    "date": "2026-11-17",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-16-bizpodcast-first-impressions-of-shenzhen-l",
-   "title": "BizPodcast: First impressions of Shenzhen: Love for Huaqiangbei at first sight",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPci02XzB5VC0tVERseTJpbnBJU1lXeWxrZHN6bF9NbnM4RHgwZjM0c1FoVmdZZTNZMGpIQk8xZEFaOVk2ekw5OVlsMjBxQmlpRnJVWW9SNkVDYjllSzZ5bXpfLWI3M05qMnkyeWFLdmEzTnZNOXhYdXNERFRybEpleTM2eWJzQXkyMTNaMTJ0SENBQ0NybUljcVpHSUtCVGZlaWtZVFVFTkVHNWdvT3JJQw?oc=5",
-   "source": "CGTN",
-   "sourceUrl": "https://news.cgtn.com",
-   "date": "2026-11-16",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
    "id": "2026-11-16-shenzhen-s-huaqiangbei-daily-foreign-visit",
