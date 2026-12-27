@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T12:33:49.471Z",
+ "fetchedAt": "2026-12-27T21:50:22.072Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -74,9 +74,9 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-mindray-bio-medical-electronics-c",
-   "title": "Shenzhen Mindray Bio-Medical Electronics Co., Ltd. Class A Market Cap – SZSE:300760",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44aVJHZ3RZcndoZk1za3lKOXpXVTdldlhpOFF2YzVBX3ZSU19ncmpoaHplRjd1WDNTM3ZZcXh1ZzhscHdKRVUxUUhBdzFadnNNbXBGQ0xZUFVPSndoN3NSRXBMeEFUb2Y4NU5GVGZCaFNkMklqaS1DalNB?oc=5",
+   "id": "2026-12-24-shenzhen-zhaowei-machinery-electronics-co-",
+   "title": "Shenzhen Zhaowei Machinery & Electronics Co., Ltd. Class A Market Cap – SZSE:003021",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDWEFjUVI4dy0xRkJ4ZGIyMk01OHJLQWJvUGM1eWV6cmp0MDgtb3JOYTVCeEF6b3c3WXhHbnY4WGVGOExZSTltc0hrVU1uWmhFQ2pXcTdFc2xHVUJBa19nNGdMMkRGLVRiZzFuNmZhOEhlU2Jxa0pZdUtR?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-24",
@@ -84,12 +84,12 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-zhaowei-machinery-electronics-co-",
-   "title": "Shenzhen Zhaowei Machinery & Electronics Co., Ltd. Class A Market Cap – SZSE:003021",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDWEFjUVI4dy0xRkJ4ZGIyMk01OHJLQWJvUGM1eWV6cmp0MDgtb3JOYTVCeEF6b3c3WXhHbnY4WGVGOExZSTltc0hrVU1uWmhFQ2pXcTdFc2xHVUJBa19nNGdMMkRGLVRiZzFuNmZhOEhlU2Jxa0pZdUtR?oc=5",
+   "id": "2026-12-23-shenzhen-longsys-electronics-co-ltd-class-",
+   "title": "Shenzhen Longsys Electronics Co., Ltd. Class A Market Cap – SZSE:301308",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kS1JiMXloUk9mY2NlX0lPd0RsLXBqd2tkMFBoRXRldHBqUHFzbWtjMUxITzlrQnlzSV9aNk5vcFlwLWxTaWpTLWV3Y2FXaURfa2lhUzhIWm9hSW01azdyaHFmQTQ0TU51Q1JnWXc4Q0JDWFhtakdCRDRB?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "topic": "Market",
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
@@ -107,6 +107,16 @@
    "id": "2026-12-22-shenzhen-jingquanhua-electronics-co-ltd-cl",
    "title": "Shenzhen Jingquanhua Electronics Co. Ltd. Class A Market Cap – SZSE:002885",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZXFqWGl5T01TS3dTZU5FQ25QVjRMS3ZTel9QQ0dEZ0FGZHNDdXItc0owVUl4T0YxcUtsNGVDYWtLd0VQeE4zTmNEOTh2RmRtRjlXRWNQY2R3UmI2YUpKVV9QaXFvNDl2RTh2TXZtZTRHNlp1akNnQWF3?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-22",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-22-shenzhen-minde-electronics-technology-ltd-",
+   "title": "Shenzhen Minde Electronics Technology Ltd. Class A Market Cap – SZSE:300656",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pb0tJenVFZzd1WGNMc2NTVG5Icmh2cTFQRUJJMjZtWnhSQmtXel9Oblp3S1VzRThEUENXM1BfR3VTNE9BNkVaVUJ0T1U3anFPWHJvWjN5am5oMURtZFY1TXhaYy1nY1U0RXdRU25iVGFoRGJhV3JXelVB?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-22",
@@ -156,9 +166,9 @@
   {
    "id": "2026-12-14-kinghelm-electronics-general-manager-song-",
    "title": "Kinghelm Electronics General Manager Song Shiqiang Examines the Evolution of Huaqiangbei's Mobile Ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2FQRnJjU1lIYjVQOU16d29NYl83bkl6NGVqbEVseGRjNEZzS0RjWTgzRGpfQzBFU01TZ0FEbnN3MGJsZml4OU5uODRiQlA2NFlXckcwWFpHQUtQMngxaVFjYnNYX3ZZN2JtLWM2cjVvZjdPamtLRTNBa3VZdEpxREVaU0d3dFgxbFMzWHpMNW56YkhUdlZtYlJ3RHlSNkphQU9YeA?oc=5",
-   "source": "Yahoo Finance",
-   "sourceUrl": "https://finance.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdGFtQUFEU0JjeE9PSmdsYmVXZTlwWlE5MDFkbzYyczlDTlk0OVN5YWhMYWljOEJfbTFCcWFBMWw4clg3ZVRyNEpERmNGT3ZtLTlHWE1hQlA2LVZla24wQ3Q1dXppQjkyZXJzdjFvQ29ncjJIMEJBYVdGc3czOEwxZnJrRGU4YTAzWFFHNlNKeTJ5YThi?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "sourceUrl": "https://ca.finance.yahoo.com",
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
@@ -292,16 +302,6 @@
    "date": "2026-11-16",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-15-shared-future-for-asia-pacific-shenzhen-s-",
-   "title": "Shared Future for Asia Pacific: Shenzhen's comprehensive supply chain helps tech entrepreneurs turn ideas into reality",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aam82bks1ZmNucl9wbjFkSFluTmplb01vV256dUI5S2JwUW5EdnJUWnF2QVN4VzhDT3dfYkJic1p3ZDFNZzJkTUowb3lNSHJ5eUdnRVBlem1qRDM0V09NeWFnQzB3M3FXVGFUMGtBLVRYTXFxd0tsRg?oc=5",
-   "source": "CGTN",
-   "sourceUrl": "https://news.cgtn.com",
-   "date": "2026-11-15",
-   "topic": "Components",
-   "note": "Component supply is the upstream signal for almost everything sold downstream."
   }
  ]
 }
