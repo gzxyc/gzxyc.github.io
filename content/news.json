@@ -1,8 +1,18 @@
 {
- "fetchedAt": "2026-12-27T03:58:18.221Z",
+ "fetchedAt": "2026-12-27T12:33:49.471Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
+  {
+   "id": "2026-12-27-in-shenzhen-s-electronics-bazaar-a-chinese",
+   "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVI0Ykw1NVYtSHZGWXZUT2F6MnhUb0lJWjN4ZXcyRDlEZldGeG1IOXhZZW9TZ19pSVhFSzdUaGhqbkRqTjl5NzRpekVSd0RNa0tCcjFXVktvZ1dZemVfY1JsalhYNlktWXpFQVNkY1R3dFNzQ2w0MVJqSFFfY0JnY2xGaUU?oc=5",
+   "source": "The New York Times",
+   "sourceUrl": "https://www.nytimes.com",
+   "date": "2026-12-27",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
   {
    "id": "2026-12-25-china-s-huaqiangbei-memory-prices-swing-at",
    "title": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
@@ -30,6 +40,16 @@
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-25",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-24-shenzhen-coship-electronics-co-ltd-class-a",
+   "title": "Shenzhen Coship Electronics Co., Ltd. Class A Market Cap – SZSE:002052",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QnhaZklUUElpNE5lMmVDU0Z3WDgtcUQxeGVQTzJwdzE5Vl9RNUwxU2R5OUlBWkRqMXZaSVhKeFVUakszdURpU0hieGdIMjA2Rmc1ZzRQZTFBVWgyRTNBdFo2YWs5dzk2RHMxTzNBNEw5MmYzNUJxZGhn?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
    "topic": "Market",
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
@@ -74,26 +94,6 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-23-shenzhen-clou-electronics-co-ltd-class-a-m",
-   "title": "Shenzhen Clou Electronics Co., Ltd. Class A Market Cap – SZSE:002121",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWGFya3FkcjNMOFlwQW9NcVZUTnVkbDd6bmp6am1IZDhOOUQ4WndYWm0yekQzcDRVdXVkZk9sdC0teHFhTk9TR0NqczhiaDcyVi1tMURzWDdfekJyXzdnX0V5UmRSRUltWnh0NHJnd0ZMZGhtcjFEQzdn?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-23",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
-   "id": "2026-12-23-shenzhen-longsys-electronics-co-ltd-class-",
-   "title": "Shenzhen Longsys Electronics Co., Ltd. Class A Market Cap – SZSE:301308",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kS1JiMXloUk9mY2NlX0lPd0RsLXBqd2tkMFBoRXRldHBqUHFzbWtjMUxITzlrQnlzSV9aNk5vcFlwLWxTaWpTLWV3Y2FXaURfa2lhUzhIWm9hSW01azdyaHFmQTQ0TU51Q1JnWXc4Q0JDWFhtakdCRDRB?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-23",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
    "id": "2026-12-22-huaqiangbei-business-communities-kinghelm-",
    "title": "Huaqiangbei Business Communities | Kinghelm & Slkor",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUXk0bjFQVERFV3prWUM3Mm5hTWdMdFRsWlRXa0VPTEIycUtiN2ltWjJxdHBra3dZY0FxV3pLTDd4Z09mal82ZEw5RjRHWk5xd3QyS1RKYnJLWEtKSWhxRG5SZ0ttMkdpOXhEMWRFZGdRcG5weHJNSjFlYXp1YjhYY3F1bHhTMUllV0NmNzNqUXgzWEk0N2tlTDJkeVctRzNkTFJYc3A5U3FzSEVGR2J4RE5XTnpYZnEwWFFjWEgybS1pdS02ZEl1ZUs1dDJ0WXJmM0FrTk5xM0w0b3VaUTRSdnI2cTc?oc=5",
@@ -107,16 +107,6 @@
    "id": "2026-12-22-shenzhen-jingquanhua-electronics-co-ltd-cl",
    "title": "Shenzhen Jingquanhua Electronics Co. Ltd. Class A Market Cap – SZSE:002885",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZXFqWGl5T01TS3dTZU5FQ25QVjRMS3ZTel9QQ0dEZ0FGZHNDdXItc0owVUl4T0YxcUtsNGVDYWtLd0VQeE4zTmNEOTh2RmRtRjlXRWNQY2R3UmI2YUpKVV9QaXFvNDl2RTh2TXZtZTRHNlp1akNnQWF3?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-22",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
-   "id": "2026-12-22-shenzhen-minde-electronics-technology-ltd-",
-   "title": "Shenzhen Minde Electronics Technology Ltd. Class A Market Cap – SZSE:300656",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pb0tJenVFZzd1WGNMc2NTVG5Icmh2cTFQRUJJMjZtWnhSQmtXel9Oblp3S1VzRThEUENXM1BfR3VTNE9BNkVaVUJ0T1U3anFPWHJvWjN5am5oMURtZFY1TXhaYy1nY1U0RXdRU25iVGFoRGJhV3JXelVB?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-22",
@@ -302,6 +292,16 @@
    "date": "2026-11-16",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-15-shared-future-for-asia-pacific-shenzhen-s-",
+   "title": "Shared Future for Asia Pacific: Shenzhen's comprehensive supply chain helps tech entrepreneurs turn ideas into reality",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aam82bks1ZmNucl9wbjFkSFluTmplb01vV256dUI5S2JwUW5EdnJUWnF2QVN4VzhDT3dfYkJic1p3ZDFNZzJkTUowb3lNSHJ5eUdnRVBlem1qRDM0V09NeWFnQzB3M3FXVGFUMGtBLVRYTXFxd0tsRg?oc=5",
+   "source": "CGTN",
+   "sourceUrl": "https://news.cgtn.com",
+   "date": "2026-11-15",
+   "topic": "Components",
+   "note": "Component supply is the upstream signal for almost everything sold downstream."
   }
  ]
 }
