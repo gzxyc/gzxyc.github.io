@@ -1,13 +1,23 @@
 {
- "fetchedAt": "2026-12-28T04:27:16.009Z",
+ "fetchedAt": "2026-12-28T15:26:10.115Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
   {
+   "id": "2026-12-28-shenzhen-king-brother-electronics-technolo",
+   "title": "Shenzhen King Brother Electronics Technology Co., Ltd. Class A Market Cap – SZSE:301041",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mZjlOREljZUpVSDhKTHFvSVphdGFRd3BHQVFvSWNBSXBaSUlwUElacC00UHBwZ2lrSE5yS0JfeHExY3FLMTdVYV9LeVVfSk83MjBZcnpFNXRaVEozTmJXZEIzQWREVGowVjNMYW13QWt5NzgxTUFjNW9B?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-28",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
    "id": "2026-12-28-a-merchant-scholar-takes-on-the-semiconduc",
    "title": "A Merchant-Scholar Takes on the Semiconductor World - An Exclusive Interview with Song Shiqiang, General Manager of Shenzhen SlkorMicro Semicon Co., Ltd.",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNamhDN2RicGI3dWZ3RXZHNElzRGY1SHJadnRvNXZRbXFjWTB2dGdob1pBXzRmOFYxR0t2YzUtV19tUlRnenhmeGh1X1ZnY0FQTHp5eFhyenFES09uSVVZWUV4YjhLR0dMT2NBMVJlSEVvbzVSNlYwSWZibXNaTnM0VTRwNmFHLTBNc2xlR1BFaXFQYkVfdlp5YUZhQUVGSzVBOEhra2Z3NExVRnVuVk9CNTBzbDUtNFlyX0I0N1hCdFNwdlJpMG5SNm9IS0tJRHJEaGFiRXVnalZ4Q3VNOURURGJoUk0?oc=5",
-   "source": "www.newswire.com",
+   "source": "Newswire",
    "sourceUrl": "https://www.newswire.com",
    "date": "2026-12-28",
    "topic": "Components",
@@ -47,16 +57,6 @@
    "id": "2026-12-25-shenzhen-gongjin-electronics-co-ltd-class-",
    "title": "Shenzhen Gongjin Electronics Co., Ltd. Class A Market Cap – SSE:603118",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YcUVIanREM1BkTG5PT00yX3VldFRSUHJYN2hncXJvS0FlX2x5TXBWckpLZFFDS3hUSTVNeWFLQWY4TTRFa3FfR29Zd181RHk5TDlHV2cwSjFuYkxvX2hwSkpiS1pNTFM3UnpZdlRLckNjVTBEVXFNUw?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-25",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
-   "id": "2026-12-25-shenzhen-sosen-electronics-co-ltd-class-a-",
-   "title": "Shenzhen SOSEN Electronics Co. Ltd. Class A Market Cap – SZSE:301002",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ldHR5dThSZXA2THdPY1k0WnhqVU1WVjNSQjBwZHlUR2Z1dTVnelVXX1dZMGVURDRISWY4ZnhndlBvMjZOajhqMk56TFQwV1ZKUmJGd0l1T1NHeDJvdVFQQ2RrMEFYYjdqSnVVWktuSktjWTFweGhWWUV3?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-25",
