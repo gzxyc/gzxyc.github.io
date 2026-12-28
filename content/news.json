@@ -1,8 +1,18 @@
 {
- "fetchedAt": "2026-12-27T21:50:22.072Z",
+ "fetchedAt": "2026-12-28T04:27:16.009Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
+  {
+   "id": "2026-12-28-a-merchant-scholar-takes-on-the-semiconduc",
+   "title": "A Merchant-Scholar Takes on the Semiconductor World - An Exclusive Interview with Song Shiqiang, General Manager of Shenzhen SlkorMicro Semicon Co., Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNamhDN2RicGI3dWZ3RXZHNElzRGY1SHJadnRvNXZRbXFjWTB2dGdob1pBXzRmOFYxR0t2YzUtV19tUlRnenhmeGh1X1ZnY0FQTHp5eFhyenFES09uSVVZWUV4YjhLR0dMT2NBMVJlSEVvbzVSNlYwSWZibXNaTnM0VTRwNmFHLTBNc2xlR1BFaXFQYkVfdlp5YUZhQUVGSzVBOEhra2Z3NExVRnVuVk9CNTBzbDUtNFlyX0I0N1hCdFNwdlJpMG5SNm9IS0tJRHJEaGFiRXVnalZ4Q3VNOURURGJoUk0?oc=5",
+   "source": "www.newswire.com",
+   "sourceUrl": "https://www.newswire.com",
+   "date": "2026-12-28",
+   "topic": "Components",
+   "note": "Component supply is the upstream signal for almost everything sold downstream."
+  },
   {
    "id": "2026-12-27-in-shenzhen-s-electronics-bazaar-a-chinese",
    "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
@@ -44,12 +54,12 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-coship-electronics-co-ltd-class-a",
-   "title": "Shenzhen Coship Electronics Co., Ltd. Class A Market Cap – SZSE:002052",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QnhaZklUUElpNE5lMmVDU0Z3WDgtcUQxeGVQTzJwdzE5Vl9RNUwxU2R5OUlBWkRqMXZaSVhKeFVUakszdURpU0hieGdIMjA2Rmc1ZzRQZTFBVWgyRTNBdFo2YWs5dzk2RHMxTzNBNEw5MmYzNUJxZGhn?oc=5",
+   "id": "2026-12-25-shenzhen-sosen-electronics-co-ltd-class-a-",
+   "title": "Shenzhen SOSEN Electronics Co. Ltd. Class A Market Cap – SZSE:301002",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ldHR5dThSZXA2THdPY1k0WnhqVU1WVjNSQjBwZHlUR2Z1dTVnelVXX1dZMGVURDRISWY4ZnhndlBvMjZOajhqMk56TFQwV1ZKUmJGd0l1T1NHeDJvdVFQQ2RrMEFYYjdqSnVVWktuSktjWTFweGhWWUV3?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "topic": "Market",
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
@@ -174,6 +184,16 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
+   "id": "2026-12-14-huaqiangbei-shanzhai-phone-research-by-son",
+   "title": "Huaqiangbei Shanzhai Phone Research by Song Shiqiang.",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb3ctSDE3Rm1HRVItenF1X2tGcXVfOUdtWC1NaDNOeGJncmUyVS1yZF9YTVJKRTNpQ1ZfQVU5VkFDSEFXYzV2cjNraDVCWWRzcm9xbUo4QUtlMlJuRzluNHFsdy0yclJIMExDdkJsVERoeE5OTjBFSm5zeG8xaFg4cC1oOG8xTmFoZUQ0b01yanZ5dUdMWWxRSW5qVlAyOXdsTXhueTNoSGFzeDlUdlp6bTFmaDZoWDI3V29odTFuYWNpamJNeGktZk5hT3JnQnJoUkhZQ1RHRnBpd0dRT243MHVCNEk?oc=5",
+   "source": "ACCESS Newswire",
+   "sourceUrl": "https://www.accessnewswire.com",
+   "date": "2026-12-14",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
    "id": "2026-11-27-why-shenzhen-s-huaqiangbei-electronics-hub",
    "title": "Why Shenzhen’s Huaqiangbei electronics hub is attracting more foreign visitors",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUdwX2JfdGxpcjItX194TElwckJPZ0UzVzlkQjFUcGw4b193UzhpTWJ2MUU1NjVyWGpPQVVFMUF0MGc4N0t0eEJLeWg5azMwVDE4WV8zWFZVQnJBSHV3dUhINWZJcGZRR19TT1FvRG91NjN3TFQtNUlWcnVWT0RmeUp6empHcnliRzlSeWNTMFR2ZGxsczkyOXJoMllva2JZLWVOa05ISDZaRzktUldhYUNUMm5pWDBGRlNyRGhMLWwxOGl0VlVNXzBFX1pTQkc2d2UtX3BR0gHWAUFVX3lxTE5BNzZuVkV6SWVoRFppM1pMSWVqUVFYRkNpYVd6MFdnYTNqemJyQjltclVoMTJiUkdldzRneUZ1X2JhU1JOSnZxOVRQS2VHc1VsZTBzaTg0RnpaSUhSa3EyWUdKRnZjSV9oZDB3azlQb0FhWXM0QXZKM1Vtai1mcHgxdnVLbDZWQlJMVzhpRTlybWl6NWZJQUtJYmYwQlptd19xeXFzT0VGckhMekFQdU5GUnZjdDlnRUtTZEpjWVdpbHBnUnNmWXppdFJPVFFHTi1JWkRpaUE?oc=5",
@@ -280,26 +300,6 @@
    "source": "CCTV.com English",
    "sourceUrl": "https://english.cctv.com",
    "date": "2026-11-18",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-17-with-apec-summit-looming-shenzhen-s-huaqia",
-   "title": "With APEC Summit Looming, Shenzhen's Huaqiangbei Sees International Orders Jump 30%, Merchants Seek Mutual Recognition of Rules",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IVG9xQkswWkRUelIyTUt3TEhkWVVpN1RGcm53ZWc0WXVDbk5xb1owZW04LVhPSzFkVDJZZWtUeW5wZF91c0hpYk9QRHhoU0hlaVZrbUpNWHFleVpfV3Zyel9WMVo2TE80QnBXWXgtYndwLW44aUE?oc=5",
-   "source": "BigGo Finance",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-11-17",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-16-shenzhen-s-huaqiangbei-daily-foreign-visit",
-   "title": "Shenzhen's Huaqiangbei daily foreign visitors hit 10,000 amid APEC meeting",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0dDdnc3MS1pYlQxSE1SV253VGFwQ1ZSLVlkelg2SWQzalBLMUtRVURsSmJvVHljYWRwY2hfWGlZNHNNckRwTFlHakZvZDNOeWNZU2JaaWg5RjIyc3MtelVqVDY0QUNyRGE0NUJxWkpsLWRYWHp5cEtqRkdxcWRfZWlSckh4bGdMTmJ5cTVWZ090ZkFTb1JONENNSzdRMlN5Z1ZLME5qNlZRSE84aWMwUjNrTmZaa3F5ZUJzUUNBeVg?oc=5",
-   "source": "The Standard (HK)",
-   "sourceUrl": "https://www.thestandard.com.hk",
-   "date": "2026-11-16",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
