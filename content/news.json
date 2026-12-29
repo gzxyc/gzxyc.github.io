@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T01:26:21.248Z",
+ "fetchedAt": "2026-12-29T14:27:35.234Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -12,16 +12,6 @@
    "date": "2026-12-28",
    "topic": "Market",
    "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
-   "id": "2026-12-28-a-merchant-scholar-takes-on-the-semiconduc",
-   "title": "A Merchant-Scholar Takes on the Semiconductor World - An Exclusive Interview with Song Shiqiang, General Manager of Shenzhen SlkorMicro Semicon Co., Ltd.",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNamhDN2RicGI3dWZ3RXZHNElzRGY1SHJadnRvNXZRbXFjWTB2dGdob1pBXzRmOFYxR0t2YzUtV19tUlRnenhmeGh1X1ZnY0FQTHp5eFhyenFES09uSVVZWUV4YjhLR0dMT2NBMVJlSEVvbzVSNlYwSWZibXNaTnM0VTRwNmFHLTBNc2xlR1BFaXFQYkVfdlp5YUZhQUVGSzVBOEhra2Z3NExVRnVuVk9CNTBzbDUtNFlyX0I0N1hCdFNwdlJpMG5SNm9IS0tJRHJEaGFiRXVnalZ4Q3VNOURURGJoUk0?oc=5",
-   "source": "Newswire",
-   "sourceUrl": "https://www.newswire.com",
-   "date": "2026-12-28",
-   "topic": "Components",
-   "note": "Component supply is the upstream signal for almost everything sold downstream."
   },
   {
    "id": "2026-12-27-in-shenzhen-s-electronics-bazaar-a-chinese",
@@ -254,21 +244,21 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
-   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
-   "source": "www.citynewsservice.cn",
-   "sourceUrl": "https://www.citynewsservice.cn",
-   "date": "2026-11-20",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
    "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
    "title": "Shenzhen's Longgang Showcases AI And Robotics Development",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
    "source": "BernamaBiz",
    "sourceUrl": "https://bernamabiz.com",
+   "date": "2026-11-20",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
+   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
+   "source": "www.citynewsservice.cn",
+   "sourceUrl": "https://www.citynewsservice.cn",
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
@@ -300,6 +290,16 @@
    "source": "CCTV.com English",
    "sourceUrl": "https://english.cctv.com",
    "date": "2026-11-18",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-17-with-apec-summit-looming-shenzhen-s-huaqia",
+   "title": "With APEC Summit Looming, Shenzhen's Huaqiangbei Sees International Orders Jump 30%, Merchants Seek Mutual Recognition of Rules",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IVG9xQkswWkRUelIyTUt3TEhkWVVpN1RGcm53ZWc0WXVDbk5xb1owZW04LVhPSzFkVDJZZWtUeW5wZF91c0hpYk9QRHhoU0hlaVZrbUpNWHFleVpfV3Zyel9WMVo2TE80QnBXWXgtYndwLW44aUE?oc=5",
+   "source": "BigGo Finance",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-11-17",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
