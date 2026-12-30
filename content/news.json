@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T04:42:14.508Z",
+ "fetchedAt": "2026-12-30T13:34:41.416Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -64,6 +64,16 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
+   "id": "2026-12-24-shenzhen-coship-electronics-co-ltd-class-a",
+   "title": "Shenzhen Coship Electronics Co., Ltd. Class A Market Cap – SZSE:002052",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QnhaZklUUElpNE5lMmVDU0Z3WDgtcUQxeGVQTzJwdzE5Vl9RNUwxU2R5OUlBWkRqMXZaSVhKeFVUakszdURpU0hieGdIMjA2Rmc1ZzRQZTFBVWgyRTNBdFo2YWs5dzk2RHMxTzNBNEw5MmYzNUJxZGhn?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
    "id": "2026-12-24-shenzhen-jpt-opto-electronics-co-ltd-class",
    "title": "Shenzhen Jpt Opto-Electronics Co. Ltd. Class A Market Cap – SSE:688025",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RMmcwREdNWHZaUWRTbC1PTWMxZ0d2Ukk3ODFINVc3czVBOEVjcUJtN1JaWkRHQmdPVjN6ZHNBY0hiZDh6MmZTSVRnNGoyakNmRVYzbFdxM2lFdHJ1RkZRX2taQlZoRjltVTZKWWxMWE9TMVhLSVhjaA?oc=5",
@@ -74,9 +84,9 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
-   "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
+   "id": "2026-12-24-shenzhen-zhaowei-machinery-electronics-co-",
+   "title": "Shenzhen Zhaowei Machinery & Electronics Co., Ltd. Class A Market Cap – SZSE:003021",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDWEFjUVI4dy0xRkJ4ZGIyMk01OHJLQWJvUGM1eWV6cmp0MDgtb3JOYTVCeEF6b3c3WXhHbnY4WGVGOExZSTltc0hrVU1uWmhFQ2pXcTdFc2xHVUJBa19nNGdMMkRGLVRiZzFuNmZhOEhlU2Jxa0pZdUtR?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-24",
@@ -84,9 +94,9 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-zhaowei-machinery-electronics-co-",
-   "title": "Shenzhen Zhaowei Machinery & Electronics Co., Ltd. Class A Market Cap – SZSE:003021",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDWEFjUVI4dy0xRkJ4ZGIyMk01OHJLQWJvUGM1eWV6cmp0MDgtb3JOYTVCeEF6b3c3WXhHbnY4WGVGOExZSTltc0hrVU1uWmhFQ2pXcTdFc2xHVUJBa19nNGdMMkRGLVRiZzFuNmZhOEhlU2Jxa0pZdUtR?oc=5",
+   "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
+   "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-24",
@@ -292,16 +302,6 @@
    "date": "2026-11-19",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
-   "id": "2026-11-18-meet-the-world-in-huaqiangbei-global-buyer",
-   "title": "Meet the World in Huaqiangbei: Global Buyers Talk About 'China Opportunity'",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWEpsVjJSRHNfUGxzcHkzdGNlOFRBSVNibWR1NDcyVlpubzJQSUljal9IcG9VYjdiVGJaN0tISzZDTkxLT3EyNGdfMW5wNExPdnhZQ0N5ZTM0Q1FKY0ZfNFZmX3FMSUpIa0I3YlROWXc5YWtrZEpISXpXaUQ?oc=5",
-   "source": "CCTV.com English",
-   "sourceUrl": "https://english.cctv.com",
-   "date": "2026-11-18",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
  ]
 }
