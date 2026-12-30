@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T13:34:41.416Z",
+ "fetchedAt": "2026-12-30T23:13:29.160Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -10,6 +10,16 @@
    "source": "BigGo Finance",
    "sourceUrl": "https://finance.biggo.com",
    "date": "2026-12-30",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
+   "id": "2026-12-28-china-s-huaqiangbei-memory-prices-swing-at",
+   "title": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5",
+   "source": "BigGo Finance",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-12-28",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
@@ -30,16 +40,6 @@
    "source": "The New York Times",
    "sourceUrl": "https://www.nytimes.com",
    "date": "2026-12-27",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-12-25-china-s-huaqiangbei-memory-prices-swing-at",
-   "title": "China's Huaqiangbei memory prices swing at highs: building a PC still costs about 1,000 yuan more than last year's low",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5",
-   "source": "BigGo Finance",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-12-25",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
@@ -154,16 +154,6 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
-   "id": "2026-12-16-global-visitors-go-on-a-shopping-spree-in-",
-   "title": "Global visitors go on a shopping spree in Huaqiangbei during APEC",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnN2hwQnA4NjdaeUJGTzlfWDNfWExVb2lmNGs3RmdpNm9IOVpZbjhzRU5IdkEyeEp3ZFV6RXUtYXBSU01EN3JlUFhTbVBLNnJnVFZEZkprcWZxZVBuOTZDSNIBXEFVX3lxTFBDMTRJVjhWX2JPRUR1ZzJROFJUTUtNLVRUVko0Y2pLaU02MlZDUTZyZDJYUEo3SERvU2VLZVVrQjdYX3E3NzJ4U1U4SHlydkY1Q01rNGcyYVVOcG1k?oc=5",
-   "source": "Modern Ghana",
-   "sourceUrl": "https://www.modernghana.com",
-   "date": "2026-12-16",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
    "id": "2026-12-15-is-shenzhen-s-huaqiangbei-gadget-mecca-wor",
    "title": "Is Shenzhen’s Huaqiangbei gadget mecca worth the trip? We pay it a visit",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2I3NnNjSXFlQllhdEJZQjk5Uk45Zjh3ZUszWXhyMDdxNXVzTVVraTVGYTZIZWl1WDl6eTFzbkIzWEVTMWJ5NUdNVzlQM3VEUWlOeVVSdElqZGphSVUtWklmY3hMaVoybUZwOUZXb1djY0pJTXZVV2ltMFFDbzA0MTByamhsV2pNcEFkRFBvRk5MLXNfRk9rVHVTNUpmYndpcS1WLU83YmlvRFp4YTdxVURZX2dMMUVvRTJfbkJxM3rSAcABQVVfeXFMUHd6amtRVVc4a2Y0ai1tOERMLW1wNk5lbmJzWFFTRk1iNFRYQ3ZDM082RU1MdUZmMFJqTGJmbXhoMVNHby1uZ09Seks1dFVOWmNmSlpzZlBBRTJZUExpdkY1MmZpOHVOYnJnSmowanhVR3J6c2ZTcU04RzI0aFZiWkhna3hDUmZHOGNCWUNpdndMVm5wWUpfRFJKdHBrMUJEUkVyMmJWT0VxZXdvRjVQdkVnMTZ3cTZQdVp1R18tQVdq?oc=5",
@@ -189,16 +179,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdGFtQUFEU0JjeE9PSmdsYmVXZTlwWlE5MDFkbzYyczlDTlk0OVN5YWhMYWljOEJfbTFCcWFBMWw4clg3ZVRyNEpERmNGT3ZtLTlHWE1hQlA2LVZla24wQ3Q1dXppQjkyZXJzdjFvQ29ncjJIMEJBYVdGc3czOEwxZnJrRGU4YTAzWFFHNlNKeTJ5YThi?oc=5",
    "source": "Yahoo! Finance Canada",
    "sourceUrl": "https://ca.finance.yahoo.com",
-   "date": "2026-12-14",
-   "topic": "Shenzhen tech",
-   "note": "A development from Shenzhen’s electronics ecosystem."
-  },
-  {
-   "id": "2026-12-14-huaqiangbei-shanzhai-phone-research-by-son",
-   "title": "Huaqiangbei Shanzhai Phone Research by Song Shiqiang.",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb3ctSDE3Rm1HRVItenF1X2tGcXVfOUdtWC1NaDNOeGJncmUyVS1yZF9YTVJKRTNpQ1ZfQVU5VkFDSEFXYzV2cjNraDVCWWRzcm9xbUo4QUtlMlJuRzluNHFsdy0yclJIMExDdkJsVERoeE5OTjBFSm5zeG8xaFg4cC1oOG8xTmFoZUQ0b01yanZ5dUdMWWxRSW5qVlAyOXdsTXhueTNoSGFzeDlUdlp6bTFmaDZoWDI3V29odTFuYWNpamJNeGktZk5hT3JnQnJoUkhZQ1RHRnBpd0dRT243MHVCNEk?oc=5",
-   "source": "ACCESS Newswire",
-   "sourceUrl": "https://www.accessnewswire.com",
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
@@ -302,6 +282,26 @@
    "date": "2026-11-19",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-18-meet-the-world-in-huaqiangbei-global-buyer",
+   "title": "Meet the World in Huaqiangbei: Global Buyers Talk About 'China Opportunity'",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWEpsVjJSRHNfUGxzcHkzdGNlOFRBSVNibWR1NDcyVlpubzJQSUljal9IcG9VYjdiVGJaN0tISzZDTkxLT3EyNGdfMW5wNExPdnhZQ0N5ZTM0Q1FKY0ZfNFZmX3FMSUpIa0I3YlROWXc5YWtrZEpISXpXaUQ?oc=5",
+   "source": "CCTV.com English",
+   "sourceUrl": "https://english.cctv.com",
+   "date": "2026-11-18",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-17-with-apec-summit-looming-shenzhen-s-huaqia",
+   "title": "With APEC Summit Looming, Shenzhen's Huaqiangbei Sees International Orders Jump 30%, Merchants Seek Mutual Recognition of Rules",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IVG9xQkswWkRUelIyTUt3TEhkWVVpN1RGcm53ZWc0WXVDbk5xb1owZW04LVhPSzFkVDJZZWtUeW5wZF91c0hpYk9QRHhoU0hlaVZrbUpNWHFleVpfV3Zyel9WMVo2TE80QnBXWXgtYndwLW44aUE?oc=5",
+   "source": "BigGo Finance",
+   "sourceUrl": "https://finance.biggo.com",
+   "date": "2026-11-17",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
  ]
 }
