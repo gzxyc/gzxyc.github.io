@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T23:13:29.160Z",
+ "fetchedAt": "2026-12-31T04:47:48.914Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -124,16 +124,6 @@
    "note": "A development from Shenzhen’s electronics ecosystem."
   },
   {
-   "id": "2026-12-22-shenzhen-jingquanhua-electronics-co-ltd-cl",
-   "title": "Shenzhen Jingquanhua Electronics Co. Ltd. Class A Market Cap – SZSE:002885",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZXFqWGl5T01TS3dTZU5FQ25QVjRMS3ZTel9QQ0dEZ0FGZHNDdXItc0owVUl4T0YxcUtsNGVDYWtLd0VQeE4zTmNEOTh2RmRtRjlXRWNQY2R3UmI2YUpKVV9QaXFvNDl2RTh2TXZtZTRHNlp1akNnQWF3?oc=5",
-   "source": "TradingView",
-   "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-22",
-   "topic": "Market",
-   "note": "The wholesale floors are where new products appear before reaching global listings."
-  },
-  {
    "id": "2026-12-22-shenzhen-minde-electronics-technology-ltd-",
    "title": "Shenzhen Minde Electronics Technology Ltd. Class A Market Cap – SZSE:300656",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pb0tJenVFZzd1WGNMc2NTVG5Icmh2cTFQRUJJMjZtWnhSQmtXel9Oblp3S1VzRThEUENXM1BfR3VTNE9BNkVaVUJ0T1U3anFPWHJvWjN5am5oMURtZFY1TXhaYy1nY1U0RXdRU25iVGFoRGJhV3JXelVB?oc=5",
@@ -244,21 +234,21 @@
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   },
   {
-   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
-   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
-   "source": "www.citynewsservice.cn",
-   "sourceUrl": "https://www.citynewsservice.cn",
-   "date": "2026-11-20",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
-  },
-  {
    "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
    "title": "Shenzhen's Longgang Showcases AI And Robotics Development",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
    "source": "BernamaBiz",
    "sourceUrl": "https://bernamabiz.com",
+   "date": "2026-11-20",
+   "topic": "AI hardware",
+   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
+  },
+  {
+   "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
+   "title": "APEC Leaders Adopt Shenzhen Outlook on Trade Digitalization, Supply Chains, AI",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcnEyUWFGYWtTYV91YmljRWN4SFdFZ0pmWU5KVENMdFJaZzZNeVZQckdmbm9HU0RnWEVISE5BZFBfN1IwZVlvb3p0N0ZOVW9RZk5tTU11ay10bXFSOFNlTnNWOUJyY1FnVEF6TW51QkZHM3ViTFE3eG1Bc1V5dXYtclJXemZ5ejVEdklmOG5PNnBvNkcwdFBIX3VxcUdXS1JkeU10bEZLeVVndGdrbXc2YW9iYk9OdjlQbWtqdUYyYWI3SG1ucUlQM3B5RVJWNzEwei1oS1VEQlREdG5L?oc=5",
+   "source": "www.citynewsservice.cn",
+   "sourceUrl": "https://www.citynewsservice.cn",
    "date": "2026-11-20",
    "topic": "AI hardware",
    "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
@@ -300,6 +290,16 @@
    "source": "BigGo Finance",
    "sourceUrl": "https://finance.biggo.com",
    "date": "2026-11-17",
+   "topic": "Trade & buyers",
+   "note": "Overseas demand is the force reshaping what the district builds and stocks."
+  },
+  {
+   "id": "2026-11-16-shenzhen-s-huaqiangbei-daily-foreign-visit",
+   "title": "Shenzhen's Huaqiangbei daily foreign visitors hit 10,000 amid APEC meeting",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0dDdnc3MS1pYlQxSE1SV253VGFwQ1ZSLVlkelg2SWQzalBLMUtRVURsSmJvVHljYWRwY2hfWGlZNHNNckRwTFlHakZvZDNOeWNZU2JaaWg5RjIyc3MtelVqVDY0QUNyRGE0NUJxWkpsLWRYWHp5cEtqRkdxcWRfZWlSckh4bGdMTmJ5cTVWZ090ZkFTb1JONENNSzdRMlN5Z1ZLME5qNlZRSE84aWMwUjNrTmZaa3F5ZUJzUUNBeVg?oc=5",
+   "source": "The Standard (HK)",
+   "sourceUrl": "https://www.thestandard.com.hk",
+   "date": "2026-11-16",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
