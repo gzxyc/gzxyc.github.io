@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T04:47:48.914Z",
+ "fetchedAt": "2026-12-31T13:48:42.387Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -84,6 +84,16 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
+   "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
+   "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-24",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
    "id": "2026-12-24-shenzhen-zhaowei-machinery-electronics-co-",
    "title": "Shenzhen Zhaowei Machinery & Electronics Co., Ltd. Class A Market Cap – SZSE:003021",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDWEFjUVI4dy0xRkJ4ZGIyMk01OHJLQWJvUGM1eWV6cmp0MDgtb3JOYTVCeEF6b3c3WXhHbnY4WGVGOExZSTltc0hrVU1uWmhFQ2pXcTdFc2xHVUJBa19nNGdMMkRGLVRiZzFuNmZhOEhlU2Jxa0pZdUtR?oc=5",
@@ -94,12 +104,12 @@
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
   {
-   "id": "2026-12-24-shenzhen-sunlord-electronics-co-ltd-class-",
-   "title": "Shenzhen Sunlord Electronics Co., Ltd. Class A Market Cap – SZSE:002138",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sU1A4QjNKanV1T0pacW1qcTZEYzFmVjA1a2pSN2RWLVhNNm85X1gyckJmOU9WQTJtbDhja0xTOC1lNVphY1hyM215cng4LXl6bGRpeEU3ZXNTaEl4Zy0yVHB2eENGU01JSmFrY0lhaHFJeURZci1IOWtR?oc=5",
+   "id": "2026-12-23-shenzhen-clou-electronics-co-ltd-class-a-m",
+   "title": "Shenzhen Clou Electronics Co., Ltd. Class A Market Cap – SZSE:002121",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWGFya3FkcjNMOFlwQW9NcVZUTnVkbDd6bmp6am1IZDhOOUQ4WndYWm0yekQzcDRVdXVkZk9sdC0teHFhTk9TR0NqczhiaDcyVi1tMURzWDdfekJyXzdnX0V5UmRSRUltWnh0NHJnd0ZMZGhtcjFEQzdn?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "topic": "Market",
    "note": "The wholesale floors are where new products appear before reaching global listings."
   },
@@ -169,6 +179,16 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdGFtQUFEU0JjeE9PSmdsYmVXZTlwWlE5MDFkbzYyczlDTlk0OVN5YWhMYWljOEJfbTFCcWFBMWw4clg3ZVRyNEpERmNGT3ZtLTlHWE1hQlA2LVZla24wQ3Q1dXppQjkyZXJzdjFvQ29ncjJIMEJBYVdGc3czOEwxZnJrRGU4YTAzWFFHNlNKeTJ5YThi?oc=5",
    "source": "Yahoo! Finance Canada",
    "sourceUrl": "https://ca.finance.yahoo.com",
+   "date": "2026-12-14",
+   "topic": "Shenzhen tech",
+   "note": "A development from Shenzhen’s electronics ecosystem."
+  },
+  {
+   "id": "2026-12-14-huaqiangbei-shanzhai-phone-research-by-son",
+   "title": "Huaqiangbei Shanzhai Phone Research by Song Shiqiang.",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb3ctSDE3Rm1HRVItenF1X2tGcXVfOUdtWC1NaDNOeGJncmUyVS1yZF9YTVJKRTNpQ1ZfQVU5VkFDSEFXYzV2cjNraDVCWWRzcm9xbUo4QUtlMlJuRzluNHFsdy0yclJIMExDdkJsVERoeE5OTjBFSm5zeG8xaFg4cC1oOG8xTmFoZUQ0b01yanZ5dUdMWWxRSW5qVlAyOXdsTXhueTNoSGFzeDlUdlp6bTFmaDZoWDI3V29odTFuYWNpamJNeGktZk5hT3JnQnJoUkhZQ1RHRnBpd0dRT243MHVCNEk?oc=5",
+   "source": "ACCESS Newswire",
+   "sourceUrl": "https://www.accessnewswire.com",
    "date": "2026-12-14",
    "topic": "Shenzhen tech",
    "note": "A development from Shenzhen’s electronics ecosystem."
@@ -280,26 +300,6 @@
    "source": "CCTV.com English",
    "sourceUrl": "https://english.cctv.com",
    "date": "2026-11-18",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-17-with-apec-summit-looming-shenzhen-s-huaqia",
-   "title": "With APEC Summit Looming, Shenzhen's Huaqiangbei Sees International Orders Jump 30%, Merchants Seek Mutual Recognition of Rules",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IVG9xQkswWkRUelIyTUt3TEhkWVVpN1RGcm53ZWc0WXVDbk5xb1owZW04LVhPSzFkVDJZZWtUeW5wZF91c0hpYk9QRHhoU0hlaVZrbUpNWHFleVpfV3Zyel9WMVo2TE80QnBXWXgtYndwLW44aUE?oc=5",
-   "source": "BigGo Finance",
-   "sourceUrl": "https://finance.biggo.com",
-   "date": "2026-11-17",
-   "topic": "Trade & buyers",
-   "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-16-shenzhen-s-huaqiangbei-daily-foreign-visit",
-   "title": "Shenzhen's Huaqiangbei daily foreign visitors hit 10,000 amid APEC meeting",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0dDdnc3MS1pYlQxSE1SV253VGFwQ1ZSLVlkelg2SWQzalBLMUtRVURsSmJvVHljYWRwY2hfWGlZNHNNckRwTFlHakZvZDNOeWNZU2JaaWg5RjIyc3MtelVqVDY0QUNyRGE0NUJxWkpsLWRYWHp5cEtqRkdxcWRfZWlSckh4bGdMTmJ5cTVWZ090ZkFTb1JONENNSzdRMlN5Z1ZLME5qNlZRSE84aWMwUjNrTmZaa3F5ZUJzUUNBeVg?oc=5",
-   "source": "The Standard (HK)",
-   "sourceUrl": "https://www.thestandard.com.hk",
-   "date": "2026-11-16",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
   }
