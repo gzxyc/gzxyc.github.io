@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T13:48:42.387Z",
+ "fetchedAt": "2026-12-31T23:05:03.053Z",
  "sourceCount": 5,
  "intro": "Headlines about Huaqiangbei and Shenzhen’s electronics trade, collected from public RSS feeds. Titles link to the original publishers.",
  "items": [
@@ -57,6 +57,16 @@
    "id": "2026-12-25-shenzhen-gongjin-electronics-co-ltd-class-",
    "title": "Shenzhen Gongjin Electronics Co., Ltd. Class A Market Cap – SSE:603118",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YcUVIanREM1BkTG5PT00yX3VldFRSUHJYN2hncXJvS0FlX2x5TXBWckpLZFFDS3hUSTVNeWFLQWY4TTRFa3FfR29Zd181RHk5TDlHV2cwSjFuYkxvX2hwSkpiS1pNTFM3UnpZdlRLckNjVTBEVXFNUw?oc=5",
+   "source": "TradingView",
+   "sourceUrl": "https://www.tradingview.com",
+   "date": "2026-12-25",
+   "topic": "Market",
+   "note": "The wholesale floors are where new products appear before reaching global listings."
+  },
+  {
+   "id": "2026-12-25-shenzhen-sosen-electronics-co-ltd-class-a-",
+   "title": "Shenzhen SOSEN Electronics Co. Ltd. Class A Market Cap – SZSE:301002",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ldHR5dThSZXA2THdPY1k0WnhqVU1WVjNSQjBwZHlUR2Z1dTVnelVXX1dZMGVURDRISWY4ZnhndlBvMjZOajhqMk56TFQwV1ZKUmJGd0l1T1NHeDJvdVFQQ2RrMEFYYjdqSnVVWktuSktjWTFweGhWWUV3?oc=5",
    "source": "TradingView",
    "sourceUrl": "https://www.tradingview.com",
    "date": "2026-12-25",
@@ -252,16 +262,6 @@
    "date": "2026-11-23",
    "topic": "Trade & buyers",
    "note": "Overseas demand is the force reshaping what the district builds and stocks."
-  },
-  {
-   "id": "2026-11-20-shenzhen-s-longgang-showcases-ai-and-robot",
-   "title": "Shenzhen's Longgang Showcases AI And Robotics Development",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWZEhNR2ItcEh4Q3FQYVZ3R2VNOGJIUnhJSy1ZbG9sMkF2RUVWeDNEMklaRHhsVWRPeWtkWk5ub2JrZEtDc1ZJcHhVelU5aU1GdmN0eQ?oc=5",
-   "source": "BernamaBiz",
-   "sourceUrl": "https://bernamabiz.com",
-   "date": "2026-11-20",
-   "topic": "AI hardware",
-   "note": "AI hardware is the category drawing the most attention from Shenzhen right now."
   },
   {
    "id": "2026-11-20-apec-leaders-adopt-shenzhen-outlook-on-tra",
